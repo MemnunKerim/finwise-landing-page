@@ -2,7 +2,8 @@
  import Container from "@/components/Container";
  import SectionTitle from "@/components/SectionTitle";
  import ReservationForm from "@/components/ReservationForm";
- import { BsShieldCheck, BsClock, BsHeadset, BsPhone, BsWhatsapp, BsEnvelope, BsCurrencyDollar, BsBoxSeam, BsTruck } from "react-icons/bs";
+ import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
+ import { BsShieldCheck, BsClock, BsHeadset, BsPhone, BsWhatsapp, BsEnvelope, BsReceipt, BsBoxSeam, BsTruck, BsCalculator, BsUnlock, BsRulers, BsBoxes } from "react-icons/bs";
  
  export const metadata = {
    title: "Rezervasyon – PaletDepo",
@@ -13,6 +14,63 @@
    },
  };
  
+ // Fiyat listesindeki örnekle aynı: 10 palet, 30 gün
+ const example = estimatePalletCost(10, 30);
+
+ const reservationFaqs = [
+   {
+     icon: BsClock,
+     question: "Ne Kadar Sürede Başlayabilirim?",
+     answer: "Talebiniz bize ulaşınca sizi arar, giriş gününü ve saatini birlikte planlarız.",
+   },
+   {
+     icon: BsCalculator,
+     question: "Ücret Nasıl Hesaplanır?",
+     answer:
+       `Depolama ${formatTL(palletPrices.storagePerPalletDay)} / palet / gün; her gün depoda fiilen bulunan palet sayısı üzerinden hesaplanır. ` +
+       `İndir-bindir ${formatTL(palletPrices.handlingPerPallet)} / palet; giriş ve çıkış için tek bedeldir, girişte bir kez alınır. ` +
+       `Örnek: ${example.pallets} palet, ${example.days} gün = ${formatTL(example.storage)} depolama + ${formatTL(example.handling)} indir-bindir = ${formatTL(example.total)} + KDV. ` +
+       "Fiyatlar KDV hariçtir.",
+   },
+   {
+     icon: BsUnlock,
+     question: "Asgari Palet Sayısı ya da Taahhüt Var mı?",
+     answer: "Asgari aylık tutar ve palet taahhüdü yoktur; palet sayınız azaldıkça depolama bedeli de düşer.",
+   },
+   {
+     icon: BsReceipt,
+     question: "Ödeme Nasıl Yapılır?",
+     answer: "Ay içindeki hizmetler takip eden ayın başında faturalanır; ödeme en geç o ayın 10'unda yapılır.",
+   },
+   {
+     icon: BsBoxSeam,
+     question: "Hangi Ürünleri Depolayabilirim?",
+     answer:
+       "Depomuz kapalı, kuru ve oda sıcaklığındadır; paletli ya da paletlenebilen kuru yük kabul edilir. " +
+       "Soğuk zincir ürünleri, tehlikeli kimyasallar ve takviye edici gıdalar kabul edilmez. " +
+       "Depomuz gümrüklü antrepo değildir; gümrük işlemleri tamamlanmış ürün kabul edilir.",
+   },
+   {
+     icon: BsRulers,
+     question: "Paletim Standart Değilse?",
+     answer:
+       "Standart palet 80 × 120 cm, yükseklik en fazla 170 cm'dir. Standart dışı palet, ölçüsüne göre palet eşdeğerine çevrilir; " +
+       "örneğin 100 × 120 cm palet 1,25 palet sayılır.",
+   },
+   {
+     icon: BsBoxes,
+     question: "Ürünlerim Paletsiz Gelirse?",
+     answer:
+       `Paletsiz ya da dökme gelen yükü elle indirir ve paletleriz: ${formatTL(palletPrices.manualUnloadPerPallet)} / palet. ` +
+       `Bu paletlerin çıkışında forkliftle yükleme ${formatTL(palletPrices.forkliftMovePerPallet)} / palet alınır.`,
+   },
+   {
+     icon: BsTruck,
+     question: "Nakliye Hizmeti Var mı?",
+     answer: "Nakliye ve gümrük bu fiyatlara dahil değildir; ihtiyacınız olursa iş ortaklarımıza yönlendirebiliriz.",
+   },
+ ];
+
  const RezervasyonPage = () => {
    return (
      <div className="pt-24 pb-16">
@@ -37,7 +95,7 @@
              <div className="flex flex-col items-center text-center p-4">
                <BsClock className="w-8 h-8 text-primary mb-3" />
                <h3 className="font-semibold mb-2">Hızlı Başlangıç</h3>
-               <p className="text-sm text-foreground-accent">2 saat içinde geri dönüş</p>
+               <p className="text-sm text-foreground-accent">Giriş gününü birlikte planlarız</p>
              </div>
              <div className="flex flex-col items-center text-center p-4">
                <BsHeadset className="w-8 h-8 text-primary mb-3" />
@@ -89,46 +147,15 @@
              <h2 className="text-center mb-8">Rezervasyon Hakkında</h2>
            </SectionTitle>
            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-             <div className="bg-white border border-gray-200 rounded-lg p-6">
-             <h4 className="font-semibold mb-3 flex items-center">
-               <BsClock className="w-5 h-5 text-primary mr-2" />
-               Ne Kadar Sürede Başlayabilirim?
-             </h4>
-               <p className="text-sm text-foreground-accent">
-                 Rezervasyon talebinizi aldıktan sonra 2 saat içinde size dönüş yapıyoruz. 
-                 Onay sonrası aynı gün içinde paletlerinizi teslim alabilirsiniz.
-               </p>
-             </div>
-             <div className="bg-white border border-gray-200 rounded-lg p-6">
-             <h4 className="font-semibold mb-3 flex items-center">
-               <BsCurrencyDollar className="w-5 h-5 text-primary mr-2" />
-               Ödeme Nasıl Yapılır?
-             </h4>
-               <p className="text-sm text-foreground-accent">
-                 Günlük depolama için haftalık, aylık abonelik için aylık faturalandırma. 
-                 Kredi kartı, havale/EFT ve çek ile ödeme seçenekleri.
-               </p>
-             </div>
-             <div className="bg-white border border-gray-200 rounded-lg p-6">
-             <h4 className="font-semibold mb-3 flex items-center">
-               <BsBoxSeam className="w-5 h-5 text-primary mr-2" />
-               Hangi Ürünleri Depolayabilirim?
-             </h4>
-               <p className="text-sm text-foreground-accent">
-                 Gıda, tekstil, elektronik, mobilya gibi çoğu ürün grubu kabul edilir. 
-                 Tehlikeli madde durumunda özel onay gereklidir.
-               </p>
-             </div>
-             <div className="bg-white border border-gray-200 rounded-lg p-6">
-             <h4 className="font-semibold mb-3 flex items-center">
-               <BsTruck className="w-5 h-5 text-primary mr-2" />
-               Nakliye Hizmeti Var Mı?
-             </h4>
-               <p className="text-sm text-foreground-accent">
-                 İstanbul içi nakliye hizmetimiz mevcuttur. Rezervasyon sırasında 
-                 nakliye ihtiyaçınızı belirtebilirsiniz.
-               </p>
-             </div>
+             {reservationFaqs.map(({ icon: Icon, question, answer }) => (
+               <div key={question} className="bg-white border border-gray-200 rounded-lg p-6">
+                 <h4 className="font-semibold mb-3 flex items-center">
+                   <Icon className="w-5 h-5 text-primary mr-2 shrink-0" />
+                   {question}
+                 </h4>
+                 <p className="text-sm text-foreground-accent">{answer}</p>
+               </div>
+             ))}
            </div>
          </section>
        </Container>

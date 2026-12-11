@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { 
   BsCheckCircleFill, 
@@ -11,6 +11,8 @@ import {
   BsPerson,
   BsCalculator
 } from "react-icons/bs";
+
+import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
 
 interface ReservationData {
   // Kişisel Bilgiler (Backend ile uyumlu)
@@ -51,7 +53,6 @@ const ReservationForm: React.FC = () => {
   const [formData, setFormData] = useState<ReservationData>(initialData);
   const [submitting, setSubmitting] = useState(false);
   const [toast, setToast] = useState<"success" | "error" | null>(null);
-  const [estimatedCost, setEstimatedCost] = useState(0);
   const [reservationNo, setReservationNo] = useState("");
 
   // Toast otomatik kapanma
@@ -60,20 +61,6 @@ const ReservationForm: React.FC = () => {
     const timer = setTimeout(() => setToast(null), 4000);
     return () => clearTimeout(timer);
   }, [toast]);
-
-  // Maliyet hesaplama fonksiyonu
-  const calculateCost = useCallback(() => {
-    const dailyRate = 750; // ₺750/palet/ay (backend default)
-    const dailyCost = dailyRate / 30; // Günlük maliyet
-    
-    const cost = formData.palletCount * dailyCost * formData.plannedDuration;
-    setEstimatedCost(Math.round(cost));
-  }, [formData.palletCount, formData.plannedDuration]);
-
-  // Maliyet hesaplama effect'i
-  useEffect(() => {
-    calculateCost();
-  }, [calculateCost]);
 
   const updateFormData = (field: keyof ReservationData, value: string | number) => {
     setFormData(prev => ({ ...prev, [field]: value }));
@@ -181,7 +168,7 @@ const ReservationForm: React.FC = () => {
           {currentStep === 1 && <PersonalInfoStep formData={formData} updateFormData={updateFormData} />}
           {currentStep === 2 && <ReservationDetailsStep formData={formData} updateFormData={updateFormData} />}
           {currentStep === 3 && <DateTimeStep formData={formData} updateFormData={updateFormData} />}
-          {currentStep === 4 && <SummaryStep formData={formData} estimatedCost={estimatedCost} />}
+          {currentStep === 4 && <SummaryStep formData={formData} />}
         </motion.div>
       </AnimatePresence>
 
@@ -310,8 +297,11 @@ const ReservationDetailsStep: React.FC<{
       <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
         <h4 className="font-semibold text-blue-800 mb-2">💡 Bilgi</h4>
         <p className="text-sm text-blue-700">
-          Standart palet boyutu: 120x80x150 cm<br />
+          Standart palet: 80 × 120 cm, yükseklik en fazla 170 cm<br />
           Maksimum ağırlık: 1000 kg/palet
+        </p>
+        <p className="text-sm text-blue-700 mt-2">
+          Standart dışı palet, ölçüsüne göre palet eşdeğerine çevrilir; örneğin 100 × 120 cm palet 1,25 palet sayılır.
         </p>
       </div>
     </div>
@@ -389,8 +379,10 @@ const DateTimeStep: React.FC<{
 
 const SummaryStep: React.FC<{
   formData: ReservationData;
-  estimatedCost: number;
-}> = ({ formData, estimatedCost }) => (
+}> = ({ formData }) => {
+  const estimate = estimatePalletCost(formData.palletCount, formData.plannedDuration);
+
+  return (
   <div className="space-y-6">
     <h3 className="text-2xl font-bold mb-6">Rezervasyon Özeti</h3>
     
@@ -438,27 +430,41 @@ const SummaryStep: React.FC<{
       </div>
     </div>
 
-    {/* Maliyet Hesaplaması */}
+    {/* Tahmini tutar */}
     <div className="bg-primary/10 border border-primary/20 rounded-lg p-6">
-      <h4 className="text-lg font-semibold mb-4">Tahmini Maliyet</h4>
+      <h4 className="text-lg font-semibold mb-4">Tahmini Tutar (KDV hariç)</h4>
       <div className="space-y-2 text-sm">
-        <div className="flex justify-between">
-          <span>Günlük Ücret (palet başı):</span>
-          <span>₺25</span>
+        <div className="flex justify-between gap-4">
+          <span>
+            Depolama: {estimate.pallets} palet × {estimate.days} gün × {formatTL(palletPrices.storagePerPalletDay)}
+          </span>
+          <span className="whitespace-nowrap font-medium">{formatTL(estimate.storage)}</span>
         </div>
-        <div className="flex justify-between">
-          <span>Toplam Süre:</span>
-          <span>{formData.palletCount} palet × {formData.plannedDuration} gün</span>
+        <div className="flex justify-between gap-4">
+          <span>
+            İndir-bindir (giriş ve çıkış): {estimate.pallets} palet × {formatTL(palletPrices.handlingPerPallet)}
+          </span>
+          <span className="whitespace-nowrap font-medium">{formatTL(estimate.handling)}</span>
         </div>
         <hr className="my-3" />
-        <div className="flex justify-between text-lg font-bold text-primary">
+        <div className="flex justify-between gap-4 text-lg font-bold">
           <span>Tahmini Toplam:</span>
-          <span>₺{estimatedCost.toLocaleString('tr-TR')}</span>
+          <span className="whitespace-nowrap">{formatTL(estimate.total)} + KDV</span>
         </div>
       </div>
       <p className="text-xs text-gray-600 mt-3">
-        * Bu tahmini bir hesaplamadır. Kesin fiyat rezervasyon onayında belirtilecektir.
+        * KDV hariç tahmindir; standart palet (80 × 120 cm, en fazla 170 cm) içindir. Kesin kapsam ve fiyat,
+        ürününüz ve palet ölçüleriniz görüldükten sonra teyit edilir.
       </p>
+      <p className="text-xs text-gray-600 mt-2">
+        Depolama bedeli, her gün depoda fiilen bulunan palet sayısı üzerinden hesaplanır. Asgari aylık tutar ve
+        palet taahhüdü yoktur.
+      </p>
+      {estimate.pallets > palletPrices.quoteAbovePallets && (
+        <p className="text-xs text-gray-600 mt-2">
+          {palletPrices.quoteAbovePallets} paletin üzerindeki talepler için kesin fiyat teklifle bildirilir.
+        </p>
+      )}
     </div>
 
     {/* Notlar */}
@@ -472,10 +478,11 @@ const SummaryStep: React.FC<{
     <div className="bg-green-50 border border-green-200 rounded-lg p-4">
       <p className="text-sm text-green-800">
         <strong>🎉 Son Adım!</strong> Rezervasyonunuzu oluşturmak için &quot;Rezervasyonu Oluştur&quot; butonuna tıklayın. 
-        Ekibimiz 2 saat içinde sizinle iletişime geçerek detayları onaylayacaktır.
+        Talebiniz bize ulaşınca sizi arar, giriş gününü ve saatini birlikte planlarız.
       </p>
     </div>
   </div>
-);
+  );
+};
 
 export default ReservationForm;
