@@ -2,8 +2,10 @@
  import Container from "@/components/Container";
  import SectionTitle from "@/components/SectionTitle";
  import ReservationForm from "@/components/ReservationForm";
+ import FaqList from "@/components/FaqList";
+ import { IFAQ } from "@/types";
  import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
- import { BsShieldCheck, BsClock, BsHeadset, BsPhone, BsWhatsapp, BsEnvelope, BsReceipt, BsBoxSeam, BsTruck, BsCalculator, BsUnlock, BsRulers, BsBoxes } from "react-icons/bs";
+ import { BsShieldCheck, BsClock, BsHeadset, BsPhone, BsWhatsapp, BsEnvelope } from "react-icons/bs";
  
  export const metadata = {
    title: "Rezervasyon – PaletDepo",
@@ -17,14 +19,8 @@
  // Fiyat listesindeki örnekle aynı: 10 palet, 30 gün
  const example = estimatePalletCost(10, 30);
 
- const reservationFaqs = [
+ const reservationFaqs: IFAQ[] = [
    {
-     icon: BsClock,
-     question: "Ne Kadar Sürede Başlayabilirim?",
-     answer: "Talebiniz bize ulaşınca sizi arar, giriş gününü ve saatini birlikte planlarız.",
-   },
-   {
-     icon: BsCalculator,
      question: "Ücret Nasıl Hesaplanır?",
      answer:
        `Depolama ${formatTL(palletPrices.storagePerPalletDay)} / palet / gün; her gün depoda fiilen bulunan palet sayısı üzerinden hesaplanır. ` +
@@ -33,17 +29,18 @@
        "Fiyatlar KDV hariçtir.",
    },
    {
-     icon: BsUnlock,
+     question: "Ne Kadar Sürede Başlayabilirim?",
+     answer: "Talebiniz bize ulaşınca sizi arar, giriş gününü ve saatini birlikte planlarız.",
+   },
+   {
      question: "Asgari Palet Sayısı ya da Taahhüt Var mı?",
      answer: "Asgari aylık tutar ve palet taahhüdü yoktur; palet sayınız azaldıkça depolama bedeli de düşer.",
    },
    {
-     icon: BsReceipt,
      question: "Ödeme Nasıl Yapılır?",
      answer: "Ay içindeki hizmetler takip eden ayın başında faturalanır; ödeme en geç o ayın 10'unda yapılır.",
    },
    {
-     icon: BsBoxSeam,
      question: "Hangi Ürünleri Depolayabilirim?",
      answer:
        "Depomuz kapalı, kuru ve oda sıcaklığındadır; paletli ya da paletlenebilen kuru yük kabul edilir. " +
@@ -51,21 +48,18 @@
        "Depomuz gümrüklü antrepo değildir; gümrük işlemleri tamamlanmış ürün kabul edilir.",
    },
    {
-     icon: BsRulers,
      question: "Paletim Standart Değilse?",
      answer:
        "Standart palet 80 × 120 cm, yükseklik en fazla 170 cm'dir. Standart dışı palet, ölçüsüne göre palet eşdeğerine çevrilir; " +
        "örneğin 100 × 120 cm palet 1,25 palet sayılır.",
    },
    {
-     icon: BsBoxes,
      question: "Ürünlerim Paletsiz Gelirse?",
      answer:
        `Paletsiz ya da dökme gelen yükü elle indirir ve paletleriz: ${formatTL(palletPrices.manualUnloadPerPallet)} / palet. ` +
        `Bu paletlerin çıkışında forkliftle yükleme ${formatTL(palletPrices.forkliftMovePerPallet)} / palet alınır.`,
    },
    {
-     icon: BsTruck,
      question: "Nakliye Hizmeti Var mı?",
      answer: "Nakliye ve gümrük bu fiyatlara dahil değildir; ihtiyacınız olursa iş ortaklarımıza yönlendirebiliriz.",
    },
@@ -88,17 +82,17 @@
            {/* Feature Highlights */}
            <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-12">
              <div className="flex flex-col items-center text-center p-4">
-               <BsShieldCheck className="w-8 h-8 text-primary mb-3" />
+               <BsShieldCheck className="w-8 h-8 text-secondary mb-3" />
                <h3 className="font-semibold mb-2">Güvenli Depolama</h3>
                <p className="text-sm text-foreground-accent">7/24 güvenlik, sigorta kapsamı</p>
              </div>
              <div className="flex flex-col items-center text-center p-4">
-               <BsClock className="w-8 h-8 text-primary mb-3" />
+               <BsClock className="w-8 h-8 text-secondary mb-3" />
                <h3 className="font-semibold mb-2">Hızlı Başlangıç</h3>
                <p className="text-sm text-foreground-accent">Giriş gününü birlikte planlarız</p>
              </div>
              <div className="flex flex-col items-center text-center p-4">
-               <BsHeadset className="w-8 h-8 text-primary mb-3" />
+               <BsHeadset className="w-8 h-8 text-secondary mb-3" />
                <h3 className="font-semibold mb-2">Uzman Destek</h3>
                <p className="text-sm text-foreground-accent">Özel müşteri temsilcisi</p>
              </div>
@@ -118,7 +112,7 @@
              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                <a 
                  href="tel:+902127584214" 
-                 className="bg-secondary text-white px-6 py-3 rounded-full hover:bg-blue-600 transition"
+                 className="bg-primary hover:bg-primary-accent text-black font-semibold px-6 py-3 rounded-full transition"
                >
                <BsPhone className="inline mr-2" /> 0 (212) 758 42 14
 
@@ -127,13 +121,13 @@
                  href="https://wa.me/905379527145" 
                  target="_blank" 
                  rel="noopener noreferrer"
-                 className="bg-green-600 text-white px-6 py-3 rounded-full hover:bg-green-700 transition"
+                 className="bg-white hover:bg-gray-200 text-gray-900 font-semibold border border-gray-200 px-6 py-3 rounded-full transition"
                >
-               <BsWhatsapp className="inline mr-2" /> WhatsApp ile Yaz
+               <BsWhatsapp className="inline mr-2 text-green-600" /> WhatsApp ile Yaz
                </a>
                <a 
                  href="mailto:rezervasyon@paletdepo.com"
-                 className="bg-primary text-black px-6 py-3 rounded-full hover:bg-primary-accent transition"
+                 className="bg-white hover:bg-gray-200 text-gray-900 font-semibold border border-gray-200 px-6 py-3 rounded-full transition"
                >
                 <BsEnvelope className="inline mr-2" /> E-posta Gönder
                </a>
@@ -146,17 +140,12 @@
            <SectionTitle>
              <h2 className="text-center mb-8">Rezervasyon Hakkında</h2>
            </SectionTitle>
-           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-             {reservationFaqs.map(({ icon: Icon, question, answer }) => (
-               <div key={question} className="bg-white border border-gray-200 rounded-lg p-6">
-                 <h4 className="font-semibold mb-3 flex items-center">
-                   <Icon className="w-5 h-5 text-primary mr-2 shrink-0" />
-                   {question}
-                 </h4>
-                 <p className="text-sm text-foreground-accent">{answer}</p>
-               </div>
-             ))}
-           </div>
+           <FaqList
+             items={reservationFaqs}
+             className="w-full max-w-3xl mx-auto border-b"
+             defaultOpenIndex={0}
+             keepAnswersInPage
+           />
          </section>
        </Container>
      </div>

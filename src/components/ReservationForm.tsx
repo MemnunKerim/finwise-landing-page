@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { 
-  BsCheckCircleFill, 
+  BsCheckLg, 
   BsArrowLeft, 
   BsArrowRight, 
   BsCalendarDate,
@@ -130,30 +130,39 @@ const ReservationForm: React.FC = () => {
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
-      {/* Progress Bar */}
-      <div className="mb-8">
-        <div className="flex items-center justify-between mb-4">
-          {steps.map((step, index) => (
-            <div key={step.id} className="flex items-center">
-              <div className={`flex items-center justify-center w-14 h-14 rounded-full ${
-                currentStep >= step.id 
-                  ? 'bg-primary text-black' 
-                  : 'bg-gray-200 text-gray-500'
-              }`}>
-                {currentStep > step.id ? <BsCheckCircleFill size={32} /> : <step.icon size={32} />}
-              </div>
-              {index < steps.length - 1 && (
-                <div className={`flex-1 h-1 mx-4 ${
-                  currentStep > step.id ? 'bg-primary' : 'bg-gray-200'
-                }`} />
+      {/* Adım göstergesi */}
+      <ol className="relative isolate flex items-start mb-8">
+        {steps.map((step, index) => {
+          const done = currentStep > step.id;
+          const active = currentStep === step.id;
+          return (
+            <li
+              key={step.id}
+              aria-current={active ? "step" : undefined}
+              className="relative flex-1 flex flex-col items-center"
+            >
+              {index > 0 && (
+                <span
+                  aria-hidden="true"
+                  className={`absolute top-6 right-1/2 w-full h-0.5 ${
+                    currentStep >= step.id ? 'bg-primary' : 'bg-gray-200'
+                  }`}
+                />
               )}
-            </div>
-          ))}
-        </div>
-        <p className="text-center text-lg font-semibold">
-          {steps[currentStep - 1].title}
-        </p>
-      </div>
+              <span className={`relative z-10 flex items-center justify-center w-12 h-12 rounded-full ${
+                done || active ? 'bg-primary text-black' : 'bg-hero-background text-gray-500'
+              }`}>
+                {done ? <BsCheckLg size={22} /> : <step.icon size={22} />}
+              </span>
+              <span className={`mt-2 px-1 text-xs sm:text-sm text-center ${
+                active ? 'font-semibold text-foreground' : 'text-foreground-accent'
+              }`}>
+                {step.title}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
 
       {/* Form Steps */}
       <AnimatePresence mode="wait">
@@ -186,7 +195,7 @@ const ReservationForm: React.FC = () => {
           <button
             onClick={nextStep}
             disabled={!validateStep(currentStep)}
-            className="flex items-center gap-2 px-6 py-3 bg-primary text-black rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-primary-accent transition"
+            className="flex items-center gap-2 px-8 py-3 bg-primary text-black font-semibold rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-primary-accent transition"
           >
             İleri <BsArrowRight />
           </button>
@@ -194,7 +203,7 @@ const ReservationForm: React.FC = () => {
           <button
             onClick={handleSubmit}
             disabled={!validateStep(currentStep) || submitting}
-            className="flex items-center gap-2 px-8 py-3 bg-secondary text-white rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-blue-600 transition"
+            className="flex items-center gap-2 px-8 py-3 bg-primary text-black font-semibold rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-primary-accent transition"
           >
             {submitting ? 'Gönderiliyor...' : 'Rezervasyonu Oluştur'}
           </button>
@@ -222,7 +231,7 @@ const PersonalInfoStep: React.FC<{
   updateFormData: (field: keyof ReservationData, value: string | number) => void;
 }> = ({ formData, updateFormData }) => (
   <div className="space-y-6">
-    <h3 className="text-2xl font-bold mb-6">Kişisel ve Şirket Bilgileri</h3>
+    <h3 className="text-2xl font-semibold mb-6">Kişisel ve Şirket Bilgileri</h3>
     
     <div className="grid md:grid-cols-2 gap-4">
       <input
@@ -278,7 +287,7 @@ const ReservationDetailsStep: React.FC<{
   updateFormData: (field: keyof ReservationData, value: string | number) => void;
 }> = ({ formData, updateFormData }) => (
   <div className="space-y-6">
-    <h3 className="text-2xl font-bold mb-6">Rezervasyon Detayları</h3>
+    <h3 className="text-2xl font-semibold mb-6">Rezervasyon Detayları</h3>
     
     <div className="grid md:grid-cols-2 gap-6">
       <div>
@@ -294,13 +303,13 @@ const ReservationDetailsStep: React.FC<{
         <p className="text-xs text-gray-500 mt-1">Minimum 1 palet</p>
       </div>
 
-      <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
-        <h4 className="font-semibold text-blue-800 mb-2">💡 Bilgi</h4>
-        <p className="text-sm text-blue-700">
+      <div className="bg-hero-background rounded-lg p-4">
+        <h4 className="font-semibold mb-2">Palet Ölçüsü</h4>
+        <p className="text-sm text-foreground-accent">
           Standart palet: 80 × 120 cm, yükseklik en fazla 170 cm<br />
           Maksimum ağırlık: 1000 kg/palet
         </p>
-        <p className="text-sm text-blue-700 mt-2">
+        <p className="text-sm text-foreground-accent mt-2">
           Standart dışı palet, ölçüsüne göre palet eşdeğerine çevrilir; örneğin 100 × 120 cm palet 1,25 palet sayılır.
         </p>
       </div>
@@ -330,7 +339,7 @@ const DateTimeStep: React.FC<{
 
   return (
     <div className="space-y-6">
-      <h3 className="text-2xl font-bold mb-6">Tarih ve Süre Planlaması</h3>
+      <h3 className="text-2xl font-semibold mb-6">Tarih ve Süre Planlaması</h3>
       
       <div className="grid md:grid-cols-2 gap-6">
         <div>
@@ -366,9 +375,9 @@ const DateTimeStep: React.FC<{
         </div>
       </div>
 
-      <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
-        <h4 className="font-semibold text-yellow-800 mb-2">📅 Planlama Bilgisi</h4>
-        <p className="text-sm text-yellow-700">
+      <div className="bg-hero-background rounded-lg p-4">
+        <h4 className="font-semibold mb-2">Planlama Bilgisi</h4>
+        <p className="text-sm text-foreground-accent">
           Seçtiğiniz süre tahmini bir süredir. İhtiyaçlarınıza göre süreyi uzatabilir veya erken teslim alabilirsiniz.
           Kesin süre ve koşullar rezervasyon onayında belirtilecektir.
         </p>
@@ -384,12 +393,12 @@ const SummaryStep: React.FC<{
 
   return (
   <div className="space-y-6">
-    <h3 className="text-2xl font-bold mb-6">Rezervasyon Özeti</h3>
+    <h3 className="text-2xl font-semibold mb-6">Rezervasyon Özeti</h3>
     
     <div className="grid md:grid-cols-2 gap-8">
       {/* Müşteri Bilgileri */}
-      <div className="bg-gray-50 rounded-lg p-6">
-        <h4 className="text-lg font-semibold mb-4 text-gray-800">Müşteri Bilgileri</h4>
+      <div className="bg-hero-background rounded-lg p-6">
+        <h4 className="text-lg font-semibold mb-4">Müşteri Bilgileri</h4>
         <div className="space-y-2 text-sm">
           <div className="flex justify-between">
             <span className="font-medium">Ad Soyad:</span>
@@ -411,8 +420,8 @@ const SummaryStep: React.FC<{
       </div>
 
       {/* Rezervasyon Detayları */}
-      <div className="bg-gray-50 rounded-lg p-6">
-        <h4 className="text-lg font-semibold mb-4 text-gray-800">Rezervasyon Detayları</h4>
+      <div className="bg-hero-background rounded-lg p-6">
+        <h4 className="text-lg font-semibold mb-4">Rezervasyon Detayları</h4>
         <div className="space-y-2 text-sm">
           <div className="flex justify-between">
             <span className="font-medium">Palet Sayısı:</span>
@@ -469,18 +478,16 @@ const SummaryStep: React.FC<{
 
     {/* Notlar */}
     {formData.note && (
-      <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
-        <h4 className="font-semibold text-blue-800 mb-2">Ek Notlarınız</h4>
-        <p className="text-sm text-blue-700">{formData.note}</p>
+      <div className="bg-hero-background rounded-lg p-4">
+        <h4 className="font-semibold mb-2">Ek Notlarınız</h4>
+        <p className="text-sm text-foreground-accent">{formData.note}</p>
       </div>
     )}
 
-    <div className="bg-green-50 border border-green-200 rounded-lg p-4">
-      <p className="text-sm text-green-800">
-        <strong>🎉 Son Adım!</strong> Rezervasyonunuzu oluşturmak için &quot;Rezervasyonu Oluştur&quot; butonuna tıklayın. 
-        Talebiniz bize ulaşınca sizi arar, giriş gününü ve saatini birlikte planlarız.
-      </p>
-    </div>
+    <p className="text-sm text-foreground-accent">
+      <strong className="text-foreground">Son adım:</strong> Rezervasyonunuzu oluşturmak için &quot;Rezervasyonu Oluştur&quot; butonuna tıklayın.
+      Talebiniz bize ulaşınca sizi arar, giriş gününü ve saatini birlikte planlarız.
+    </p>
   </div>
   );
 };
