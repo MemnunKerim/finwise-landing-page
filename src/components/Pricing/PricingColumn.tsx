@@ -9,7 +9,7 @@ interface Props {
 }
 
 const PricingColumn: React.FC<Props> = ({ tier, highlight }: Props) => {
-    const { name, price, features, description, cta } = tier;
+    const { name, price, features, featuresTitle, description, cta } = tier;
 
     return (
         <div className={clsx("w-full max-w-sm mx-auto bg-white rounded-xl border border-gray-200 lg:max-w-full", { "shadow-lg": highlight })}>
@@ -33,11 +33,11 @@ const PricingColumn: React.FC<Props> = ({ tier, highlight }: Props) => {
 
             </div>
             <div className="p-6 mt-1">
-                <p className="font-bold mb-0">ÖNE ÇIKAN ÖZELLİKLER</p>
+                <p className="font-bold mb-4">{featuresTitle ?? "ÖNE ÇIKAN ÖZELLİKLER"}</p>
                 <ul className="space-y-4 mb-8">
                     {features.map((feature, index) => (
                         <li key={index} className="flex items-center">
-                            <BsFillCheckCircleFill className="h-5 w-5 text-secondary mr-2" />
+                            <BsFillCheckCircleFill className="h-5 w-5 text-secondary mr-2 shrink-0" />
                             <span className="text-foreground-accent">{feature}</span>
                         </li>
                     ))}

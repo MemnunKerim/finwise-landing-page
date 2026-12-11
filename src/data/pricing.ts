@@ -1,31 +1,38 @@
 import { IPricing } from "@/types";
+import { formatTL, palletPrices } from "./palletPrices";
 
+/* Rakamlar palletPrices.ts dosyasından gelir; kartlarda elle fiyat yazılmaz. */
 export const tiers: IPricing[] = [
   {
-    name: "B2B‑Günlük",
-    price: "₺30 / palet / gün",
+    name: "Palet Depolama",
+    price: `${formatTL(palletPrices.storagePerPalletDay)} / palet / gün`,
     description:
-      "Palet başına günlük ücret. Minimum süre yok, kaç gün depolarsanız o kadar ödersiniz.",
+      "Her gün depoda fiilen bulunan palet sayısı üzerinden hesaplanır; kaç gün depolarsanız o kadar ödersiniz.",
+    featuresTitle: "ÖNE ÇIKANLAR",
     features: [
-      "Günlük fiyatlandırma",
-      "Anında rezervasyon paneli",
-      "Gerçek zamanlı stok takibi",
-      "7/24 depo erişimi",
-    ],
-    cta: { text: "Rezervasyon", href: "/rezervasyon" },
-  },
-  {
-    name: "B2B‑Abonelik",
-    price: "₺750 / palet / ay",
-    description:
-      "Düzenli depolama yapan firmalar için sabit aylık ücret. Maliyetleri önceden planlayın.",
-    features: [
-      "Sabit aylık ücret",
-      "Öncelikli elleçleme",
-      "Aylık envanter raporu",
-      "Özel müşteri temsilcisi",
+      "Asgari aylık tutar yok",
+      "Palet taahhüdü yok",
+      "Standart palet: 80 × 120 cm, en fazla 170 cm",
+      "Depo yönetim sistemi ve stok raporu ücretsiz",
     ],
     highlight: true,
     cta: { text: "Rezervasyon", href: "/rezervasyon" },
   },
+  {
+    name: "İndir-Bindir",
+    price: `${formatTL(palletPrices.handlingPerPallet)} / palet`,
+    description:
+      "Forkliftle indirme ve yükleme için tek bedeldir; her palet için girişte bir kez alınır.",
+    featuresTitle: "AYRINTILAR VE EK İŞLER",
+    features: [
+      `Forkliftle indirme ${formatTL(palletPrices.forkliftMovePerPallet)} + yükleme ${formatTL(palletPrices.forkliftMovePerPallet)}`,
+      `Paletsiz yük: elle indirme ${formatTL(palletPrices.manualUnloadPerPallet)} / palet`,
+      `Palet streçleme (isteğe bağlı): ${formatTL(palletPrices.stretchWrapPerPallet)} / palet`,
+      `Barkod etiketi (isteğe bağlı): ${formatTL(palletPrices.barcodeLabelEach)} / etiket`,
+    ],
+    cta: { text: "Fiyat Teklifi Al", href: "/iletisim" },
+  },
 ];
+
+export const pricingNote =
+  "Fiyatlar TL'dir ve KDV hariçtir; standart palet içindir. Kesin kapsam ve fiyat, ürününüz ve palet ölçüleriniz görüldükten sonra teyit edilir.";

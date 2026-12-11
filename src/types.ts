@@ -26,6 +26,7 @@ export interface IPricing {
   name: string;
   price: string;            // "₺15 / palet / gün" gibi tek string
   features: string[];
+  featuresTitle?: string;   // özellik listesinin başlığı
   description?: string;     // (yeni) kısa açıklama satırı
   highlight?: boolean;
   cta?: { text: string; href: string };   // (yeni) butonda kullanılacak

@@ -11,6 +11,10 @@ export const palletPrices = {
   forkliftMovePerPallet: 175,
   /** Paletsiz ya da dökme gelen yükün elle indirilip paletlenmesi: TL / palet. */
   manualUnloadPerPallet: 400,
+  /** Palet streçleme (isteğe bağlı): TL / palet. Streç malzemesi dahil. */
+  stretchWrapPerPallet: 250,
+  /** Barkod etiketi (isteğe bağlı): TL / etiket. */
+  barcodeLabelEach: 5,
   /** Bu sayının üzerindeki talepte kesin fiyat teklifle bildirilir. */
   quoteAbovePallets: 100,
 } as const;

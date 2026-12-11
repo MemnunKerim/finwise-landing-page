@@ -1,4 +1,5 @@
 import { IFAQ } from "@/types";
+import { formatTL, palletPrices } from "./palletPrices";
 
 export const faqs: IFAQ[] = [
 {
@@ -19,7 +20,9 @@ export const faqs: IFAQ[] = [
   {
     question: "Fiyatlandırma nasıl hesaplanıyor?",
     answer:
-      "Günlük modelde paletiniz depoda kaç gün kaldıysa o kadar ücret ödersiniz. Abonelik modelinde ise palet başı sabit aylık ücret uygulanır; fatura dönemi sonunda otomatik kesilir."
+      `Depolama ${formatTL(palletPrices.storagePerPalletDay)} / palet / gün; her gün depoda fiilen bulunan palet sayısı üzerinden hesaplanır. ` +
+      `İndir-bindir ${formatTL(palletPrices.handlingPerPallet)} / palet; giriş ve çıkış için tek bedeldir, girişte bir kez alınır. ` +
+      "Ay içindeki hizmetler takip eden ayın başında faturalanır. Fiyatlar KDV hariçtir."
   },
   {
     question: "Paletlerim sigortalı mı?",
