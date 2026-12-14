@@ -13,6 +13,30 @@ const nextConfig = {
         destination: 'https://www.paletdepo.com/:path*',
         permanent: true,
       },
+      // paletdepo.com.tr aynı siteyi ikinci adres olarak sunmasın:
+      // arama motorları tek adres görsün, formlar izinli alan adından gitsin.
+      {
+        source: '/:path*',
+        has: [
+          {
+            type: 'host',
+            value: 'paletdepo.com.tr',
+          },
+        ],
+        destination: 'https://www.paletdepo.com/:path*',
+        permanent: true,
+      },
+      {
+        source: '/:path*',
+        has: [
+          {
+            type: 'host',
+            value: 'www.paletdepo.com.tr',
+          },
+        ],
+        destination: 'https://www.paletdepo.com/:path*',
+        permanent: true,
+      },
     ]
   },
   async headers() {

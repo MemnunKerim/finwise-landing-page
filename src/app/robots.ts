@@ -5,7 +5,9 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/api/', '/admin/', '/_next/'],
+      // /_next/ yasaklanmaz: stil, betik, yazı tipi ve görseller oradan gelir;
+      // yasaklanınca Googlebot sayfayı stilsiz işler.
+      disallow: ['/api/', '/admin/'],
     },
     sitemap: 'https://www.paletdepo.com/sitemap.xml',
   }

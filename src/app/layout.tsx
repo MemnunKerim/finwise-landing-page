@@ -67,8 +67,6 @@ const schemaData = {
       "telephone": "+902127584214",
       "email": "selam@paletdepo.com",
 
-      "industry": "Logistics and Storage",
-      "category": "Pallet Storage Service",
       "foundingDate": "2020",
       "currenciesAccepted": "TRY",
       "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer"],
@@ -78,17 +76,18 @@ const schemaData = {
         "streetAddress": "Zafer Mah. 118.Sk. No 10",
         "addressLocality": "Esenyurt",
         "addressRegion": "İstanbul",
-        "postalCode": "34197",
-        "addressCountry": "TR",
-        "addressCountryCode": "TR"
+        "postalCode": "34513",
+        "addressCountry": "TR"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 41.0214,
-        "longitude": 28.6736,
+        "latitude": 41.0229381,
+        "longitude": 28.6840043,
         "address": "Zafer Mah. 118.Sk. No 10, Esenyurt, İstanbul"
 
       },
+      "hasMap": "https://www.google.com/maps?cid=5797753440602576799",
+      "parentOrganization": { "@id": "https://www.paletdepo.com/#organization" },
 "areaServed": [
   {
     "@type": "Place",
@@ -125,9 +124,9 @@ const schemaData = {
   {
     "@type": "GeoCircle",
     "geoMidpoint": {
-      "@type": "GeoCoordinates", 
-      "latitude": 41.0214,
-      "longitude": 28.6736
+      "@type": "GeoCoordinates",
+      "latitude": 41.0229381,
+      "longitude": 28.6840043
     },
     "geoRadius": "100000",
     "description": "İstanbul merkezli 100km yarıçapında hizmet alanı"
@@ -154,45 +153,22 @@ const schemaData = {
               "name": "Günlük Palet Depolama",
               "description": "Günlük bazda esnek palet depolama hizmeti"
             }
-          },
-          {
-            "@type": "Offer", 
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Aylık Palet Aboneliği",
-              "description": "Sabit aylık ücretli palet depolama aboneliği"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service", 
-              "name": "Lojistik ve Nakliye",
-              "description": "İstanbul genelinde palet nakliye hizmeti"
-            }
           }
         ]
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "50",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/paletdepo",
-        "https://www.instagram.com/paletdepo",
-        "https://www.facebook.com/paletdepo"
-      ]
+      }
     },
     {
       "@type": "Organization",
-      "@id": "https://www.paletdepo.com/#organization", 
+      "@id": "https://www.paletdepo.com/#organization",
       "name": "Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.",
       "legalName": "Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.",
       "url": "https://www.paletdepo.com",
       "logo": "https://www.paletdepo.com/images/logo.png",
+      "sameAs": [
+        "https://www.instagram.com/memnun_depo/",
+        "https://www.linkedin.com/company/memnun-depo/",
+        "https://www.facebook.com/p/Memnun-Depo-61564830910189/"
+      ],
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+902127584214",
