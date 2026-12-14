@@ -5,16 +5,16 @@
  import FaqList from "@/components/FaqList";
  import { IFAQ } from "@/types";
  import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
+ import { pageMetadata } from "@/lib/seo";
  import { BsShieldCheck, BsClock, BsHeadset, BsPhone, BsWhatsapp, BsEnvelope } from "react-icons/bs";
  
- export const metadata = {
-   title: "Rezervasyon – PaletDepo",
-   description: "PaletDepo'da depo alanınızı hemen rezerve edin. Detaylı ürün bilgileri ile güvenli depolama.",
+ export const metadata = pageMetadata({
+   title: "Palet Depolama Rezervasyonu: Depoda Yer Ayırtın – PaletDepo",
+   description:
+     "Esenyurt'taki depomuzda paletleriniz için yer ayırtın. Palet sayısını, başlangıç tarihini ve süreyi yazın; sizi arayıp giriş gününü birlikte planlayalım.",
    keywords: "palet rezervasyon, depo rezervasyon, esenyurt depo, palet depolama rezervasyonu",
-   alternates: {
-     canonical: "https://www.paletdepo.com/rezervasyon",
-   },
- };
+   path: "/rezervasyon",
+ });
  
  // Fiyat listesindeki örnekle aynı: 10 palet, 30 gün
  const example = estimatePalletCost(10, 30);

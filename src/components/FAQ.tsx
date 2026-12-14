@@ -15,7 +15,7 @@ const FAQ: React.FC = () => {
                     <p className="lg:mt-10 text-foreground-accent text-center lg:text-left">
                         Herhangi birşeyi sor!
                     </p>
-                    <a href="mailto:" className="mt-3 block text-xl lg:text-4xl text-secondary font-semibold hover:underline text-center lg:text-left">selam@paletdepo.com</a>
+                    <a href="mailto:selam@paletdepo.com" className="mt-3 block text-xl lg:text-4xl text-secondary font-semibold hover:underline text-center lg:text-left">selam@paletdepo.com</a>
                 </div>
 
                 <FaqList items={faqs} />

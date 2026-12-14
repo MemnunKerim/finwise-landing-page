@@ -2,15 +2,14 @@ import Container from "@/components/Container";
 import SectionTitle from "@/components/SectionTitle";
 import Image from "next/image";
 import Link from "next/link";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "İstanbul Palet Depo Hizmetleri - Esenyurt, Büyükçekmece, Beylikdüzü | PaletDepo",
   description: "İstanbul'un her bölgesinde palet depolama hizmetleri. Esenyurt merkezli depomuzda Büyükçekmece, Beylikdüzü, Avcılar ve tüm İstanbul'dan paletleri güvenle saklayın.",
   keywords: "istanbul palet depo, esenyurt depo, büyükçekmece lojistik, beylikdüzü palet, avcılar depolama",
-  alternates: {
-    canonical: "https://www.paletdepo.com/bolgeler",
-  },
-};
+  path: "/bolgeler",
+});
 
 // Bölge verileri
 const regions = [

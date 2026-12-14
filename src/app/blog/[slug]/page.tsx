@@ -6,6 +6,8 @@ import { remark } from 'remark';
 import html from 'remark-html';
 import Image from 'next/image';
 import Breadcrumb from "@/components/Breadcrumb";
+import { siteDetails } from "@/data/siteDetails";
+import { defaultShareImage, shareLocale } from "@/lib/seo";
 
 interface Props {
   params: { slug: string };
@@ -14,6 +16,13 @@ interface Props {
 /* export için gereken statik paramlar */
 export const generateStaticParams = () =>
   blogPosts.map((p) => ({ slug: p.slug }));
+
+/* Listede olmayan yazı adresi doğrudan 404 sayfasına düşer */
+export const dynamicParams = false;
+
+/* Paylaşım görseli: public/images/og/blog-<kısa ad>.jpg (1200×630).
+   Yeni yazı eklenince aynı adla bir görsel konmalı; yoksa paylaşımda görsel çıkmaz. */
+const shareImagePath = (slug: string) => `/images/og/blog-${slug}.jpg`;
 
 export async function generateMetadata({ params }: Props) {
   const post = await getBlogPost(params.slug);
@@ -25,9 +34,8 @@ export async function generateMetadata({ params }: Props) {
     };
   }
 
-  const blogImageUrl = `/images/blog-${post.slug.replace(/-/g, '')}.png`;
-  const fallbackImageUrl = '/images/warehouse-hero.webp';
-  
+  const blogImageUrl = shareImagePath(post.slug);
+
   return {
     title: `${post.title} – PaletDepo Blog`,
     description: post.excerpt,
@@ -40,6 +48,8 @@ export async function generateMetadata({ params }: Props) {
       title: `${post.title} – PaletDepo`,
       description: post.excerpt,
       url: `https://www.paletdepo.com/blog/${post.slug}`,
+      siteName: siteDetails.siteName,
+      locale: shareLocale,
       type: 'article',
       publishedTime: post.date,
       authors: ['PaletDepo Ekibi'],
@@ -49,12 +59,6 @@ export async function generateMetadata({ params }: Props) {
           width: 1200,
           height: 630,
           alt: post.title,
-        },
-        {
-          url: `https://www.paletdepo.com${fallbackImageUrl}`,
-          width: 1200,
-          height: 675,
-          alt: 'PaletDepo - Palet Depolama Hizmetleri',
         },
       ],
     },
@@ -73,7 +77,7 @@ export default async function BlogPost({ params }: Props) {
   if (!post) return notFound();
 
   // Blog için JSON-LD Schema
-  const blogImageUrl = `/images/blog-${post.slug.replace(/-/g, '')}.png`;
+  const blogImageUrl = shareImagePath(post.slug);
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -81,7 +85,7 @@ export default async function BlogPost({ params }: Props) {
     "description": post.excerpt,
     "image": [
       `https://www.paletdepo.com${blogImageUrl}`,
-      "https://www.paletdepo.com/images/warehouse-hero.webp"
+      `https://www.paletdepo.com${defaultShareImage.url}`
     ],
     "datePublished": post.date,
     "dateModified": post.date,

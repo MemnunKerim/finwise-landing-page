@@ -1,11 +1,12 @@
-export const metadata = {
-    title: "İletişim – PaletDepo",
-    description: "Bize hemen ulaşın, teklif alın.",
-    alternates: {
-      canonical: "https://www.paletdepo.com/iletisim",
-    },
-  };
 import CTA from "@/components/CTA";
+import { ctaDetails } from "@/data/cta";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "İletişim ve Teklif Formu – PaletDepo, Esenyurt İstanbul",
+  description: `Palet depolama için teklif alın: formu doldurun, sizi arayalım. Telefon ${ctaDetails.phone}, e-posta ${ctaDetails.email}. Depomuz İstanbul Esenyurt'ta.`,
+  path: "/iletisim",
+});
 /*  const IletisimPage = () => (
     <div className="pt-24 pb-16 max-w-xl mx-auto text-center space-y-6">
       <h1 className="text-4xl font-bold">İletişim</h1>
@@ -30,7 +31,7 @@ import CTA from "@/components/CTA";
   */
 const IletisimPage = () => (
   <div className="pt-12 pb-16 max-w-6xl mx-auto text-center space-y-6">
-    <CTA />
+    <CTA headingLevel="h1" />
   </div>
 );
 

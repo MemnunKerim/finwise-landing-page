@@ -26,12 +26,6 @@ const WhatsAppFloating: React.FC = () => {
   const message = "Merhaba! PaletDepo hizmetleri hakkında bilgi almak istiyorum.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
-  const handleClick = () => {
-    console.log('WhatsApp button clicked!'); // Debug için
-    console.log('WhatsApp URL:', whatsappUrl); // Debug için
-    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-  };
-
   return (
     <AnimatePresence>
       {isVisible && (
@@ -61,19 +55,21 @@ const WhatsAppFloating: React.FC = () => {
           </AnimatePresence>
 
           {/* Ana WhatsApp Butonu */}
-          <motion.button
+          <motion.a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             initial={{ scale: 0, rotate: 180 }}
             animate={{ scale: 1, rotate: 0 }}
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.95 }}
-            onClick={handleClick}
             onMouseEnter={() => setShowTooltip(true)}
             onMouseLeave={() => setShowTooltip(false)}
             className="bg-green-500 hover:bg-green-600 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg transition-colors duration-200 cursor-pointer pointer-events-auto relative"
             aria-label="WhatsApp ile iletişime geç"
           >
             <BsWhatsapp size={24} />
-          </motion.button>
+          </motion.a>
 
           {/* Pulse animasyonu */}
           <motion.div

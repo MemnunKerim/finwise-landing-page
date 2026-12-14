@@ -55,19 +55,21 @@ export async function getBlogPost(slug: string): Promise<BlogPost | null> {
     }
 
     const fileContents = fs.readFileSync(fullPath, 'utf8');
-    const { data, content } = matter(fileContents);
+    const { data, content: rawContent } = matter(fileContents);
+
+    // Başlık ve özet ham metinden çıkarılır (başlık satırı dahil).
+    const title = data.title || extractTitle(rawContent);
+    const excerpt = data.excerpt || extractExcerpt(rawContent);
+
+    // Sayfa şablonu başlığı zaten H1 olarak basar; gövdenin en başındaki
+    // "# Başlık" satırı çıkarılır ki sayfada tek H1 kalsın.
+    const content = stripLeadingTitle(rawContent);
 
     // Process markdown content to HTML
     const processedContent = await remark()
       .use(html, { sanitize: false })
       .process(content);
     const contentHtml = processedContent.toString();
-
-    // Extract first paragraph as excerpt if not provided
-    const excerpt = data.excerpt || extractExcerpt(content);
-
-    // Extract title from first heading if not in frontmatter
-    const title = data.title || extractTitle(content);
 
     // Create sections with dummy images
     const sections = createBlogSections(content, slug);
@@ -88,6 +90,10 @@ export async function getBlogPost(slug: string): Promise<BlogPost | null> {
     console.error(`Error loading blog post ${slug}:`, error);
     return null;
   }
+}
+
+function stripLeadingTitle(content: string): string {
+  return content.replace(/^\s*#\s+.+(\r?\n)+/, '');
 }
 
 function extractTitle(content: string): string {

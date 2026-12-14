@@ -10,6 +10,7 @@ export const services: IBenefit[] = [
     description:
       "Kendi geliştirdiğimiz MERN tabanlı WMS ile paletlerinizi anlık olarak izleyin ve raporlayın.",
     imageSrc: "/images/service-digital.jpg",              // sağ kolon resim için
+    imageAlt: "Canlı stok takibi: depoda tabletten stok grafiğine bakan görevli çizimi",
     bullets: [
       {
         title: "Canlı Stok Takibi",
@@ -40,6 +41,7 @@ export const services: IBenefit[] = [
     description:
       "Biriktirilen paletler, sevkiyata hazır TIR veya konteyner birim yük hâline getirilir; sayım ve kalite kontrolü sonrası gönderilir.",
     imageSrc: "/images/service-unitload.jpg",             // sol kolon resim
+    imageAlt: "Birim yük hazırlığı: forkliftle paletleri TIR'a hazırlayan görevli çizimi",
     bullets: [
       { title: "Palet Konsolidasyonu", description: "Farklı paletler tek sevkiyat için birleştirilir.", icon: <BsBoxSeam className="w-6 h-6 text-accent" /> },
       { title: "Sayım & Kontrol",   description: "Yüklemeden önce adet ve hasar kontrolü yapılır.",   icon: <BsGraphUpArrow className="w-6 h-6 text-accent" /> },
@@ -53,6 +55,7 @@ export const services: IBenefit[] = [
     description:
       "Dökme gelen ürünler paletlenir, köşebent ve streç ile güçlendirilir, plastik çemberle sabitlenir.",
     imageSrc: "/images/service-handling.jpg",             // sağ kolon resim
+    imageAlt: "Elleçleme ve palet güçlendirme: paleti streç filmle saran görevli çizimi",
     bullets: [
       { title: "Paletleme",     description: "Dökme ürünleri hızlıca palet üzerine yerleştiriyoruz.",         icon: <BsBoxSeam className="w-6 h-6 text-accent" /> },
       { title: "Köşebent & Streç", description: "Karton köşebent + streç film ile yük stabilitesi artırılır.", icon: <BsGraphUpArrow className="w-6 h-6 text-accent" /> },

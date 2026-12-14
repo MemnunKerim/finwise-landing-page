@@ -1,6 +1,12 @@
 import { ctaDetails } from "@/data/cta";
 import ContactForm from "./ContactForm";
-const CTA: React.FC = () => {
+interface Props {
+    /** İletişim sayfasında ana başlık olduğu için "h1"; varsayılan "h2". Görünüm aynıdır. */
+    headingLevel?: "h1" | "h2";
+}
+
+const CTA: React.FC<Props> = ({ headingLevel = "h2" }: Props) => {
+    const Heading = headingLevel;
     return (
         <section id="cta" className="mt-10 mb-5 lg:my-20">
             <div className="relative h-full w-full z-10 mx-auto py-12 sm:py-6">
@@ -10,7 +16,7 @@ const CTA: React.FC = () => {
                     </div>
 
                     <div className="h-full flex flex-col items-center justify-center text-white text-center px-5">
-                        <h2 className="text-2xl sm:text-3xl md:text-5xl md:leading-tight font-semibold mb-4 max-w-2xl">{ctaDetails.heading}</h2>
+                        <Heading className="text-2xl sm:text-3xl md:text-5xl md:leading-tight font-semibold mb-4 max-w-2xl">{ctaDetails.heading}</Heading>
 
                         <p className="mx-auto max-w-xl md:px-5">{ctaDetails.subheading}</p>
 
@@ -22,7 +28,7 @@ const CTA: React.FC = () => {
    {/* Ek iletişim bilgileri */}
     <p className="mt-4 text-sm text-gray-300">
       Sorularınız için&nbsp;
-      <a href={`tel:${ctaDetails.phone.replace(/\\s+/g, "")}`} className="underline">
+      <a href={`tel:${ctaDetails.phone.replace(/\s+/g, "")}`} className="underline">
         {ctaDetails.phone}
       </a>{" "}
       numaralı telefondan bizi arayabilir veya&nbsp;

@@ -47,7 +47,7 @@ export const childVariants = {
 };
 
 const BenefitSection: React.FC<Props> = ({ benefit, imageAtRight }: Props) => {
-    const { title, description, imageSrc, bullets } = benefit;
+    const { title, description, imageSrc, imageAlt, bullets } = benefit;
 
     return (
         <section className="benefit-section">
@@ -95,7 +95,7 @@ const BenefitSection: React.FC<Props> = ({ benefit, imageAtRight }: Props) => {
                     <div className={clsx("w-fit flex", { "justify-start": imageAtRight, "justify-end": !imageAtRight })}>
                         <Image
   src={imageSrc}
-  alt="Palet taşıyan forklift"                /* Alt‑text: görseli kısaca tanımlar */
+  alt={imageAlt}
   width={900}
   height={600}
   quality={100}

@@ -2,9 +2,9 @@ export const siteDetails = {
     siteName: 'PaletDepo',
     siteUrl: 'https://www.paletdepo.com',
     metadata: {
-        title: 'PaletDepo – Modern Palet Depolama Çözümleri',
+        title: "İstanbul Esenyurt'ta Palet Depolama – PaletDepo",
         description:
-        'Esenyurt merkezli depomuzda, İstanbul genelinde günlük, haftalık veya aylık güvenli palet depolama ve lojistik hizmetleri sunuyoruz. Büyükçekmece, Beylikdüzü, Avcılar bölgelerinde hızlı servis.',
+        "İstanbul Esenyurt'ta palet başı, günlük ücretle palet depolama. Asgari aylık tutar ve palet taahhüdü yok; kaç palet, kaç gün kalırsa o kadar ödersiniz.",
         keywords:
            'palet depolama, esenyurt depo, istanbul depo, istanbul palet depolama, depo kiralama',
         author: 'PaletDepo Ekibi',

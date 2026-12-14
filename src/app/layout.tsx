@@ -5,6 +5,7 @@ import { Source_Sans_3, Manrope } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { siteDetails } from '@/data/siteDetails';
+import { defaultShareImage, shareLocale } from '@/lib/seo';
 import WhatsAppFloating from "@/components/WhatsAppFloating";
 import "./globals.css";
 
@@ -23,21 +24,16 @@ export const metadata: Metadata = {
     title: siteDetails.metadata.title,
     description: siteDetails.metadata.description,
     url: siteDetails.siteUrl,
+    siteName: siteDetails.siteName,
+    locale: shareLocale,
     type: 'website',
-    images: [
-      {
-        url: '/images/warehouse-hero.webp',
-        width: 1200,
-        height: 675,
-        alt: siteDetails.siteName + ' - Palet Depolama Hizmetleri',
-      },
-    ],
+    images: [defaultShareImage],
   },
   twitter: {
     card: 'summary_large_image',
     title: siteDetails.metadata.title,
     description: siteDetails.metadata.description,
-    images: ['/images/warehouse-hero.webp'],
+    images: [defaultShareImage.url],
   },
 };
 

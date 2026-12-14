@@ -42,9 +42,9 @@ const Footer: React.FC = () => {
                 <div>
                     <h4 className="text-lg font-semibold mb-4">İletişim</h4>
 
-                    {footerDetails.email && <a href={`mailto:${footerDetails.email}`}  className="block text-foreground-accent hover:text-foreground">Email: {footerDetails.email}</a>}
+                    {footerDetails.email && <a href={`mailto:${footerDetails.email}`}  className="block text-foreground-accent hover:text-foreground">E-posta: {footerDetails.email}</a>}
 
-                    {footerDetails.telephone && <a href={`tel:${footerDetails.telephone}`} className="block text-foreground-accent hover:text-foreground">Phone: {footerDetails.telephone}</a>}
+                    {footerDetails.telephone && <a href={`tel:${footerDetails.telephone.replace(/\s+/g, "")}`} className="block text-foreground-accent hover:text-foreground">Telefon: {footerDetails.telephone}</a>}
                     {footerDetails.address && <h5 className="block text-foreground-accent hover:text-foreground">Adres: {footerDetails.address}</h5>}
                     
                     {footerDetails.socials && (
@@ -52,13 +52,15 @@ const Footer: React.FC = () => {
                             {Object.keys(footerDetails.socials).map(platformName => {
                                 if (platformName && footerDetails.socials[platformName]) {
                                     return (
-                                        <Link
+                                        <a
                                             href={footerDetails.socials[platformName]}
                                             key={platformName}
-                                            aria-label={platformName}
+                                            aria-label={`Memnun Depo ${platformName}`}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
                                         >
                                             {getPlatformIconByName(platformName)}
-                                        </Link>
+                                        </a>
                                     )
                                 }
                             })}

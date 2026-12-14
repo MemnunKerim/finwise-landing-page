@@ -22,14 +22,11 @@ export const footerDetails: {
     email: 'selam@paletdepo.com',
     telephone: "+90 212 758 42 14",
     address: "Zafer Mah. 118.Sk. No 10 Esenyurt / İstanbul  MEMNUN DEPO ",
+    // PaletDepo, Memnun Depo'nun markasıdır; sosyal hesaplar Memnun Depo'nundur.
+    // (Twitter/X hesabı olmadığı için simgesi kaldırıldı.)
     socials: {
-        // github: 'https://github.com',
-        // x: 'https://twitter.com/x',
-        twitter: 'https://twitter.com/Twitter',
-        facebook: 'https://facebook.com',
-        // youtube: 'https://youtube.com',
-        linkedin: 'https://www.linkedin.com',
-        // threads: 'https://www.threads.net',
-        instagram: 'https://www.instagram.com',
+        facebook: 'https://www.facebook.com/p/Memnun-Depo-61564830910189/',
+        linkedin: 'https://www.linkedin.com/company/memnun-depo/',
+        instagram: 'https://www.instagram.com/memnun_depo/',
     }
 }

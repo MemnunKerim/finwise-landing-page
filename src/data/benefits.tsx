@@ -16,6 +16,7 @@ export const benefits: IBenefit[] = [
     description:
       "Palet bazında kiralama modeli sayesinde talep dalgalanmalarında alan sorununuz ortadan kalkar. İhtiyaç duyduğunuz kadar depolama kullanır, iş yoğunluğunuza göre anında ölçeklenirsiniz.",
     imageSrc: "/images/benefit-flexibility.jpg", // 16:9 veya dikey depo raf fotoğrafı
+    imageAlt: "Raflı depoda koli yüklü palet taşıyan forklift",
     bullets: [
       {
         title: "Günlük / Haftalık / Aylık Seçenekler",
@@ -41,6 +42,7 @@ export const benefits: IBenefit[] = [
     description:
       "Kullanılmayan metrekareler için ödeme yapmayın. Sadece depolanan palet adedi ve süre üzerinden faturalandırma ile maliyetlerinizi %30'a varan oranlarda azaltın.",
     imageSrc: "/images/benefit-finance.jpg", // 16:9 veya dikey depo raf fotoğrafı
+    imageAlt: "Depoda tabletten rapor inceleyen yetkili, arkada forklift ve paletli raflar",
     bullets: [
       {
         title: "Kullandığın Kadar Öde",
@@ -67,6 +69,7 @@ export const benefits: IBenefit[] = [
     description:
       "Depolarımız 7/24 CCTV, yangın ve giriş kontrol sistemleri ile korunur. Eğitimli personel ile palet kabul, sayım ve çapraz kontroller standart süreçlere göre yapılır.",
     imageSrc: "/images/benefit-security.jpg", // 16:9 veya dikey depo raf fotoğrafı
+    imageAlt: "Güvenlik kamerası altında, paletli rafların arasında duran depo görevlisi",
     bullets: [
       {
         title: "7/24 CCTV & Sigorta",

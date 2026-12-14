@@ -3,14 +3,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { getAllBlogPosts } from "@/lib/blog";
 import Breadcrumb from "@/components/Breadcrumb";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "PaletDepo Blog",
-  description: "Palet depolama ve fulfillment dünyasından ipuçları",
-  alternates: {
-    canonical: "https://www.paletdepo.com/blog",
-  },
-};
+export const metadata = pageMetadata({
+  title: "Blog: Palet Depolama ve Lojistik Rehberleri – PaletDepo",
+  description:
+    "Palet depolama maliyeti, depo seçimi, stok takibi, cross-docking ve depo güvenliği üzerine rehber yazılar. PaletDepo blogundan depolama ipuçları.",
+  path: "/blog",
+});
 
 // Blog list sayfası için JSON-LD Schema
 const blogSchema = {
