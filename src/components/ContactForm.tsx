@@ -3,6 +3,8 @@
 
 import { useState, useEffect } from "react";
 
+import { trackEvent } from "@/lib/analytics";
+
 const ContactForm: React.FC = () => {
   const [submitting, setSubmitting] = useState(false);
   /* toast == null → görünmez | "success" | "error" */
@@ -51,6 +53,7 @@ const ContactForm: React.FC = () => {
         if (!res.ok) throw new Error("Bad Request");
         form.reset();            /* 👉 güvenli reset */
         setToast("success");
+        trackEvent("generate_lead", { lead_source: "contact_form" });
       })
       .catch(() => setToast("error"))
       .finally(() => setSubmitting(false));
@@ -136,9 +139,20 @@ const ContactForm: React.FC = () => {
 
       <label className="flex items-start gap-2 text-xs leading-snug">
         <input type="checkbox" name="kvkkConsent" value="true" required />
-        Kişisel verilerimin, tepe markamız Memnun Depo Nakliyat Lojistik San. ve Tic.
-        tarafından KVKK Aydınlatma Metni’nde açıklandığı şekilde işlenmesini
-        okudum ve onaylıyorum.
+        {/* Metin tek <span> içinde: etiket flex olduğu için bağlantı ayrı sütuna düşmesin. */}
+        <span>
+          Kişisel verilerimin, tepe markamız Memnun Depo Nakliyat Lojistik San. ve Tic.
+          tarafından{" "}
+          <a
+            href="/gizlilik-politikasi"
+            target="_blank"
+            rel="noopener"
+            className="underline"
+          >
+            KVKK Aydınlatma Metni
+          </a>
+          ’nde açıklandığı şekilde işlenmesini okudum ve onaylıyorum.
+        </span>
       </label>
 
       {/* Gönder butonu */}

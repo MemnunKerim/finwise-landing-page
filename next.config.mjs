@@ -87,11 +87,15 @@ const nextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com",
+              "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://cdnjs.cloudflare.com https://*.googletagmanager.com",
               "style-src 'self' 'unsafe-inline'",
               "img-src 'self' data: blob: https:",
               "font-src 'self' data:",
-              "connect-src 'self' https://memnun-depo-wms-44cdac35fae8.herokuapp.com https://www.google-analytics.com",
+              // GA4 ölçümü analytics.google.com ve bölgesel google-analytics.com
+              // adreslerine gönderir; yalnız www.google-analytics.com'a izin verilince
+              // sayfa görüntülemeleri engelleniyordu. "*." kalıbı alan adının kendisini
+              // kapsamadığı için analytics.google.com ayrıca yazılı.
+              "connect-src 'self' https://memnun-depo-wms-44cdac35fae8.herokuapp.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com",
               "media-src 'self'",
               "object-src 'none'",
               "frame-src 'none'",

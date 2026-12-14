@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { GoogleAnalytics } from '@next/third-parties/google';
 import { Source_Sans_3, Manrope } from "next/font/google";
 
+import CookieConsent from "@/components/CookieConsent";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { siteDetails } from '@/data/siteDetails';
+import { consentStateScript } from '@/lib/analytics';
 import { defaultShareImage, shareLocale } from '@/lib/seo';
 import WhatsAppFloating from "@/components/WhatsAppFloating";
 import "./globals.css";
@@ -196,12 +197,19 @@ export default function RootLayout({
       <body
         className={`${manrope.className} ${sourceSans.className} antialiased`}
       >
+        {/* Çerez penceresi <body>'nin başında durur ki ilk karede çizilsin; kısa
+            sayfalarda en büyük metin odur. Betik pencereden önce çalışmalı
+            (tercihi kayıtlı ziyaretçide pencereyi gizler); bkz. CookieConsent. */}
+        <script
+          suppressHydrationWarning
+          dangerouslySetInnerHTML={{ __html: consentStateScript }}
+        />
+        <CookieConsent />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(schemaData),
           }}/>
-        {siteDetails.googleAnalyticsId && <GoogleAnalytics gaId={siteDetails.googleAnalyticsId} />}
         <Header />
         <main>
           {children}

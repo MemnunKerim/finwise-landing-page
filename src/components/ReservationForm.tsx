@@ -13,6 +13,7 @@ import {
 } from "react-icons/bs";
 
 import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
+import { trackEvent } from "@/lib/analytics";
 
 interface ReservationData {
   // Kişisel Bilgiler (Backend ile uyumlu)
@@ -117,6 +118,7 @@ const ReservationForm: React.FC = () => {
       if (!response.ok) throw new Error(result.message || "Submission failed");
       
       setToast("success");
+      trackEvent("generate_lead", { lead_source: "reservation_form" });
       setReservationNo(result.reservationNo || "");
       setFormData(initialData);
       setCurrentStep(1);

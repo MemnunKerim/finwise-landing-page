@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     rezervasyon: '2026-12-14',
     blog: '2026-12-14',
     bolgeler: '2026-12-14',
+    gizlilik: '2026-12-14',
   }
 
   // Ana sayfalar
@@ -61,6 +62,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(lastChanged.bolgeler),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/gizlilik-politikasi`,
+      lastModified: new Date(lastChanged.gizlilik),
+      changeFrequency: 'yearly' as const,
+      priority: 0.3,
     },
   ]
 

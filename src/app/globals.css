@@ -69,3 +69,9 @@ h1, h2, h3, h4, h5, h6 {
 .benefit-section:last-of-type > div {
   @apply mb-10;
 }
+
+/* Tercihini daha önce yapmış ziyaretçi sunucu HTML'indeki çerez penceresini hiç
+   görmez: consentStateScript (lib/analytics.ts) <html>'i ilk çizimden önce işaretler. */
+html[data-analytics-consent] .pd-cookie-consent[data-initial] {
+  display: none;
+}

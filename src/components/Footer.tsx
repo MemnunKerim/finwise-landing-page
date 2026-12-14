@@ -4,6 +4,7 @@ import { siteDetails } from '@/data/siteDetails';
 import { footerDetails } from '@/data/footer';
 import { getPlatformIconByName } from '@/utils';
 import Image from "next/image";
+import CookiePreferencesButton from "./CookiePreferencesButton";
 const Footer: React.FC = () => {
     return (
         <footer className="bg-hero-background text-foreground py-10">
@@ -74,6 +75,11 @@ const Footer: React.FC = () => {
             </p>
             <p><strong>
             Memnun Depo Nakliyat Lojistik San. ve Tic. LTD. ŞTİ. markasıdır.</strong></p>
+            <p className="mt-3 text-base">
+                <Link href="/gizlilik-politikasi" className="underline underline-offset-2 hover:text-foreground">Gizlilik Politikası</Link>
+                <span aria-hidden="true"> · </span>
+                <CookiePreferencesButton />
+            </p>
             </div>
         </footer>
     );
