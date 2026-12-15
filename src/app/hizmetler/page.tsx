@@ -25,6 +25,9 @@ export const metadata = pageMetadata({
   path: "/hizmetler",
 });
 
+// Fiyat listesinde rakamı olmayan işler için.
+const quoted = "Fiyat teklifle bildirilir";
+
 const services = [
   {
     title: "Palet depolama",
@@ -40,6 +43,16 @@ const services = [
     title: "Paletleme ve ek işler",
     text: "Paletsiz ya da dökme gelen yükü elle indirir ve paletleriz. İsterseniz paletleri streçler, barkod etiketi basarız.",
     price: `Elle indirme ${formatTL(palletPrices.manualUnloadPerPallet)} / palet · streçleme ${formatTL(palletPrices.stretchWrapPerPallet)} / palet · etiket ${formatTL(palletPrices.barcodeLabelEach)} / adet`,
+  },
+  {
+    title: "Palet güçlendirme",
+    text: "Yükün dağılmaması için paletler köşebentle desteklenir ve plastik çemberle sabitlenir.",
+    price: quoted,
+  },
+  {
+    title: "Sevkiyat hazırlığı",
+    text: "Biriken paletleri TIR ya da konteyner sevkiyatı için hazırlar, farklı paletleri tek sevkiyatta birleştiririz. Yüklemeden önce adet sayımı ve hasar kontrolü yapılır.",
+    price: quoted,
   },
   {
     title: "Stok takibi",
