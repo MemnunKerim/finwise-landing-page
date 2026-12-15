@@ -84,7 +84,7 @@
              <div className="flex flex-col items-center text-center p-4">
                <BsShieldCheck className="w-8 h-8 text-secondary mb-3" />
                <h3 className="font-semibold mb-2">Güvenli Depolama</h3>
-               <p className="text-sm text-foreground-accent">7/24 güvenlik, sigorta kapsamı</p>
+               <p className="text-sm text-foreground-accent">7/24 güvenlik, alarm ve kamera; ürünler sözleşmeyle koruma altında</p>
              </div>
              <div className="flex flex-col items-center text-center p-4">
                <BsClock className="w-8 h-8 text-secondary mb-3" />

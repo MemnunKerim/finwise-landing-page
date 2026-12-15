@@ -208,7 +208,7 @@ const BolgelerPage = () => {
             <div className="text-center">
               <div className="text-3xl mb-3">🔒</div>
               <h3 className="font-semibold mb-2">Güvenli Depolama</h3>
-              <p className="text-sm text-gray-600">7/24 güvenlik ve sigorta kapsamı</p>
+              <p className="text-sm text-gray-600">7/24 güvenlik, alarm ve kamera; ürünler sözleşmeyle koruma altında</p>
             </div>
           </div>
         </section>

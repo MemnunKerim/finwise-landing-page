@@ -127,6 +127,11 @@ const faqs: IFAQ[] = [
       "stok kaydının nasıl tutulduğuna ve deponun ürününüze uygun olup olmadığına bakın.",
   },
   {
+    question: "Ürünlerim depoda güvende mi?",
+    answer:
+      "Depoda 7 gün 24 saat güvenlik vardır; deponun tamamı alarm sistemi ve kameralarla korunur. Ürünleriniz, mücbir sebepler dışında, sözleşmeyle alış fiyatı üzerinden koruma altındadır.",
+  },
+  {
     question: "Nakliye ve gümrük işlemlerini de yapıyor musunuz?",
     answer:
       "Nakliye ve gümrük bu hizmete dahil değildir; ihtiyacınız olursa iş ortaklarımıza yönlendirebiliriz.",

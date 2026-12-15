@@ -67,13 +67,13 @@ export const benefits: IBenefit[] = [
     /* — 3. Güvenlik & Operasyon — */
     title: "Güvenlik ve Operasyonel Mükemmellik",
     description:
-      "Depolarımız 7/24 CCTV, yangın ve giriş kontrol sistemleri ile korunur. Eğitimli personel ile palet kabul, sayım ve çapraz kontroller standart süreçlere göre yapılır.",
+      "Depomuzda 7 gün 24 saat güvenlik vardır; deponun tamamı alarm sistemi ve kameralarla korunur. Eğitimli personel ile palet kabul, sayım ve çapraz kontroller standart süreçlere göre yapılır.",
     imageSrc: "/images/benefit-security.jpg", // 16:9 veya dikey depo raf fotoğrafı
     imageAlt: "Güvenlik kamerası altında, paletli rafların arasında duran depo görevlisi",
     bullets: [
       {
-        title: "7/24 CCTV & Sigorta",
-        description: "Tüm paletler kameralarla izlenir ve sigorta kapsamındadır.",
+        title: "7/24 Güvenlik ve Sözleşmeli Koruma",
+        description: "Depo alarm sistemi ve kameralarla korunur. Ürünleriniz, mücbir sebepler dışında, sözleşmeyle alış fiyatı üzerinden koruma altındadır.",
         icon: <BsShieldCheck className="w-6 h-6 text-accent" />,
       },
       {

@@ -26,9 +26,9 @@ export const faqs: IFAQ[] = [
       "Ay içindeki hizmetler takip eden ayın başında faturalanır. Fiyatlar KDV hariçtir."
   },
   {
-    question: "Paletlerim sigortalı mı?",
+    question: "Ürünlerim depoda güvende mi?",
     answer:
-      "Depolarımız zorunlu yangın ve hırsızlık sigortasına sahiptir. Ek teminat isterseniz değer bazlı sigorta paketi opsiyonel olarak sunulur."
+      "Depoda 7 gün 24 saat güvenlik vardır; deponun tamamı alarm sistemi ve kameralarla korunur. Ürünleriniz, mücbir sebepler dışında, sözleşmeyle alış fiyatı üzerinden koruma altındadır."
   },
 /*  {
     question: "API veya ERP entegrasyonu mümkün mü?",
