@@ -13,6 +13,7 @@ export const footerDetails: {
     { text: "Ana Sayfa", url: "/" },
     { text: "Hizmetler", url: "/#hizmetler" },
     { text: "Fiyatlar", url: "/#fiyatlar" },
+    { text: "Depo Kiralama", url: "/depo-kiralama" },
     { text: "SSS", url: "/#faq" },
     { text: "Blog", url: "/blog" },
     { text: "Hizmet Bölgeleri", url: "/bolgeler" },

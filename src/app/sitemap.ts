@@ -10,11 +10,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastChanged = {
     home: '2026-12-14',
     hizmetler: '2026-12-14',
-    fiyatlar: '2026-12-14',
+    fiyatlar: '2026-12-15',
     iletisim: '2026-12-14',
     rezervasyon: '2026-12-14',
     blog: '2026-12-14',
     bolgeler: '2026-12-14',
+    depoKiralama: '2026-12-15',
     gizlilik: '2026-12-14',
   }
 
@@ -60,6 +61,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: `${baseUrl}/bolgeler`,
       lastModified: new Date(lastChanged.bolgeler),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/depo-kiralama`,
+      lastModified: new Date(lastChanged.depoKiralama),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     },

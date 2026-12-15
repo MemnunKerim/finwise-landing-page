@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import Section from "@/components/Section";
 import Container from "@/components/Container";
 import Pricing from "@/components/Pricing/Pricing";
@@ -19,6 +21,12 @@ const FiyatlarPage = () => (
       description="Kaç palet, kaç gün depolarsanız o kadar ödersiniz."
     >
       <Pricing />
+      <p className="mt-8 text-center text-foreground-accent">
+        Depo kiralamayı mı düşünüyorsunuz?{" "}
+        <Link href="/depo-kiralama" className="text-secondary underline underline-offset-2">
+          Depo kiralama ile palet başı depolamanın karşılaştırması
+        </Link>
+      </p>
     </Section>
   </Container>
 );
