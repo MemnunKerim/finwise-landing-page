@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // sürekli değişen tarihe arama motorları güvenmeyi bırakır.
   const lastChanged = {
     home: '2026-12-14',
-    hizmetler: '2026-12-14',
+    hizmetler: '2026-12-15',
     fiyatlar: '2026-12-15',
     iletisim: '2026-12-14',
     rezervasyon: '2026-12-14',
