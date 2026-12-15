@@ -6,15 +6,17 @@ import { IPricing } from "@/types";
 interface Props {
     tier: IPricing;
     highlight?: boolean;
+    headingLevel?: "h2" | "h3";
 }
 
-const PricingColumn: React.FC<Props> = ({ tier, highlight }: Props) => {
+const PricingColumn: React.FC<Props> = ({ tier, highlight, headingLevel = "h3" }: Props) => {
     const { name, price, features, featuresTitle, description, cta } = tier;
+    const Heading = headingLevel;
 
     return (
         <div className={clsx("w-full max-w-sm mx-auto bg-white rounded-xl border border-gray-200 lg:max-w-full", { "shadow-lg": highlight })}>
             <div className="p-6 border-b border-gray-200 rounded-t-xl">
-                <h3 className="text-2xl font-semibold mb-4">{name}</h3>
+                <Heading className="text-2xl font-semibold mb-4">{name}</Heading>
                 <p className="text-3xl md:text-4xl font-bold mb-4">
                 <span className={clsx({ "text-secondary": highlight })}>{price}</span>
                 </p>
