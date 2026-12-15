@@ -36,6 +36,8 @@ export interface IPricing {
 export interface IFAQ {
     question: string;
     answer: string;
+    /** false ise soru sayfada görünür ama makinece okunur veriye (FAQPage) alınmaz. */
+    structuredData?: boolean;
 }
 
 export interface ITestimonial {

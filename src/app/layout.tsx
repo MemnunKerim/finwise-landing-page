@@ -10,6 +10,7 @@ import { consentStateScript } from '@/lib/analytics';
 import { defaultShareImage, shareLocale } from '@/lib/seo';
 import WhatsAppFloating from "@/components/WhatsAppFloating";
 import "./globals.css";
+import { mainOffers } from "@/lib/structuredData";
 
 const manrope = Manrope({ subsets: ['latin'] });
 const sourceSans = Source_Sans_3({ subsets: ['latin'] });
@@ -132,19 +133,12 @@ const schemaData = {
 ],
       "priceRange": "₺₺",
       "openingHours": [...warehouse.hours.schema],
+      // Fiyatlar palletPrices.ts dosyasından gelir (bkz. lib/structuredData.ts).
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Palet Depolama Hizmetleri",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Günlük Palet Depolama",
-              "description": "Günlük bazda esnek palet depolama hizmeti"
-            }
-          }
-        ]
+        "name": "Palet Depolama Fiyatları",
+        "url": "https://www.paletdepo.com/fiyatlar",
+        "itemListElement": mainOffers
       }
     },
     {

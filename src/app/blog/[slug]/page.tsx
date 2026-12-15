@@ -27,6 +27,19 @@ export const generateStaticParams = () =>
 /* Listede olmayan yazı adresi doğrudan 404 sayfasına düşer */
 export const dynamicParams = false;
 
+/* "2025-05-20" -> "2025-05-20T00:00:00+03:00" (Türkiye saati) */
+const isoDate = (date: string) => (/^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T00:00:00+03:00` : date);
+
+/* Yazı gövdesindeki kelime sayısı (biçim işaretleri, liste numaraları ve görsel satırları sayılmaz) */
+const countWords = (markdown: string) =>
+  markdown
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/^\s*\d+\.\s+/gm, "")
+    .replace(/[#*_`>|]/g, " ")
+    .split(/\s+/)
+    .filter((word) => /[0-9A-Za-zÀ-ɏ]/.test(word)).length;
+
 /* Paylaşım görseli: public/images/og/blog-<kısa ad>.jpg (1200×630).
    Yeni yazı eklenince aynı adla bir görsel konmalı; yoksa paylaşımda görsel çıkmaz. */
 const shareImagePath = (slug: string) => `/images/og/blog-${slug}.jpg`;
@@ -58,7 +71,8 @@ export async function generateMetadata({ params }: Props) {
       siteName: siteDetails.siteName,
       locale: shareLocale,
       type: 'article',
-      publishedTime: post.date,
+      publishedTime: isoDate(post.date),
+      modifiedTime: isoDate(post.updated),
       authors: ['PaletDepo Ekibi'],
       images: [
         {
@@ -94,11 +108,11 @@ export default async function BlogPost({ params }: Props) {
       `https://www.paletdepo.com${blogImageUrl}`,
       `https://www.paletdepo.com${defaultShareImage.url}`
     ],
-    "datePublished": post.date,
-    "dateModified": post.date,
+    "datePublished": isoDate(post.date),
+    "dateModified": isoDate(post.updated),
     "author": {
-      "@type": "Person",
-      "name": "PaletDepo Ekibi",
+      "@type": "Organization",
+      "name": "PaletDepo",
       "url": "https://www.paletdepo.com"
     },
     "publisher": {
@@ -116,7 +130,7 @@ export default async function BlogPost({ params }: Props) {
     "url": `https://www.paletdepo.com/blog/${post.slug}`,
     "articleSection": "Lojistik ve Depolama",
     "keywords": `palet depolama, lojistik, ${post.title.toLowerCase()}, depo yönetimi, istanbul depo`,
-    "wordCount": post.sections.filter(s => s.type === 'content').join(' ').length,
+    "wordCount": countWords(post.sections.filter(s => s.type === 'content').map(s => s.content).join(' ')),
     "inLanguage": "tr-TR"
   };
 

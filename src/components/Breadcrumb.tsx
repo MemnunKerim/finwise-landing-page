@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { ChevronRightIcon, HomeIcon } from '@heroicons/react/20/solid';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbSchema } from '@/lib/structuredData';
 
 interface BreadcrumbItem {
   name: string;
@@ -12,27 +14,10 @@ interface BreadcrumbProps {
 }
 
 export default function Breadcrumb({ items }: BreadcrumbProps) {
-  // JSON-LD BreadcrumbList Schema
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": items.map((item, index) => ({
-      "@type": "ListItem",
-      "position": index + 1,
-      "name": item.name,
-      "item": `https://paletdepo.com${item.href}`
-    }))
-  };
-
   return (
     <>
-      {/* JSON-LD Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(breadcrumbSchema),
-        }}
-      />
+      {/* Makinece okunur gezinti yolu: Ana Sayfa > … (www'li adreslerle) */}
+      <JsonLd data={breadcrumbSchema(items.map((item) => ({ name: item.name, path: item.href })))} />
       
       {/* Breadcrumb Navigation */}
       <nav className="flex" aria-label="Breadcrumb">

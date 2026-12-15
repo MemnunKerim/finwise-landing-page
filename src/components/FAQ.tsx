@@ -18,7 +18,7 @@ const FAQ: React.FC = () => {
                     <a href="mailto:selam@paletdepo.com" className="mt-3 block text-xl lg:text-4xl text-secondary font-semibold hover:underline text-center lg:text-left">selam@paletdepo.com</a>
                 </div>
 
-                <FaqList items={faqs} />
+                <FaqList items={faqs} keepAnswersInPage />
             </div>
         </section>
     );

@@ -11,6 +11,8 @@ export interface BlogPost {
   slug: string;
   title: string;
   date: string;
+  /** Son içerik değişikliği; yoksa yayın tarihi. */
+  updated: string;
   excerpt: string;
   content: string;
   sections: BlogSection[];
@@ -77,10 +79,16 @@ export async function getBlogPost(slug: string): Promise<BlogPost | null> {
     // Get hero image for this post
     const heroImage = getHeroImageForPost(slug);
 
+    // Tarih yazının başında yoksa veri dosyasındaki (site haritasıyla aynı) tarih kullanılır.
+    const meta = blogPosts.find((p) => p.slug === slug);
+    const date = data.date || meta?.date || '2025-05-27';
+    const updated = data.updated || meta?.updated || date;
+
     return {
       slug,
       title,
-      date: data.date || '2025-05-27',
+      date,
+      updated,
       excerpt,
       content: contentHtml,
       sections,

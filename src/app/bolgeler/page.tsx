@@ -2,6 +2,8 @@ import Container from "@/components/Container";
 import SectionTitle from "@/components/SectionTitle";
 import Image from "next/image";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/structuredData";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -77,6 +79,7 @@ const nearbyProvinces = [
 const BolgelerPage = () => {
   return (
     <div className="pt-24 pb-16">
+      <JsonLd data={breadcrumbSchema([{ name: "Hizmet Alanları", path: "/bolgeler" }])} />
       <Container>
         {/* Hero Section */}
         <section className="text-center mb-16">

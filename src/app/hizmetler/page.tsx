@@ -6,6 +6,9 @@ import FaqList from "@/components/FaqList";
 import { IFAQ } from "@/types";
 import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
 import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { acceptedGoods, notAcceptedGoods } from "@/data/storageScope";
+import { breadcrumbSchema, faqPageSchema, serviceListSchema } from "@/lib/structuredData";
 
 /*
  * Firmalara verilen depolama hizmetinin sayfası ("lojistik depolama", "depolama hizmeti" aramaları).
@@ -59,20 +62,6 @@ const services = [
     text: "Giren ve çıkan her palet depo yönetim sistemine kaydedilir; stoğunuzu müşteri panelinden izleyebilirsiniz.",
     price: "Depo yönetim sistemi ve stok raporu ücretsiz",
   },
-];
-
-const accepted = [
-  "Paletli kuru yük",
-  "Paletsiz ya da dökme gelen, paletlenebilen kuru yük (paletlere indirilip stoklanır)",
-  "Gümrük işlemleri tamamlanmış ithal ürünler",
-  "Standart dışı ölçüdeki paletler (palet eşdeğerine çevrilerek)",
-];
-
-const notAccepted = [
-  "Soğuk zincir ürünleri",
-  "Tehlikeli kimyasallar",
-  "Takviye edici gıdalar",
-  "Gümrük işlemi bitmemiş yük (depomuz gümrüklü antrepo değildir)",
 ];
 
 const steps = [
@@ -130,6 +119,8 @@ const faqs: IFAQ[] = [
     question: "Ürünlerim depoda güvende mi?",
     answer:
       "Depoda 7 gün 24 saat güvenlik vardır; deponun tamamı alarm sistemi ve kameralarla korunur. Ürünleriniz, mücbir sebepler dışında, sözleşmeyle alış fiyatı üzerinden koruma altındadır.",
+    // Aynı soru-cevap ana sayfada işaretli; arama motorları yinelenen soru-cevabın tek sayfada işaretlenmesini ister.
+    structuredData: false,
   },
   {
     question: "Nakliye ve gümrük işlemlerini de yapıyor musunuz?",
@@ -140,6 +131,8 @@ const faqs: IFAQ[] = [
     question: "Fatura ve ödeme nasıl işler?",
     answer:
       "Ay içindeki hizmetler takip eden ayın başında faturalanır; ödeme en geç o ayın 10'unda yapılır. Fiyatlar KDV hariçtir.",
+    // Aynı soru-cevap Fiyatlar sayfasında işaretli.
+    structuredData: false,
   },
 ];
 
@@ -151,6 +144,9 @@ const textLink = "text-secondary underline underline-offset-2";
 
 const HizmetlerPage = () => (
   <div className="pt-24 pb-16">
+    <JsonLd data={breadcrumbSchema([{ name: "Hizmetler", path: "/hizmetler" }])} />
+    <JsonLd data={serviceListSchema(services, "/hizmetler")} />
+    <JsonLd data={faqPageSchema(faqs)} />
     <Container>
       {/* Giriş */}
       <section className="text-center mb-16">
@@ -211,7 +207,7 @@ const HizmetlerPage = () => (
           <div className="border border-gray-200 rounded-xl p-6">
             <h3 className="text-xl font-semibold mb-3">Kabul edilenler</h3>
             <ul className="space-y-2 text-foreground-accent">
-              {accepted.map((item) => (
+              {acceptedGoods.map((item) => (
                 <li key={item} className="flex gap-2">
                   <span aria-hidden="true" className="mt-2.5 w-2 h-2 bg-primary rounded-full shrink-0" />
                   <span>{item}</span>
@@ -222,7 +218,7 @@ const HizmetlerPage = () => (
           <div className="border border-gray-200 rounded-xl p-6">
             <h3 className="text-xl font-semibold mb-3">Kabul edilmeyenler</h3>
             <ul className="space-y-2 text-foreground-accent">
-              {notAccepted.map((item) => (
+              {notAcceptedGoods.map((item) => (
                 <li key={item} className="flex gap-2">
                   <span aria-hidden="true" className="mt-2.5 w-2 h-2 bg-gray-400 rounded-full shrink-0" />
                   <span>{item}</span>

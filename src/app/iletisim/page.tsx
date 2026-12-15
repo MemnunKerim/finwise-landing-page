@@ -1,6 +1,8 @@
 import CTA from "@/components/CTA";
 import { ctaDetails } from "@/data/cta";
 import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/structuredData";
 
 export const metadata = pageMetadata({
   title: "İletişim ve Teklif Formu – PaletDepo, Esenyurt İstanbul",
@@ -30,9 +32,13 @@ export const metadata = pageMetadata({
   );
   */
 const IletisimPage = () => (
-  <div className="pt-12 pb-16 max-w-6xl mx-auto text-center space-y-6">
-    <CTA headingLevel="h1" />
-  </div>
+  <>
+    {/* Kapsayıcının dışında durur: içindeki öğe aralığını (space-y) etkilemesin. */}
+    <JsonLd data={breadcrumbSchema([{ name: "İletişim", path: "/iletisim" }])} />
+    <div className="pt-12 pb-16 max-w-6xl mx-auto text-center space-y-6">
+      <CTA headingLevel="h1" />
+    </div>
+  </>
 );
 
   export default IletisimPage;

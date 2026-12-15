@@ -10,6 +10,9 @@ import Stats from "@/components/Stats";
 import CTA from "@/components/CTA";
 import Services from "@/components/Services";
 import ProcessFlow from "@/components/ProcessFlow";
+import JsonLd from "@/components/JsonLd";
+import { faqs } from "@/data/faq";
+import { faqPageSchema } from "@/lib/structuredData";
 
 // Ana sayfa layout.tsx'ten metadata alıyor, ek metadata gerekmez
 
@@ -18,6 +21,7 @@ import ProcessFlow from "@/components/ProcessFlow";
 const HomePage: React.FC = () => {
   return (
     <>
+      <JsonLd data={faqPageSchema(faqs)} />
       <Hero />
       <Stats />
      

@@ -7,6 +7,8 @@ import { IFAQ } from "@/types";
 import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
 import { pricingNote } from "@/data/pricing";
 import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, faqPageSchema } from "@/lib/structuredData";
 
 /*
  * "Depo kiralama" ve "kiralık depo" diye arayan firmalar için karşılaştırma sayfası.
@@ -177,6 +179,8 @@ const textLink = "text-secondary underline underline-offset-2";
 
 const DepoKiralamaPage = () => (
   <div className="pt-24 pb-16">
+    <JsonLd data={breadcrumbSchema([{ name: "Depo Kiralama", path: "/depo-kiralama" }])} />
+    <JsonLd data={faqPageSchema(faqs)} />
     <Container>
       {/* Giriş */}
       <section className="text-center mb-16">

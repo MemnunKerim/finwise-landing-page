@@ -6,6 +6,8 @@
  import { IFAQ } from "@/types";
  import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
  import { pageMetadata } from "@/lib/seo";
+ import JsonLd from "@/components/JsonLd";
+ import { breadcrumbSchema, faqPageSchema } from "@/lib/structuredData";
  import { BsShieldCheck, BsClock, BsHeadset, BsPhone, BsWhatsapp, BsEnvelope } from "react-icons/bs";
  
  export const metadata = pageMetadata({
@@ -68,6 +70,8 @@
  const RezervasyonPage = () => {
    return (
      <div className="pt-24 pb-16">
+       <JsonLd data={breadcrumbSchema([{ name: "Rezervasyon", path: "/rezervasyon" }])} />
+       <JsonLd data={faqPageSchema(reservationFaqs)} />
        <Container>
          {/* Hero Section */}
          <section className="text-center mb-12">

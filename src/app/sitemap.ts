@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     fiyatlar: '2026-12-15',
     iletisim: '2026-12-14',
     rezervasyon: '2026-12-15',
-    blog: '2026-12-14',
+    blog: '2026-12-15',
     bolgeler: '2026-12-15',
     depoKiralama: '2026-12-15',
     esenyurt: '2026-12-15',
@@ -88,7 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog sayfaları
   const blogPages = blogPosts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.date),
+    lastModified: new Date(post.updated ?? post.date),
     changeFrequency: 'monthly' as const,
     priority: 0.5,
   }))

@@ -43,7 +43,9 @@ export const faqs: IFAQ[] = [
   {
     question: "Deponuza nasıl ulaşım sağlanır?",
     answer:
-      "Depomuz Esenyurt Zafer Mahallesi'nde, TEM Otoyolu, E-5 karayolu ve Ambarlı Limanı'na çok yakın stratejik konumda. Bu sayede paletlerinize hızlı erişim sağlayabilir ve işlemlerinizi kolayca halledebilirsiniz. Büyükçekmece 15 dk, Beylikdüzü 18 dk, Avcılar 15 dk mesafede."
+      "Depomuz Esenyurt Zafer Mahallesi'nde, TEM Otoyolu, E-5 karayolu ve Ambarlı Limanı'na çok yakın stratejik konumda. Bu sayede paletlerinize hızlı erişim sağlayabilir ve işlemlerinizi kolayca halledebilirsiniz. Büyükçekmece 15 dk, Beylikdüzü 18 dk, Avcılar 15 dk mesafede.",
+    // Yol süreleri teyit bekliyor; teyit edilene kadar makinece okunur veriye alınmaz.
+    structuredData: false,
   },/*
   {
     question: "İstanbul dışından da hizmet alabilir miyim?",
@@ -63,7 +65,9 @@ export const faqs: IFAQ[] = [
   {
     question: "Esenyurt'ta başka depo alternatifi var mı?",
     answer:
-      "Esenyurt'ta birçok depo var ancak PaletDepo günlük palet bazında hizmet veren nadir işletmelerden. Çoğu depo büyük alan kiralaması yapar, biz ise sadece ihtiyacınız kadar palet depolama imkanı sunuyoruz."
+      "Esenyurt'ta birçok depo var ancak PaletDepo günlük palet bazında hizmet veren nadir işletmelerden. Çoğu depo büyük alan kiralaması yapar, biz ise sadece ihtiyacınız kadar palet depolama imkanı sunuyoruz.",
+    // Karşılaştırma iddiası teyit bekliyor; teyit edilene kadar makinece okunur veriye alınmaz.
+    structuredData: false,
   },
   {
     question: "Depodaki paletlerimi kaç gün önceden haber vererek alabilirim?",

@@ -2,6 +2,8 @@ import { Metadata } from "next";
 
 import Container from "@/components/Container";
 import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/structuredData";
 
 export const metadata: Metadata = pageMetadata({
   title: "Gizlilik Politikası ve KVKK Aydınlatma Metni – PaletDepo",
@@ -92,6 +94,7 @@ const sections = [
 
 const GizlilikPolitikasiPage = () => (
   <Container className="pt-28 pb-12 md:pt-32 md:pb-16">
+    <JsonLd data={breadcrumbSchema([{ name: "Gizlilik Politikası", path: "/gizlilik-politikasi" }])} />
     <article className="mx-auto max-w-4xl">
       <h1 className="manrope text-3xl md:text-5xl font-bold">
         Gizlilik Politikası ve KVKK Aydınlatma Metni

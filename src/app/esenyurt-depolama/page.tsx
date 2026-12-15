@@ -7,6 +7,8 @@ import { IFAQ } from "@/types";
 import { formatTL, palletPrices } from "@/data/palletPrices";
 import { warehouse } from "@/data/warehouse";
 import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, faqPageSchema } from "@/lib/structuredData";
 
 /*
  * Deponun kendisini anlatan sayfa: adres, çalışma saatleri, araç girişi.
@@ -71,6 +73,8 @@ const textLink = "text-secondary underline underline-offset-2";
 
 const EsenyurtDepolamaPage = () => (
   <div className="pt-24 pb-16">
+    <JsonLd data={breadcrumbSchema([{ name: "Esenyurt Deposu", path: "/esenyurt-depolama" }])} />
+    <JsonLd data={faqPageSchema(faqs)} />
     <Container>
       {/* Giriş */}
       <section className="text-center mb-16">

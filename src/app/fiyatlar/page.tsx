@@ -9,6 +9,8 @@ import { IFAQ } from "@/types";
 import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
 import { warehouse } from "@/data/warehouse";
 import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, faqPageSchema, priceListSchema } from "@/lib/structuredData";
 
 /*
  * Fiyat listesi + örnek hesaplar + fiyata ne dahil + sık sorulan sorular.
@@ -122,6 +124,9 @@ const textLink = "text-secondary underline underline-offset-2";
 
 const FiyatlarPage = () => (
   <Container className="pt-24 pb-16">
+    <JsonLd data={breadcrumbSchema([{ name: "Fiyatlar", path: "/fiyatlar" }])} />
+    <JsonLd data={priceListSchema()} />
+    <JsonLd data={faqPageSchema(faqs)} />
     <Section
       id="pricing"
       headingLevel="h1"
