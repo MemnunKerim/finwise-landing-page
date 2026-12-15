@@ -115,18 +115,12 @@ TOPLAM: ₺33,000/ay
 ### 4. Kullandığın Kadar Öde Depolama
 
 **PaletDepo Modeli:**
-- Günlük ₺30/palet fiyatlandırma
-- Minimum taahhüt yok
-- Esnek kapasite artırımı
-- Profesyonel hizmet
+- Ücret palet başına ve günlük hesaplanır ([güncel fiyatlar](/fiyatlar))
+- Asgari aylık tutar ve palet taahhüdü yok
+- Palet sayınız azaldıkça depolama bedeli de düşer
+- İndirme, yükleme ve stok kaydını depo ekibi yapar
 
-**Avantaj Analizi:**
-```
-Örnek Hesaplama (Ortalama 20 palet):
-- Geleneksel depo: ₺33,000/ay
-- PaletDepo: ₺18,000/ay (20 palet x ₺30 x 30 gün)
-- Tasarruf: ₺15,000/ay (%45 tasarruf)
-```
+**Karşılaştırma:** Kendi palet sayınıza yakın örnek hesaplar [palet depolama fiyatları](/fiyatlar) sayfasında; kiralık depoyla karşılaştırma [depo kiralama](/depo-kiralama) sayfasında.
 
 ## Küçük İşletme Tipine Göre Çözümler
 
@@ -556,13 +550,12 @@ Küçük işletmeler için depolama artık büyük bir engel değil, büyümenin
 4. **Sürekli öğrenin ve gelişin**
 5. **Müşteri odaklı kalın**
 
-**PaletDepo Küçük İşletme Avantajları:**
-- Sıfır minimum taahhüt
-- Günlük bazda ödeme
-- Büyüme ile birlikte ölçeklenme
-- Profesyonel altyapı erişimi
-- Uzman danışmanlık desteği
+**PaletDepo'da küçük işletmeler için:**
+- Asgari aylık tutar ve palet taahhüdü yok; tek palet de depolayabilirsiniz
+- Ücret günlük hesaplanır; ay içindeki hizmetler takip eden ayın başında faturalanır
+- Palet sayınız arttıkça ya da azaldıkça ücret de ona göre değişir
+- Depo yönetim sistemi ve stok raporu ücretsiz
 
 **Harekete Geçin:** İşletmenizin mevcut depolama durumunu analiz edin. Büyüme hedeflerinizi belirleyin. Esnek çözümlerle büyümenize engel olan darboğazları ortadan kaldırın.
 
-Küçük işletmenizi büyük başarılara taşıyacak depo çözümleri için bizimle iletişime geçin!
+Ücretler için [palet depolama fiyatları](/fiyatlar), yer ayırtmak için [rezervasyon](/rezervasyon) sayfasına bakın.

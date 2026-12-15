@@ -554,11 +554,10 @@ Cross-docking ve transit depolama, hızın kritik olduğu modern pazarlarda reka
 
 **Unutmayın:** Cross-docking sadece teknoloji yatırımı değil, zihniyet değişimidir. Hız, doğruluk ve verimlilik odaklı operasyonel mükemmellik gerektirir.
 
-**PaletDepo Transit Çözümleri:**
-- Esenyurt'ta stratejik konum
-- Hızlı giriş-çıkış süreçleri
-- Günlük bazda esnek fiyatlandırma
-- Çoklu müşteri cross-dock kabiliyeti
-- Gelişmiş WMS entegrasyonu
+**PaletDepo'da kısa süreli depolama:**
+- Depomuz Esenyurt'tadır; TIR depoya girer
+- Ücret günlük hesaplanır; paletleriniz kaç gün kalırsa o kadar ödersiniz
+- Asgari aylık tutar ve palet taahhüdü yoktur
+- Giriş ve çıkışlar depo yönetim sistemine kaydedilir
 
-Cross-docking ve transit depolama stratejilerinizi optimize etmek için profesyonel danışmanlık almak istiyorsanız, uzman ekibimizle iletişime geçin!
+Ayrıntılar için: [Esenyurt deposu](/esenyurt-depolama) ve [palet depolama fiyatları](/fiyatlar).

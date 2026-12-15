@@ -1,6 +1,6 @@
 # E-ticarette Fulfillment ve Depo Seçimi
 
-E-ticaret işiniz büyüyor ama lojistik operasyonlarınız ayak uyduramıyor mu? Siparişleri zamanında yetiştirmekte zorlanıyor musunuz? Bu rehberde, DHL'den Amazon'a, Borusan'dan ParkPalet'e kadar sektör liderlerinin deneyimlerinden yola çıkarak, e-ticaret işiniz için en uygun fulfillment ve depo çözümünü nasıl seçeceğinizi anlatacağız.
+E-ticaret işiniz büyüyor ama lojistik operasyonlarınız ayak uyduramıyor mu? Siparişleri zamanında yetiştirmekte zorlanıyor musunuz? Bu rehberde, DHL'den Amazon'a ve Borusan'a kadar sektörün büyük oyuncularının deneyimlerinden yola çıkarak, e-ticaret işiniz için en uygun fulfillment ve depo çözümünü nasıl seçeceğinizi anlatacağız.
 
 ![E-ticaret için Depo Seçim Kriterleri](/images/BlogAraGörseller/E-ticarette%20Fulfillment/E-ticaretİçin-Depo-Seçim-Kriterleri.png)
 
@@ -133,7 +133,7 @@ DHL Fulfillment Network verilerine göre:
 - **Dezavantaj:** Minimum hacim beklentisi
 - **Maliyet:** Hacme göre değişken
 
-### Yerel Oyuncular (ParkPalet, Bukoli)
+### Yerel Oyuncular
 - **Avantaj:** Esnek şartlar, yerel destek
 - **Dezavantaj:** Sınırlı coğrafya
 - **Maliyet:** Rekabetçi, şeffaf
@@ -183,17 +183,12 @@ ROI = (Tasarruf / Yatırım) x 100
 
 ## Başarı Hikayeleri
 
-### Vaka 1: Kumtel (ParkPalet Müşterisi)
-"Müşterilerimizin beklentileri her zaman yüksek. ParkPalet ile olan birlikteliğimizden büyük memnuniyet duyuyoruz."
-
-**Sonuç:** Müşteri memnuniyetinde artış
-
-### Vaka 2: MUGO
+### Vaka 1: MUGO
 "Aynı gün kargo çıkış oranını %95'e çıkardık. Müşteri memnuniyetimizi ciddi oranda artırdık."
 
 **Sonuç:** Satışlarda %40 artış
 
-### Vaka 3: Spigen (Amazon Global Logistics)
+### Vaka 2: Spigen (Amazon Global Logistics)
 "Çin'den ithalat maliyetlerimiz %30 düştü. Teslimat sürelerimiz yarıya indi."
 
 **Sonuç:** Rekabet avantajı

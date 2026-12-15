@@ -510,11 +510,9 @@ Depo güvenliği ve sigorta, "olur da" mantığıyla yaklaşılabilecek konular 
 
 **Unutmayın:** Güvenlik yatırımı, maliyet değil yatırımdır. Doğru güvenlik stratejileri, uzun vadede hem parasal kayıpları önler hem de işletme reputasyonunu korur.
 
-**PaletDepo Güvenlik Avantajları:** 
-- 7/24 CCTV sistemi ve profesyonel güvenlik
-- Yangın algılama ve söndürme sistemleri
-- Kapsamlı sigorta koruması
-- İş sağlığı ve güvenliği uyumluluğu
-- Acil durum müdahale planları
+**PaletDepo'da güvenlik:**
+- Depoda 7 gün 24 saat güvenlik vardır
+- Deponun tamamı alarm sistemi ve kameralarla korunur
+- Ürünleriniz, mücbir sebepler dışında, sözleşmeyle alış fiyatı üzerinden koruma altındadır
 
-Depo güvenliğinizi profesyonel standartlara çıkarmak ve kapsamlı sigorta planlaması yapmak için uzmanlarımızla iletişime geçin!
+Depomuzun adresi, çalışma saatleri ve araç girişi için: [Esenyurt deposu](/esenyurt-depolama).

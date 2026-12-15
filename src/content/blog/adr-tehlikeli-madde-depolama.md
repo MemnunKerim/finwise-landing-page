@@ -327,6 +327,6 @@ ADR tehlikeli madde depolaması, yüksek sorumluluk ve uzmanlık gerektiren bir 
 
 **Unutmayın:** Tehlikeli madde depolamada "yaklaşık" veya "tahmini" çözümler kabul edilemez. Her detay hayati önem taşır.
 
-PaletDepo olarak, ADR sertifikalı depolama alanlarımız ve uzman ekibimizle, tehlikeli madde depolama ihtiyaçlarınız için güvenilir çözümler sunuyoruz. Yasal uyumluluk ve güvenlik konusunda size tam destek sağlıyoruz.
+**PaletDepo tehlikeli madde depolamaz.** Bu yazı bilgilendirme amaçlıdır; ADR kapsamındaki ürünleri, bu iş için yetkilendirilmiş bir depoya vermeniz gerekir.
 
-İşletmenizin ADR depolama ihtiyaçlarını değerlendirmek ve profesyonel destek almak için bizimle iletişime geçin.
+Esenyurt'taki depomuzda paletli kuru yük depoluyoruz. Hangi ürünleri kabul ettiğimiz [lojistik depolama hizmeti](/hizmetler) sayfasında, ücretler [palet depolama fiyatları](/fiyatlar) sayfasında yazıyor.

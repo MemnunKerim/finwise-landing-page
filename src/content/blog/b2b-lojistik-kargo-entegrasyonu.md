@@ -471,6 +471,6 @@ B2B lojistikte başarı, doğru kargo partnerleri seçimi ve akıllı entegrasyo
 
 **Unutmayın:** Her işletmenin lojistik ihtiyaçları farklıdır. Standardize çözümler yerine, kendi özel gereksinimlerinize uygun stratejiler geliştirin.
 
-**PaletDepo Avantajı:** Esenyurt merkezli depomuzdan, tüm kargo firmalarıyla entegre çalışarak müşterilerimize optimum maliyet ve hızda teslimat imkanı sunuyoruz. Günlük palet bazlı ücretlendirme modelimiz sayesinde, sadece kullandığınız kadar ödeyerek lojistik maliyetlerinizi minimize edebilirsiniz.
+**PaletDepo'nun bu zincirdeki yeri:** Esenyurt'taki depomuzda stoğunuzu palet üzerinde saklarız. Ücret palet başına ve günlük hesaplanır; yalnız depoda duran paletleriniz için ödersiniz. Çıkışını istediğiniz paletler aracınıza yüklenir. Nakliye ve gümrük fiyatlarımıza dahil değildir; ihtiyacınız olursa iş ortaklarımıza yönlendirebiliriz.
 
-B2B lojistik operasyonlarınızı profesyonelleştirmek ve kargo entegrasyonunuzda destek almak için bizimle iletişime geçin!
+Ayrıntılar için: [lojistik depolama hizmeti](/hizmetler) ve [palet depolama fiyatları](/fiyatlar).

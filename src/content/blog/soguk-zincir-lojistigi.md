@@ -262,6 +262,6 @@ COVID-19 aşı dağıtımında öğrendiklerimiz:
 
 Soğuk zincir lojistiği, yüksek yatırım gerektirse de doğru uygulandığında ciddi rekabet avantajı sağlar. Gıda güvenliği ve ilaç kalitesi konusunda taviz verilemeyeceği için, bu alanda profesyonel destek almak kritiktir.
 
-PaletDepo olarak, soğuk zincir depolama konusunda uzman partnerlerimizle birlikte, gıda ve ilaç sektöründeki müşterilerimize güvenilir çözümler sunuyoruz. Ürünlerinizin kalitesini koruyarak, müşterilerinize güvenle ulaştırmanıza yardımcı oluyoruz.
+**PaletDepo soğuk zincir ürünü depolamaz.** Depomuz kapalı, kuru ve oda sıcaklığındadır; bu yazı bilgilendirme amaçlıdır. Oda sıcaklığında saklanabilen paletli kuru yük için: [lojistik depolama hizmeti](/hizmetler) ve [palet depolama fiyatları](/fiyatlar).
 
 **Unutmayın:** Soğuk zincirde en zayıf halka, tüm zincirin gücünü belirler. Profesyonel destek alarak, riskleri minimize edin ve işinizi güvence altına alın.

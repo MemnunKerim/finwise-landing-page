@@ -224,10 +224,9 @@ NextSmartShip'in örneğinde görüldüğü gibi: "Sistem otomatik olarak çoklu
 **Favron (PaletDepo müşterisi):** "Ürün sevkiyatlarımız bölgesel dalgalanma gösterdiği için günlük palet depolama modeli çok işimize yarıyor."
 
 **Uygulama:**
-- MERN tabanlı özel WMS
-- Günlük bazda faturalandırma
-- Bölgesel stok optimizasyonu
-- Tahminleme algoritmaları
+- Palet başına, günlük hesaplanan depolama ücreti
+- Giriş ve çıkışların depo yönetim sistemine kaydı
+- Müşteri panelinden stok raporu
 
 ### Vaka 3: Üretici Firma
 

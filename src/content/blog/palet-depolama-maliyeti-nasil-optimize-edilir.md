@@ -1,6 +1,6 @@
 # Palet Depolama Maliyeti Nasıl Optimize Edilir?
 
-İşletmenizin depolama maliyetleri kontrolden mi çıktı? Sabit depo kiralarına her ay binlerce lira mı ödüyorsunuz? Bu yazıda, hem yerel hem de global örneklerle palet depolama maliyetlerinizi nasıl %20-30 oranında azaltabileceğinizi göstereceğiz.
+İşletmenizin depolama maliyetleri kontrolden mi çıktı? Sabit depo kiralarına her ay binlerce lira mı ödüyorsunuz? Bu yazıda, hem yerel hem de global örneklerle palet depolama maliyetlerinizi nasıl azaltabileceğinizi göstereceğiz.
 
 ![Palet Depolama Maliyet Analizi ve Optimizasyon Stratejileri](/images/BlogAraGörseller/DepolamaMaliyetOptimizasyon/Görsel1.png)
 
@@ -16,7 +16,7 @@ Geleneksel depolama modelinde işletmeler, ihtiyaç duysun ya da duymasın sabit
 
 ### 1. Kullandığın Kadar Öde Modeli
 
-Global lider DHL'in fulfillment ağında uyguladığı gibi, modern depolama çözümleri "pay-as-you-go" prensibiyle çalışır. PaletDepo'nun günlük ₺30/palet fiyatlandırması, işletmelere:
+Global lider DHL'in fulfillment ağında uyguladığı gibi, modern depolama çözümleri "pay-as-you-go" prensibiyle çalışır. PaletDepo'da ücret palet başına ve günlük hesaplanır ([güncel fiyatlar](/fiyatlar)); bu model işletmelere:
 
 - **Sıfır sabit maliyet** avantajı
 - **Tam esneklik** - istediğiniz zaman artırıp azaltabilme
@@ -67,7 +67,6 @@ NextSmartShip ve DHL'in uyguladığı "shared warehousing" modeli, küçük işl
 Memnun Depo'nun müşterilerinden MyMescid örneği gösteriyor ki:
 - Ramazan öncesi stok artışı için esnek kapasite
 - Sezon sonrası hızlı küçülme imkanı
-- **Yıllık ortalama %25 maliyet tasarrufu**
 
 ### 3. Coğrafi Optimizasyon
 
@@ -76,36 +75,24 @@ Memnun Depo'nun müşterilerinden MyMescid örneği gösteriyor ki:
 - Otoyol bağlantıları ile hızlı dağıtım
 - Şehir içi trafik maliyetlerinden kaçınma
 
-## Vaka Analizi: Gerçek Tasarruf Örnekleri
+## Palet Sayısı Değişince Ücret Nasıl Değişir?
 
-### Örnek 1: E-ticaret Girişimi
+Palet başı depolamada ücret, her gün depoda fiilen bulunan palet sayısı üzerinden hesaplanır. Sonucu belirleyen, stok seviyenizin yıl içinde ne kadar oynadığıdır:
 
-**Eski Model:** 500 m² sabit depo = ₺25,000/ay
+- **Stok seviyeniz dalgalanıyorsa:** yoğun dönemde çok, sakin dönemde az palet için ödersiniz; boş kalan alan için ödeme yapmazsınız.
+- **Stok seviyeniz yıl boyunca aynıysa:** sabit bedelli bir depoyla karşılaştırırken kiranın yanına personel, forklift, raf ve güvenlik giderlerini de yazın.
 
-**Yeni Model:** 
-- Ortalama 50 palet kullanım = ₺1,500/gün x 30 = ₺45,000
-- Ama: Sadece 20 palet döneminde = ₺600/gün x 30 = ₺18,000
-
-**Yıllık Tasarruf: %28**
-
-### Örnek 2: Sezonsal İthalatçı
-
-- **Yoğun Sezon (3 ay):** 200 palet = ₺180,000
-- **Düşük Sezon (9 ay):** 30 palet = ₺243,000
-- **Toplam Yıllık:** ₺423,000
-- **Sabit Depo Alternatifi:** ₺600,000+
-- **Tasarruf: %30**
+Güncel fiyatla hazırlanmış örnek hesaplar [palet depolama fiyatları](/fiyatlar) sayfasındadır. Kiralık depoyla karşılaştırma için: [depo kiralama ile palet başı depolamanın karşılaştırması](/depo-kiralama).
 
 ## Ek Maliyet Avantajları
 
 ### 1. Operasyonel Tasarruflar
-- Forklift, personel, güvenlik maliyeti yok
-- Sigorta ve bakım giderleri dahil
+- Forklift, depo personeli ve güvenlik için yatırım yapmazsınız
+- Deponun bakım giderleri size ait değildir
 - WMS yazılım lisans ücreti yok
 
 ### 2. Nakit Akışı İyileştirmesi
-- Büyük depozito ödemeleri yok
-- Aylık yerine günlük faturalandırma opsiyonu
+- Ücret günlük hesaplanır; ay içindeki hizmetler takip eden ayın başında faturalanır
 - Sermayenizi büyümeye yönlendirin
 
 ### 3. Ölçek Ekonomisi
@@ -141,8 +128,8 @@ Memnun Depo'nun müşterilerinden MyMescid örneği gösteriyor ki:
 
 ## Sonuç
 
-Palet depolama maliyeti optimizasyonu, sadece tasarruf değil, aynı zamanda rekabet avantajı sağlar. DHL, Amazon Global Logistics gibi global oyuncuların ve Borusan, ParkPalet gibi yerel liderlerin uyguladığı modern yaklaşımlar, her ölçekteki işletmeye fırsat sunuyor.
+Palet depolama maliyeti optimizasyonu, sadece tasarruf değil, aynı zamanda rekabet avantajı sağlar. DHL, Amazon Global Logistics gibi global oyuncuların ve Borusan gibi yerel oyuncuların uyguladığı modern yaklaşımlar, her ölçekteki işletmeye fırsat sunuyor.
 
 **Unutmayın:** Depolama bir maliyet merkezi olmak zorunda değil. Doğru stratejiyle, lojistik operasyonlarınızı değer yaratan bir süreç haline getirebilirsiniz.
 
-**Hemen harekete geçin:** Mevcut depolama maliyetlerinizi analiz edin ve palet bazlı çözümlerin size sağlayacağı tasarrufu hesaplayın. Küçük bir pilot projeyle başlayarak, yıllık %20-30 tasarruf potansiyelini keşfedin.
+**Hemen harekete geçin:** Mevcut depolama maliyetlerinizi analiz edin ve palet bazlı çözümlerin size sağlayacağı tasarrufu hesaplayın. Örnek hesaplar için [palet depolama fiyatları](/fiyatlar), yer ayırtmak için [rezervasyon](/rezervasyon) sayfasına bakın.
