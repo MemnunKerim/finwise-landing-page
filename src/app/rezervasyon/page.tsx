@@ -56,7 +56,7 @@
    {
      question: "Ürünlerim Paletsiz Gelirse?",
      answer:
-       `Paletsiz ya da dökme gelen yükü elle indirir ve paletleriz: ${formatTL(palletPrices.manualUnloadPerPallet)} / palet. ` +
+       `Yükünüzün paletli gelmesi gerekmez. Paletsiz ya da dökme gelen yükü elle indirir, paletlere dizer ve öyle stoklarız: ${formatTL(palletPrices.manualUnloadPerPallet)} / palet. ` +
        `Bu paletlerin çıkışında forkliftle yükleme ${formatTL(palletPrices.forkliftMovePerPallet)} / palet alınır.`,
    },
    {

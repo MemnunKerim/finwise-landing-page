@@ -17,8 +17,8 @@ const regions = [
     name: "Esenyurt",
     distance: "0 km",
     accessTime: "Anında",
-    description: "Ana depomuzun bulunduğu merkez lokasyon. 7/24 hızlı erişim.",
-    features: ["Ana Depo Lokasyonu", "7/24 Erişim", "Anında Palet Teslim", "En Uygun Fiyatlar"]  },
+    description: "Ana depomuzun bulunduğu merkez lokasyon.",
+    features: ["Ana Depo Lokasyonu", "Mesai dışında rezervasyonla giriş-çıkış", "Anında Palet Teslim", "En Uygun Fiyatlar"]  },
   {
     name: "Büyükçekmece",
     distance: "12 km",

@@ -34,7 +34,7 @@ const faqs: IFAQ[] = [
   {
     question: "Depoya TIR girebiliyor mu?",
     answer:
-      "Evet. TIR depoya girer; yandan indirme de yapılabilir. Paletler forkliftle indirilir, paletsiz gelen yük elle indirilip paletlenir.",
+      "Evet. TIR depoya girer; yandan indirme de yapılabilir. Paletler forkliftle indirilir; paletsiz ya da dökme gelen yük elle indirilip paletlere dizilir.",
   },
   {
     question: "Çalışma saatleri nedir, mesai dışında giriş yapılır mı?",
@@ -75,7 +75,8 @@ const EsenyurtDepolamaPage = () => (
         <div className="text-lg text-foreground-accent max-w-3xl mx-auto space-y-4 mb-8">
           <p>
             PaletDepo&apos;nun deposu İstanbul Avrupa Yakası&apos;nda, Esenyurt&apos;tadır. Firmaların
-            paletli yükünü burada, palet başı günlük ücretle depoluyoruz.
+            yükünü burada palet üzerinde, palet başı günlük ücretle depoluyoruz; yükün paletli gelmesi
+            gerekmez.
           </p>
         </div>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -120,7 +121,7 @@ const EsenyurtDepolamaPage = () => (
             <dt className="manrope text-xl font-semibold mb-2">Araç girişi</dt>
             <dd className="text-base text-foreground-accent">
               TIR depoya girer; yandan indirme de yapılabilir. Paletler forkliftle indirilir ve
-              yüklenir.
+              yüklenir; dökme gelen yük elle indirilip paletlenir.
             </dd>
           </div>
           <div className="bg-hero-background rounded-xl p-6">
@@ -157,6 +158,7 @@ const EsenyurtDepolamaPage = () => (
         <div className="max-w-3xl mx-auto space-y-4 text-foreground-accent">
           <p>
             Depo kapalı, kuru ve oda sıcaklığındadır; paletli ya da paletlenebilen kuru yük kabul edilir.
+            Yükün paletli gelmesi gerekmez: dökme gelen yük paletlere indirilip stoklanır.
             Palet depolama {storagePrice}, indir-bindir {handlingPrice} (her palet için girişte bir kez).
             Asgari aylık tutar ve palet taahhüdü yoktur.
           </p>

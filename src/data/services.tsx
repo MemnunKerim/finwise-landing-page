@@ -57,7 +57,7 @@ export const services: IBenefit[] = [
     imageSrc: "/images/service-handling.jpg",             // sağ kolon resim
     imageAlt: "Elleçleme ve palet güçlendirme: paleti streç filmle saran görevli çizimi",
     bullets: [
-      { title: "Paletleme",     description: "Dökme ürünleri hızlıca palet üzerine yerleştiriyoruz.",         icon: <BsBoxSeam className="w-6 h-6 text-accent" /> },
+      { title: "Paletleme",     description: "Yükünüz paletli gelmek zorunda değil; dökme gelen ürünleri paletlere dizip stokluyoruz.",         icon: <BsBoxSeam className="w-6 h-6 text-accent" /> },
       { title: "Köşebent & Streç", description: "Karton köşebent + streç film ile yük stabilitesi artırılır.", icon: <BsGraphUpArrow className="w-6 h-6 text-accent" /> },
       { title: "Çemberleme",    description: "Plastik çember ve kelepçe ile palet bütünlüğü sağlanır.",       icon: <BsFillGearFill className="w-6 h-6 text-accent" /> },
     ],

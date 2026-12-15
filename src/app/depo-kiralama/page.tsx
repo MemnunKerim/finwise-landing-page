@@ -108,8 +108,8 @@ const steps = [
     text: "Rezervasyon formuna palet sayısını, başlangıç tarihini ve tahmini süreyi yazın. Sizi arar, giriş gününü birlikte planlarız.",
   },
   {
-    title: "Paletleriniz depoya gelir",
-    text: "Aracınız Esenyurt'taki depomuza gelir; paletler forkliftle indirilir ve depo yönetim sistemine kaydedilir. Nakliye bu fiyatlara dahil değildir; ihtiyacınız olursa iş ortaklarımıza yönlendirebiliriz.",
+    title: "Yükünüz depoya gelir",
+    text: "Aracınız Esenyurt'taki depomuza gelir; paletler forkliftle indirilir, dökme gelen yük elle indirilip paletlenir ve hepsi depo yönetim sistemine kaydedilir. Nakliye bu fiyatlara dahil değildir; ihtiyacınız olursa iş ortaklarımıza yönlendirebiliriz.",
   },
   {
     title: "İstediğinizde çıkış yapın",
@@ -159,7 +159,7 @@ const faqs: IFAQ[] = [
   {
     question: "Ürünlerim paletsiz gelirse ya da paletim standart değilse?",
     answer:
-      `Paletsiz ya da dökme gelen yükü elle indirir ve paletleriz: ${formatTL(palletPrices.manualUnloadPerPallet)} / palet. ` +
+      `Yükünüzün paletli gelmesi gerekmez. Paletsiz ya da dökme gelen yükü elle indirir, paletlere dizer ve öyle stoklarız: ${formatTL(palletPrices.manualUnloadPerPallet)} / palet. ` +
       "Standart palet 80 × 120 cm, yükseklik en fazla 170 cm'dir; standart dışı palet ölçüsüne göre palet eşdeğerine çevrilir.",
   },
   {

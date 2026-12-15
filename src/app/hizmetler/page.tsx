@@ -41,7 +41,7 @@ const services = [
   },
   {
     title: "Paletleme ve ek işler",
-    text: "Paletsiz ya da dökme gelen yükü elle indirir ve paletleriz. İsterseniz paletleri streçler, barkod etiketi basarız.",
+    text: "Yükünüzün paletli gelmesi gerekmez. Paletsiz ya da dökme gelen yükü elle indirir, paletlere dizer ve öyle stoklarız. İsterseniz paletleri streçler, barkod etiketi basarız.",
     price: `Elle indirme ${formatTL(palletPrices.manualUnloadPerPallet)} / palet · streçleme ${formatTL(palletPrices.stretchWrapPerPallet)} / palet · etiket ${formatTL(palletPrices.barcodeLabelEach)} / adet`,
   },
   {
@@ -62,7 +62,8 @@ const services = [
 ];
 
 const accepted = [
-  "Paletli ya da paletlenebilen kuru yük",
+  "Paletli kuru yük",
+  "Paletsiz ya da dökme gelen, paletlenebilen kuru yük (paletlere indirilip stoklanır)",
   "Gümrük işlemleri tamamlanmış ithal ürünler",
   "Standart dışı ölçüdeki paletler (palet eşdeğerine çevrilerek)",
 ];
@@ -81,7 +82,7 @@ const steps = [
   },
   {
     title: "Mal kabul",
-    text: "Aracınız depoya gelir. Paletler indirilir ve depo yönetim sistemine kaydedilir.",
+    text: "Aracınız depoya gelir. Paletler forkliftle indirilir; dökme gelen yük elle indirilip paletlenir. Hepsi depo yönetim sistemine kaydedilir.",
   },
   {
     title: "Depolama",
@@ -107,6 +108,12 @@ const faqs: IFAQ[] = [
     answer:
       `Depolama ${storagePrice}; her gün depoda fiilen bulunan palet sayısı üzerinden hesaplanır. İndir-bindir ${handlingPrice}; girişte bir kez alınır. ` +
       `Örnek: ${example.pallets} palet, ${example.days} gün = ${formatTL(example.storage)} depolama + ${formatTL(example.handling)} indir-bindir = ${formatTL(example.total)} + KDV.`,
+  },
+  {
+    question: "Yüküm paletli gelmek zorunda mı?",
+    answer:
+      `Hayır. Paletsiz ya da dökme gelen yükü elle indirir, paletlere dizer ve öyle stoklarız: ${formatTL(palletPrices.manualUnloadPerPallet)} / palet. ` +
+      "Depolama ücreti, yükünüzün oluşturduğu palet sayısı üzerinden hesaplanır.",
   },
   {
     question: "Asgari süre, tutar ya da palet sayısı var mı?",
@@ -147,8 +154,11 @@ const HizmetlerPage = () => (
         </SectionTitle>
         <div className="text-lg text-foreground-accent max-w-3xl mx-auto space-y-4 mb-8">
           <p>
-            PaletDepo, firmaların paletli yükünü İstanbul Esenyurt&apos;taki depoda saklar; indirir,
+            PaletDepo, firmaların yükünü İstanbul Esenyurt&apos;taki depoda palet üzerinde saklar; indirir,
             yükler ve stok kaydını tutar.
+          </p>
+          <p>
+            Yükünüzün paletli gelmesi gerekmez: dökme gelen yükü paletlere indirir, öyle stoklarız.
           </p>
           <p>
             Ücret palet başına ve günlük hesaplanır. Asgari aylık tutar ve palet taahhüdü yoktur.

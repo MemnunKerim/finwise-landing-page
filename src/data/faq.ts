@@ -14,9 +14,9 @@ export const faqs: IFAQ[] = [
       "Web sitemizdeki Rezervasyon formunu doldurabilir veya iletişim bilgilerinizi bırakarak ekibimizin sizinle aynı gün içinde iletişime geçmesini sağlayabilirsiniz."
   },
   {
-    question: "Paletlerime 7/24 erişim sağlayabilir miyim?",
+    question: "Paletlerime mesai saatleri dışında erişebilir miyim?",
     answer:
-      "Evet. Tüm depolarımız randevulu 7/24 erişim sunar. Panelden çıkış talebi oluşturmanız yeterlidir; ekiplerimiz belirttiğiniz saat aralığında hazırlık yapar."
+      `Evet, önceden rezervasyonla. Depomuz hafta içi ${warehouse.hours.weekdays}, cumartesi ${warehouse.hours.saturday} saatlerinde açıktır. ${warehouse.hours.outsideNote}`
   },
   {
     question: "Fiyatlandırma nasıl hesaplanıyor?",

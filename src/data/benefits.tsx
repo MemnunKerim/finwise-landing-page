@@ -30,8 +30,8 @@ export const benefits: IBenefit[] = [
         icon: <HiOutlineLightningBolt className="w-6 h-6 text-accent" />,
       },
       {
-        title: "7/24 Erişim",
-        description: "Ürünlerinize mesai saati kısıtı olmadan erişim imkânı.",
+        title: "Mesai Dışında Giriş-Çıkış",
+        description: "Çalışma saatleri dışındaki giriş ve çıkışlar önceden rezervasyonla yapılır; mesai ücretine tabidir.",
         icon: <MdOutlineWarehouse className="w-6 h-6 text-accent" />,
       },
     ],

@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     hizmetler: '2026-12-15',
     fiyatlar: '2026-12-15',
     iletisim: '2026-12-14',
-    rezervasyon: '2026-12-14',
+    rezervasyon: '2026-12-15',
     blog: '2026-12-14',
     bolgeler: '2026-12-15',
     depoKiralama: '2026-12-15',
