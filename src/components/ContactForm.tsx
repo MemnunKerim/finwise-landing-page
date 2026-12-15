@@ -132,9 +132,10 @@ const ContactForm: React.FC = () => {
 
       {/* Onay kutuları */}
       <label className="flex items-start gap-2 text-xs leading-snug">
-        <input type="checkbox" name="promoConsent" value="true" required />
+        {/* İsteğe bağlı: ticari ileti onayı hizmetin ön koşulu yapılamaz. İşaretlenmezse sunucuya false gider. */}
+        <input type="checkbox" name="promoConsent" value="true" />
         PaletDepo’dan haber, etkinlik ve ürün duyurularını e-posta ile almak
-        için ticari ileti onay metnini okudum ve kabul ediyorum.
+        için ticari ileti onay metnini okudum ve kabul ediyorum (isteğe bağlı).
       </label>
 
       <label className="flex items-start gap-2 text-xs leading-snug">
