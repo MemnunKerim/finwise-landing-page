@@ -1,3 +1,7 @@
+---
+excerpt: "Depo güvenliği nasıl sağlanır? Risk türleri, kamera ve erişim kontrolü, yangın önlemleri, sigorta poliçesi türleri ve hasar yönetimi için rehber."
+---
+
 # Depo Güvenliği ve Sigorta: Riski Minimize Etme Rehberi
 
 Deponuzda milyonlarca liralık ürün var ama güvenlik sisteminiz sadece bir güvenlik görevlisinden mi ibaret? Yangın, hırsızlık, doğal afet veya iş kazası durumunda ne yapacağınızı biliyor musunuz? Modern depo işletmeciliğinde güvenlik ve sigorta, operasyonel mükemmelliğin ayrılmaz parçasıdır. Bu rehberde, depo güvenliğinin tüm boyutlarını ve sigorta stratejilerini detaylıca inceleyeceğiz.
@@ -63,8 +67,6 @@ Deponuzda milyonlarca liralık ürün var ama güvenlik sisteminiz sadece bir g�
 - Hareket algılama ve analiz
 - Plaka tanıma sistemleri
 - Gerçek zamanlı uyarı mekanizmaları
-
-**Gökbora Lojistik Örneği:** "Depolarımızda 7/24 CCTV sistemi bulunmaktadır. Tüm hareketler kayıt altında tutulur ve gerektiğinde müşterilerimizle paylaşılır."
 
 **Entegre Görüntü Yönetimi:**
 ```javascript

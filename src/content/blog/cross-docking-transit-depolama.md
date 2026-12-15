@@ -1,3 +1,7 @@
+---
+excerpt: "Cross-docking ve transit depolama nedir, türleri nelerdir? Operasyon süreçleri, maliyet ve fayda karşılaştırması, gereken teknoloji ve uygulama rehberi."
+---
+
 # Cross-docking ve Transit Depolama: Hızlı Dağıtım Çözümleri
 
 Ürünleriniz depolarda haftalarca bekliyor mu? Stok maliyetleri işletme bütçenizi zorluyor mu? Cross-docking ve transit depolama, modern lojistiğin hız ve verimlilik araçlarıdır. Walmart'ın global başarısının arkasındaki gizli silahtan, Amazon'un aynı gün teslimat mucizesine kadar, bu rehberde hızlı dağıtım çözümlerinin sırlarını keşfedeceksiniz.

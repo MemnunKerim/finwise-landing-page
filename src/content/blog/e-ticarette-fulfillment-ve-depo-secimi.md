@@ -1,3 +1,7 @@
+---
+excerpt: "E-ticaret işiniz için fulfillment ve depo nasıl seçilir? Depo seçim kriterleri, fulfillment modelleri, pazaryeri entegrasyonları ve maliyet kalemleri."
+---
+
 # E-ticarette Fulfillment ve Depo Seçimi
 
 E-ticaret işiniz büyüyor ama lojistik operasyonlarınız ayak uyduramıyor mu? Siparişleri zamanında yetiştirmekte zorlanıyor musunuz? Bu rehberde, DHL'den Amazon'a ve Borusan'a kadar sektörün büyük oyuncularının deneyimlerinden yola çıkarak, e-ticaret işiniz için en uygun fulfillment ve depo çözümünü nasıl seçeceğinizi anlatacağız.
@@ -19,7 +23,7 @@ Fulfillment, müşteri siparişinin alınmasından teslimatına kadar geçen tü
 
 ### 1. Ölçeklenebilirlik
 
-NextSmartShip'in kurucularından birinin belirttiği gibi: "Geçen yıl bir oyun çıkarmıştık, bu yıl üç tane. Çin'den direkt sevkiyat her şeyi çözdü. Minimum sipariş gerektiren gemilere ihtiyacımız kalmadı."
+Sipariş hacminiz arttıkça depo alanını, personeli ve kargo anlaşmalarını yeniden kurmanız gerekmez; kapasiteyi fulfillment sağlayıcısı artırır.
 
 ### 2. Maliyet Avantajı
 
@@ -41,7 +45,7 @@ DHL Fulfillment Network verilerine göre:
 - **Şehir içi:** Hızlı teslimat, yüksek kira
 - **Şehir dışı:** Düşük maliyet, uzun teslimat
 
-**En İyi Uygulama:** Gökbora örneğinde olduğu gibi, otoban yakını lokasyonlar ideal denge sağlar.
+**En İyi Uygulama:** Otoban yakını lokasyonlar ideal denge sağlar.
 
 ### 2. Teknoloji Altyapısı
 
@@ -180,18 +184,6 @@ Aylık Tasarruf =
 
 ROI = (Tasarruf / Yatırım) x 100
 ```
-
-## Başarı Hikayeleri
-
-### Vaka 1: MUGO
-"Aynı gün kargo çıkış oranını %95'e çıkardık. Müşteri memnuniyetimizi ciddi oranda artırdık."
-
-**Sonuç:** Satışlarda %40 artış
-
-### Vaka 2: Spigen (Amazon Global Logistics)
-"Çin'den ithalat maliyetlerimiz %30 düştü. Teslimat sürelerimiz yarıya indi."
-
-**Sonuç:** Rekabet avantajı
 
 ![Depo Seçimi için Kontrol Listesi](/images/BlogAraGörseller/E-ticarette%20Fulfillment/SeçimİçinKontrolListesi.png)
 

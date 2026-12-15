@@ -5,6 +5,8 @@ import { getBlogPost, ProcessedBlogSection } from "@/lib/blog";
 import { remark } from 'remark';
 import html from 'remark-html';
 import Image from 'next/image';
+import Link from "next/link";
+import SectionTitle from "@/components/SectionTitle";
 import Breadcrumb from "@/components/Breadcrumb";
 import { siteDetails } from "@/data/siteDetails";
 import { defaultShareImage, shareLocale } from "@/lib/seo";
@@ -12,6 +14,11 @@ import { defaultShareImage, shareLocale } from "@/lib/seo";
 interface Props {
   params: { slug: string };
 }
+
+const primaryButton =
+  "bg-primary hover:bg-primary-accent text-black font-semibold px-6 py-3 rounded-full transition";
+const secondaryButton =
+  "bg-white hover:bg-gray-200 text-gray-900 font-semibold border border-gray-200 px-6 py-3 rounded-full transition";
 
 /* export için gereken statik paramlar */
 export const generateStaticParams = () =>
@@ -210,6 +217,27 @@ export default async function BlogPost({ params }: Props) {
           </div>
         </div>
       </article>
+
+      {/* Yazı sonu: palet depolama sayfalarına geçiş (her yazıda aynı) */}
+      <section className="mt-16 bg-hero-background rounded-xl p-8 text-center">
+        <SectionTitle>
+          <h2 className="mb-4">Paletleriniz İçin Yer Ayırtın</h2>
+        </SectionTitle>
+        <p className="text-foreground-accent max-w-2xl mx-auto mb-6">
+          Esenyurt&apos;taki depomuzda paletli kuru yük depoluyoruz; ücret palet başına ve günlük hesaplanır.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <Link href="/rezervasyon" className={primaryButton}>
+            Rezervasyon Yap
+          </Link>
+          <Link href="/fiyatlar" className={secondaryButton}>
+            Palet Depolama Fiyatları
+          </Link>
+          <Link href="/hizmetler" className={secondaryButton}>
+            Lojistik Depolama Hizmeti
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

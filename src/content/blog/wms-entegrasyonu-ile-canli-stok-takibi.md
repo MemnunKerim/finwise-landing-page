@@ -1,3 +1,7 @@
+---
+excerpt: "WMS (depo yönetim sistemi) nedir, canlı stok takibi ne sağlar? Entegrasyon türleri, barkod ve QR altyapısı, geçiş aşamaları ve başarı için ipuçları."
+---
+
 # WMS Entegrasyonu ile Canlı Stok Takibi
 
 Stok sayımında hata mı yapıyorsunuz? Hangi ürünün nerede olduğunu bulmak saatler mi alıyor? Müşterilerinize yanlış stok bilgisi verip satış mı kaybediyorsunuz? Modern WMS (Warehouse Management System) entegrasyonları ile bu sorunlar tarihe karışıyor. DHL, Amazon, Borusan gibi global oyuncuların deneyimlerinden yola çıkarak, canlı stok takibinin işinizi nasıl dönüştüreceğini keşfedin.
@@ -27,8 +31,6 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 - %99.9 doğruluk
 - Saniye bazında güncelleme
 - Otomatik hata uyarıları
-
-NextSmartShip'in örneğinde görüldüğü gibi: "Sistem otomatik olarak çoklu mağaza platformlarında stok seviyelerini günceller, böylece satıcılar doğru ve gerçek zamanlı envanter gösterebilir."
 
 ### 2. Operasyonel Verimlilik
 

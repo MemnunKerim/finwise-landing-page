@@ -1,3 +1,7 @@
+---
+excerpt: "Palet depolama maliyeti nasıl düşürülür? Sabit depo kirası ile palet başına günlük ücretin farkı, stok planlaması ve başlangıç için beş adım."
+---
+
 # Palet Depolama Maliyeti Nasıl Optimize Edilir?
 
 İşletmenizin depolama maliyetleri kontrolden mi çıktı? Sabit depo kiralarına her ay binlerce lira mı ödüyorsunuz? Bu yazıda, hem yerel hem de global örneklerle palet depolama maliyetlerinizi nasıl azaltabileceğinizi göstereceğiz.

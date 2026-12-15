@@ -1,3 +1,7 @@
+---
+excerpt: "Küçük işletmeler için depo seçenekleri: kendi deponuz, paylaşımlı depo, 3PL ve palet başı depolama. Maliyetleri ve hangisinin ne zaman uygun olduğu."
+---
+
 # Küçük İşletmeler için Depo Çözümleri: Büyümeye Hazır Lojistik
 
 Küçük işletmeniz büyüyor ama depolama maliyetleri bütçenizi zorluyor mu? Evinizdeki garaja sığmayan ürünlerinizi nereye koyacağınızı bilmiyor musunuz? Büyük firmalar gibi kocaman depo kiralama lüksünüz yok mu? Bu rehber tam size göre! Girişimden büyümeye, küçük işletmeler için maliyet etkin ve ölçeklenebilir depo çözümlerini anlatacağız.

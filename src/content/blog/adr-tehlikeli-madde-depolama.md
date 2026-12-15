@@ -74,8 +74,6 @@ ADR, tehlikeli maddelerin karayoluyla uluslararası taşınmasına ilişkin Avru
 - Özel zemin kaplaması (asit dayanımlı, anti-statik)
 - Acil durum çıkışları
 
-> **Gökbora Lojistik Örneği:** "Depolarımızda ADR'li ürünler için köpüklü söndürme sistemi bulunmaktadır. Tüm elektrik tesisatımız ATEX sertifikalıdır."
-
 ### 2. Güvenlik Sistemleri
 
 **Yangın Söndürme:**
