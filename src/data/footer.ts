@@ -17,6 +17,7 @@ export const footerDetails: {
     { text: "SSS", url: "/#faq" },
     { text: "Blog", url: "/blog" },
     { text: "Hizmet Bölgeleri", url: "/bolgeler" },
+    { text: "Esenyurt Deposu", url: "/esenyurt-depolama" },
     { text: "İletişim", url: "/iletisim" },
     { text: "Rezervasyon", url: "/rezervasyon" },
   ],

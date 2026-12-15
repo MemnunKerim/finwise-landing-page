@@ -8,14 +8,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // fiyatı değişince ilgili satır elle güncellenir. Her derlemede "bugün" yazılmaz:
   // sürekli değişen tarihe arama motorları güvenmeyi bırakır.
   const lastChanged = {
-    home: '2026-12-14',
+    home: '2026-12-15',
     hizmetler: '2026-12-15',
     fiyatlar: '2026-12-15',
     iletisim: '2026-12-14',
     rezervasyon: '2026-12-14',
     blog: '2026-12-14',
-    bolgeler: '2026-12-14',
+    bolgeler: '2026-12-15',
     depoKiralama: '2026-12-15',
+    esenyurt: '2026-12-15',
     gizlilik: '2026-12-14',
   }
 
@@ -67,6 +68,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: `${baseUrl}/depo-kiralama`,
       lastModified: new Date(lastChanged.depoKiralama),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/esenyurt-depolama`,
+      lastModified: new Date(lastChanged.esenyurt),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     },

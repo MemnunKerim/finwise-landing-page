@@ -5,6 +5,7 @@ import CookieConsent from "@/components/CookieConsent";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { siteDetails } from '@/data/siteDetails';
+import { warehouse } from '@/data/warehouse';
 import { consentStateScript } from '@/lib/analytics';
 import { defaultShareImage, shareLocale } from '@/lib/seo';
 import WhatsAppFloating from "@/components/WhatsAppFloating";
@@ -130,15 +131,7 @@ const schemaData = {
   }
 ],
       "priceRange": "₺₺",
-      "openingHours": [
-        "Mo 00:00-23:59",
-        "Tu 00:00-23:59", 
-        "We 00:00-23:59",
-        "Th 00:00-23:59",
-        "Fr 00:00-23:59",
-        "Sa 00:00-23:59",
-        "Su 00:00-23:59"
-      ],
+      "openingHours": [...warehouse.hours.schema],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Palet Depolama Hizmetleri",

@@ -1,5 +1,6 @@
 import { IFAQ } from "@/types";
 import { formatTL, palletPrices } from "./palletPrices";
+import { warehouse } from "./warehouse";
 
 export const faqs: IFAQ[] = [
 {
@@ -67,6 +68,6 @@ export const faqs: IFAQ[] = [
   {
     question: "Depodaki paletlerimi kaç gün önceden haber vererek alabilirim?",
     answer:
-      "Normal çalışma saatlerinde (08:00-19:00) aynı gün çıkış yapabilirsiniz. Mesai dışı ve pazar günü için 24 saat önceden randevu almanız gerekiyor. Acil durumlar için özel düzenlemeler mümkün."
+      `Çalışma saatlerinde (hafta içi ${warehouse.hours.weekdays}, cumartesi ${warehouse.hours.saturday}) aynı gün çıkış yapabilirsiniz. ${warehouse.hours.outsideNote}`
   },
 ];

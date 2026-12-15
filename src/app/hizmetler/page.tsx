@@ -258,9 +258,10 @@ const HizmetlerPage = () => (
           <li>
             <span className="font-semibold">Deponun yerini merak ediyorsanız:</span>{" "}
             <span className="text-foreground-accent">
-              depomuz İstanbul Avrupa Yakası&apos;nda, Esenyurt&apos;tadır;{" "}
-              <Link href="/bolgeler" className={textLink}>
-                hizmet bölgeleri
+              depomuz İstanbul Avrupa Yakası&apos;nda, Esenyurt&apos;tadır; adres, çalışma saatleri ve
+              araç girişi için{" "}
+              <Link href="/esenyurt-depolama" className={textLink}>
+                Esenyurt deposu
               </Link>{" "}
               sayfasına bakabilirsiniz.
             </span>

@@ -87,6 +87,12 @@ const BolgelerPage = () => {
             Esenyurt merkezli ana depomuzdan İstanbul&apos;un her köşesine hızlı ve güvenilir 
             palet depolama hizmetleri sunuyoruz. Hangi bölgeden olursanız olun, paletlerinizi güvenle saklayın!
           </p>
+          <p className="text-foreground-accent max-w-3xl mx-auto mb-8">
+            Depo adresi, çalışma saatleri ve araç girişi:{" "}
+            <Link href="/esenyurt-depolama" className="text-secondary underline underline-offset-2">
+              Esenyurt deposu
+            </Link>
+          </p>
           
           {/* Konum Görseli */}
           <div className="max-w-4xl mx-auto mb-12">
