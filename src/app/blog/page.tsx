@@ -96,7 +96,7 @@ export default async function BlogHome() {
               
               <Link
                 href={`/blog/${post.slug}`}
-                className="inline-flex items-center text-primary hover:text-primary-accent font-medium transition-colors duration-200"
+                className="inline-flex items-center text-secondary hover:text-foreground font-medium transition-colors duration-200"
               >
                 Devamını oku 
                 <svg className="w-4 h-4 ml-1 transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">

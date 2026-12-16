@@ -19,7 +19,7 @@ export default function ProcessFlow() {
           <div key={step.id} className="text-center md:text-left">
             {/* Daire + numara */}
             <div className="mx-auto md:mx-0 w-14 h-14 flex items-center justify-center
-                            text-white bg-primary rounded-full text-xl font-bold mb-4">
+                            text-black bg-primary rounded-full text-xl font-bold mb-4">
               {step.id}
             </div>
 

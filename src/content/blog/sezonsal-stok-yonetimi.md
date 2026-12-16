@@ -164,13 +164,11 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 
 **Geleneksel vs Modern Karşılaştırma:**
 
-| Kriter | Geleneksel Model | Esnek Model |
-|--------|------------------|-------------|
-| Yıllık Kira | ₺600,000 (sabit) | ₺420,000 (değişken) |
-| Kullanım Oranı | %40 | %95 |
-| Esneklik | Yok | Tam |
-| Risk | Yüksek | Düşük |
-| ROI | 18 ay | 8 ay |
+- **Yıllık Kira:** Geleneksel Model ₺600,000 (sabit) · Esnek Model ₺420,000 (değişken)
+- **Kullanım Oranı:** Geleneksel Model %40 · Esnek Model %95
+- **Esneklik:** Geleneksel Model Yok · Esnek Model Tam
+- **Risk:** Geleneksel Model Yüksek · Esnek Model Düşük
+- **ROI:** Geleneksel Model 18 ay · Esnek Model 8 ay
 
 ![Sezonsal Stok Yönetimi Operasyonel Stratejiler](/images/BlogAraGörseller/Sezonsal/OperasyonelStratejiler.png)
 

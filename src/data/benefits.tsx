@@ -45,7 +45,7 @@ export const benefits: IBenefit[] = [
     imageAlt: "Depoda tabletten rapor inceleyen yetkili, arkada forklift ve paletli raflar",
     bullets: [
       {
-        title: "Kullandığın Kadar Öde",
+        title: "Kullandığınız Kadar Ödeyin",
         description: "Boş alan maliyeti yok; şeffaf palet başı fiyatlandırma.",
         icon: <BsPiggyBank className="w-6 h-6 text-accent" />,
       },

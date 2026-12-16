@@ -4,7 +4,7 @@ export const testimonials: ITestimonial[] = [
     {
         name: 'Ali Bey',
         role: 'MyMescid - CEO',
-        message: `Ramazan sezonu öncesi stoklarımızı hızla artırmamız gerektiğinde PaletDepo ile çalışıyoruz. `,
+        message: `Ramazan sezonu öncesi stoklarımızı hızla artırmamız gerektiğinde PaletDepo ile çalışıyoruz.`,
         avatar: '/images/testimonial-1.webp',
     },
     {
@@ -16,7 +16,7 @@ export const testimonials: ITestimonial[] = [
     {
         name: 'Burhanettin Bey',
         role: 'POSTRANS - CEO',
-        message: `PaletDepo Esenyurttaki ambarımız. Günlük depolama ücretlendirmesi ve dağıtım merkezi işlevi tüm ihtiyaçlarımızı karşılıyor.`,
+        message: `PaletDepo Esenyurt'taki ambarımız. Günlük depolama ücretlendirmesi ve dağıtım merkezi işlevi tüm ihtiyaçlarımızı karşılıyor.`,
         avatar: '/images/testimonial-3.webp',
     },
 

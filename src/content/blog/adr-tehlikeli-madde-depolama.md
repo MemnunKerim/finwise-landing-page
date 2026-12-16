@@ -263,8 +263,6 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 - Optimum alan kullanımı
 - Kayıp/zarar minimizasyonu
 
-![ADR Başarı Faktörleri](/images/BlogAraGörseller/ADR/BaşarıFaktörleri.png)
-
 ## Başarı Faktörleri
 
 ### ✅ Do's (Yapılması Gerekenler)

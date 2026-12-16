@@ -142,7 +142,7 @@ const ContactForm: React.FC = () => {
         <input type="checkbox" name="kvkkConsent" value="true" required />
         {/* Metin tek <span> içinde: etiket flex olduğu için bağlantı ayrı sütuna düşmesin. */}
         <span>
-          Kişisel verilerimin, tepe markamız Memnun Depo Nakliyat Lojistik San. ve Tic.
+          Kişisel verilerimin, PaletDepo markasının sahibi Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.
           tarafından{" "}
           <a
             href="/gizlilik-politikasi"
@@ -181,6 +181,6 @@ const ContactForm: React.FC = () => {
 
 /* 🔧 ortak input stilini değişkene atayıp gerçekten kullanalım */
 const inputBase =
-  "w-full rounded-lg border border-gray-300 bg-white/90 px-4 py-3 text-sm text-gray-900 placeholder-gray-500 focus:border-primary focus:ring-primary";
+  "w-full rounded-lg border border-gray-300 bg-white/90 px-4 py-3 text-base text-gray-900 placeholder-gray-500 focus:border-primary focus:ring-primary";
 
 export default ContactForm;

@@ -12,8 +12,10 @@ import WhatsAppFloating from "@/components/WhatsAppFloating";
 import "./globals.css";
 import { companyId, companySchema, mainOffers } from "@/lib/structuredData";
 
-const manrope = Manrope({ subsets: ['latin'] });
-const sourceSans = Source_Sans_3({ subsets: ['latin'] });
+// Başlık yazı tipi --font-manrope değişkeniyle taşınır; globals.css onu okur.
+// 'latin-ext': ğ, ş, ı, İ harflerinin dosyası da önden yüklensin.
+const manrope = Manrope({ subsets: ['latin', 'latin-ext'], variable: '--font-manrope' });
+const sourceSans = Source_Sans_3({ subsets: ['latin', 'latin-ext'] });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.paletdepo.com'),
@@ -153,7 +155,7 @@ export default function RootLayout({
   return (
     <html lang="tr">
       <body
-        className={`${manrope.className} ${sourceSans.className} antialiased`}
+        className={`${manrope.variable} ${sourceSans.className} antialiased`}
       >
         {/* Çerez penceresi <body>'nin başında durur ki ilk karede çizilsin; kısa
             sayfalarda en büyük metin odur. Betik pencereden önce çalışmalı

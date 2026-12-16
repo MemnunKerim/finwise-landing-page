@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { logos } from "@/data/logos";
+import { logos, whiteLogos } from "@/data/logos";
 
 const Logos: React.FC = () => (
   <section id="logos" className="py-32 px-5 bg-background">
@@ -16,10 +16,10 @@ const Logos: React.FC = () => (
           alt={`${name} logo`}
           width={140}
           height={40}
-          className="h-10 w-auto object-contain
+          className={`h-10 w-auto object-contain
                      grayscale opacity-60
                      hover:grayscale-0 hover:opacity-100
-                     transition"
+                     transition${whiteLogos.includes(name) ? " invert" : ""}`}
         />
       ))}
     </div>

@@ -497,25 +497,25 @@ Aşama 4: Kendi tesisi
 ## Kontrol Listesi
 
 ### ✅ İhtiyaç Analizi
-- [ ] Ürün portföyü değerlendirmesi
-- [ ] Mevsimsel talep kalıp analizi
-- [ ] Büyüme projeksiyonu hesaplaması
-- [ ] Bütçe kısıtı belirlenmesi
-- [ ] Hizmet gereksinimi tanımlaması
+- Ürün portföyü değerlendirmesi
+- Mevsimsel talep kalıp analizi
+- Büyüme projeksiyonu hesaplaması
+- Bütçe kısıtı belirlenmesi
+- Hizmet gereksinimi tanımlaması
 
 ### ✅ Çözüm Seçimi
-- [ ] Alternatif çözümlerin karşılaştırılması
-- [ ] Maliyet-fayda analizi
-- [ ] Ölçeklenebilirlik değerlendirmesi
-- [ ] Risk değerlendirmesi
-- [ ] Satıcı seçimi
+- Alternatif çözümlerin karşılaştırılması
+- Maliyet-fayda analizi
+- Ölçeklenebilirlik değerlendirmesi
+- Risk değerlendirmesi
+- Satıcı seçimi
 
 ### ✅ Uygulama
-- [ ] Kontrat müzakeresi
-- [ ] Geçiş planlaması
-- [ ] Personel eğitimi
-- [ ] Sistem entegrasyonu
-- [ ] Performans izleme
+- Kontrat müzakeresi
+- Geçiş planlaması
+- Personel eğitimi
+- Sistem entegrasyonu
+- Performans izleme
 
 ## Gelecekte Sizi Bekleyen Fırsatlar
 

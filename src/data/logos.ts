@@ -10,3 +10,6 @@ export const logos = [
   "mymescid",
   "YeniCarWash",
 ] as const;
+
+// Dosyası beyaz olan logolar: beyaz zeminde görünsün diye koyuya çevrilir.
+export const whiteLogos: readonly string[] = ["mutfak10"];

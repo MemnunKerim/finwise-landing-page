@@ -479,32 +479,32 @@ ROI: %157 (8 aylık geri dönüş)
 ## Kontrol Listesi
 
 ### ✅ Fiziksel Güvenlik
-- [ ] Çevre güvenliği (çit, aydınlatma)
-- [ ] Erişim kontrol sistemleri
-- [ ] CCTV kapsamı (tüm alanlar)
-- [ ] Alarm sistemleri (hırsızlık, yangın)
-- [ ] Güvenlik personeli (24/7)
+- Çevre güvenliği (çit, aydınlatma)
+- Erişim kontrol sistemleri
+- CCTV kapsamı (tüm alanlar)
+- Alarm sistemleri (hırsızlık, yangın)
+- Güvenlik personeli (24/7)
 
 ### ✅ Yangın Güvenliği
-- [ ] Yangın algılama sistemleri
-- [ ] Söndürme sistemleri
-- [ ] Acil çıkışlar (işaretli, açık)
-- [ ] Yangın söndürücüler (uygun tip, yeterli sayı)
-- [ ] Acil durum aydınlatması
+- Yangın algılama sistemleri
+- Söndürme sistemleri
+- Acil çıkışlar (işaretli, açık)
+- Yangın söndürücüler (uygun tip, yeterli sayı)
+- Acil durum aydınlatması
 
 ### ✅ Operasyonel Güvenlik
-- [ ] KKE bulunabilirliği ve kullanımı
-- [ ] Ekipman bakım programları
-- [ ] Personel eğitim programları
-- [ ] Olay raporlama sistemi
-- [ ] Acil durum prosedürleri
+- KKE bulunabilirliği ve kullanımı
+- Ekipman bakım programları
+- Personel eğitim programları
+- Olay raporlama sistemi
+- Acil durum prosedürleri
 
 ### ✅ Sigorta Kapsamı
-- [ ] Yeterli kapsam limitleri
-- [ ] Uygun muafiyetler
-- [ ] Özel kapsamlar (gerekirse)
-- [ ] Düzenli poliçe incelemeleri
-- [ ] Hasar yönetim prosedürleri
+- Yeterli kapsam limitleri
+- Uygun muafiyetler
+- Özel kapsamlar (gerekirse)
+- Düzenli poliçe incelemeleri
+- Hasar yönetim prosedürleri
 
 ## Sonuç
 

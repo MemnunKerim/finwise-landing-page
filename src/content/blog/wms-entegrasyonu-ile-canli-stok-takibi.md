@@ -125,8 +125,6 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 - Toplu okuma gereken durumlar
 - Güvenlik gereksinimleri
 
-![Otomatik Depo Sistemleri ve Dijital Lojistik Teknolojileri](/images/BlogAraGörseller/wms/1000_F_819814453_eqXbKH7RRfKSoWlxS9IdUPa4vh4UxGcL.jpg)
-
 ### 3. Cloud ve API Mimarisi
 
 **Modern WMS Özellikleri:**

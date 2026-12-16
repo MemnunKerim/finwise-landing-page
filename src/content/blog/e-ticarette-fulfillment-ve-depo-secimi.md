@@ -190,25 +190,25 @@ ROI = (Tasarruf / Yatırım) x 100
 ## Seçim İçin Kontrol Listesi
 
 ### ✅ Operasyonel Kriterler
-- [ ] 7/24 sipariş işleme kapasitesi
-- [ ] Aynı gün kargo kesim saati (min. 16:00)
-- [ ] Çoklu kargo firması seçeneği
-- [ ] İade yönetimi altyapısı
-- [ ] Hasarlı ürün prosedürü
+- 7/24 sipariş işleme kapasitesi
+- Aynı gün kargo kesim saati (min. 16:00)
+- Çoklu kargo firması seçeneği
+- İade yönetimi altyapısı
+- Hasarlı ürün prosedürü
 
 ### ✅ Teknolojik Kriterler
-- [ ] E-ticaret platform entegrasyonu
-- [ ] Gerçek zamanlı stok takibi
-- [ ] Sipariş durum bildirimleri
-- [ ] Performans raporları
-- [ ] API dokümantasyonu
+- E-ticaret platform entegrasyonu
+- Gerçek zamanlı stok takibi
+- Sipariş durum bildirimleri
+- Performans raporları
+- API dokümantasyonu
 
 ### ✅ Ticari Kriterler
-- [ ] Şeffaf fiyatlandırma
-- [ ] Esnek sözleşme şartları
-- [ ] Büyüme esnekliği
-- [ ] SLA garantileri
-- [ ] Referanslar
+- Şeffaf fiyatlandırma
+- Esnek sözleşme şartları
+- Büyüme esnekliği
+- SLA garantileri
+- Referanslar
 
 ## Geçiş Süreci Yönetimi
 
