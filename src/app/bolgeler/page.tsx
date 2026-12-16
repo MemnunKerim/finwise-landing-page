@@ -17,42 +17,30 @@ export const metadata = pageMetadata({
 const regions = [
   {
     name: "Esenyurt",
-    distance: "0 km",
-    accessTime: "Anında",
     description: "Ana depomuzun bulunduğu merkez lokasyon.",
     features: ["Ana Depo Lokasyonu", "Mesai dışında rezervasyonla giriş-çıkış", "Anında Palet Teslim", "En Uygun Fiyatlar"]  },
   {
     name: "Büyükçekmece",
-    distance: "12 km",
-    accessTime: "15 dakika",
     description: "TEM Otoyolu üzerinden hızlı ulaşım. Paletlerinize kolay erişim.",
     features: ["Kolay Erişim", "Hızlı Ulaşım", "Esnek Saatler", "Güvenli Depolama"]
   },
   {
     name: "Beylikdüzü",
-    distance: "18 km",
-    accessTime: "20 dakika",
     description: "E-5 ve TEM bağlantısıyla kolay erişim. Marina ve AVM bölgesi müşterilerimiz için ideal.",
     features: ["Marina Bölgesi", "AVM Yakını", "Ticari Bölge", "Yoğun Nüfus"]
   },
   {
     name: "Avcılar",
-    distance: "25 km",
-    accessTime: "25 dakika",
     description: "Üniversite ve yerleşim bölgesi. Öğrenci ve işletme dostudur.",
     features: ["Üniversite Bölgesi", "Yerleşim Alanı", "Uygun Fiyatlar", "Öğrenci Dostu"]
   },
   {
     name: "Küçükçekmece",
-    distance: "20 km",
-    accessTime: "22 dakika",
     description: "Gölün etrafındaki ticari alanlar. Sanayi bölgesi yakını.",
     features: ["Sanayi Yakını", "Ticari Alan", "Göl Manzarası", "Merkezi Konum"]
   },
   {
     name: "İstanbul Geneli",
-    distance: "50+ km",
-    accessTime: "1-2 saat",
     description: "Kadıköy, Beşiktaş, Şişli ve diğer ilçelerden paletlerinizi getirebilirsiniz.",
     features: ["Tüm İlçeler", "Kendi Getirin", "Programlı Erişim", "Toplu Depolama"]
   }
@@ -61,17 +49,14 @@ const regions = [
 const nearbyProvinces = [
   {
     name: "Çanakkale",
-    distance: "320 km",
     description: "Boğaz geçişi ile ulaşım. Çanakkale'den paletleri getirtebilirsiniz."
   },
   {
     name: "Tekirdağ",
-    distance: "90 km", 
     description: "Trakya bölgesi merkezi. Tekirdağ'dan paletleri kabul ediyoruz."
   },
   {
     name: "Kocaeli",
-    distance: "160 km",
     description: "Sanayi şehri. Kocaeli fabrikalarının paletlerini depoluyoruz."
   }
 ];
@@ -125,10 +110,6 @@ const BolgelerPage = () => {
               >
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="text-xl font-bold">{region.name}</h3>
-                  <div className="text-right text-sm">
-                    <div className="text-gray-600">{region.distance}</div>
-                    <div className="text-primary font-semibold">{region.accessTime}</div>
-                  </div>
                 </div>
                 
                 <p className="text-gray-600 mb-4">{region.description}</p>
@@ -164,7 +145,6 @@ const BolgelerPage = () => {
             {nearbyProvinces.map((province) => (
               <div key={province.name} className="bg-gray-50 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-semibold mb-2">{province.name}</h3>
-                <div className="text-primary font-bold mb-2">{province.distance}</div>
                 <p className="text-sm text-gray-600">{province.description}</p>
               </div>
             ))}

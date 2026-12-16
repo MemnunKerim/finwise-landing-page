@@ -63,9 +63,7 @@ export const faqs: IFAQ[] = [
   {
     question: "Esenyurt'ta başka depo alternatifi var mı?",
     answer:
-      "Esenyurt'ta birçok depo var ancak PaletDepo günlük palet bazında hizmet veren nadir işletmelerden. Çoğu depo büyük alan kiralaması yapar, biz ise sadece ihtiyacınız kadar palet depolama imkanı sunuyoruz.",
-    // Karşılaştırma iddiası teyit bekliyor; teyit edilene kadar makinece okunur veriye alınmaz.
-    structuredData: false,
+      "Esenyurt'ta birçok depo var. PaletDepo günlük, palet bazında hizmet verir; sadece ihtiyacınız kadar palet depolarsınız.",
   },
   {
     question: "Depodaki paletlerimi kaç gün önceden haber vererek alabilirim?",

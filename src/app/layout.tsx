@@ -119,16 +119,6 @@ const schemaData = {
       "@type": "City",
       "name": "İstanbul"
     }
-  },
-  {
-    "@type": "GeoCircle",
-    "geoMidpoint": {
-      "@type": "GeoCoordinates",
-      "latitude": 41.0229381,
-      "longitude": 28.6840043
-    },
-    "geoRadius": "100000",
-    "description": "İstanbul merkezli 100km yarıçapında hizmet alanı"
   }
 ],
       "priceRange": "₺₺",

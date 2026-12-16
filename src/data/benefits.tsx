@@ -78,7 +78,7 @@ export const benefits: IBenefit[] = [
       },
       {
         title: "Barkodlu Takip",
-        description: "Palet hareketleri anlık olarak WMS'e işlenir, hatasız envanter.",
+        description: "Palet hareketleri anlık olarak WMS'e işlenir.",
         icon: <HiOutlineClipboardCheck className="w-6 h-6 text-accent" />,
       },
       {
