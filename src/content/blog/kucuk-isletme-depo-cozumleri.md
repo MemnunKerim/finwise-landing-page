@@ -6,7 +6,7 @@ excerpt: "Küçük işletmeler için depo seçenekleri: kendi deponuz, paylaşı
 
 Küçük işletmeniz büyüyor ama depolama maliyetleri bütçenizi zorluyor mu? Evinizdeki garaja sığmayan ürünlerinizi nereye koyacağınızı bilmiyor musunuz? Büyük firmalar gibi kocaman depo kiralama lüksünüz yok mu? Bu rehber tam size göre! Girişimden büyümeye, küçük işletmeler için maliyet etkin ve ölçeklenebilir depo çözümlerini anlatacağız.
 
-![Küçük İşletmeler için Modern Depolama Çözümleri ve Lojistik Hizmetleri](/images/BlogAraGörseller/Küçükİşletmeleri/5a047e4e-9b78-4e74-a6d2-66e60ddcd4d4.png)
+![Küçük İşletmeler için Modern Depolama Çözümleri ve Lojistik Hizmetleri](/images/BlogAraGörseller/Küçükİşletmeleri/5a047e4e-9b78-4e74-a6d2-66e60ddcd4d4.webp)
 
 ## Küçük İşletmelerin Depolama Sorunları
 
@@ -413,7 +413,7 @@ barcode_system_roi = calculate_roi(
 - ISO 500 KOBİ programları
 - Banka KOBİ kredileri
 
-![Küçük İşletmeler için Büyüme Stratejileri](/images/BlogAraGörseller/Küçükİşletmeleri/BüyütmeStratejileri.png)
+![Küçük İşletmeler için Büyüme Stratejileri](/images/BlogAraGörseller/Küçükİşletmeleri/BüyütmeStratejileri.webp)
 
 ## Büyüme Stratejileri
 
@@ -449,7 +449,7 @@ Aşama 4: Kendi tesisi
 - Kalite kontrolü
 - Müşteri hizmetleri
 
-![Küçük İşletme Başarı Hikayeleri](/images/BlogAraGörseller/Küçükİşletmeleri/BaşarıHikayeleri.png)
+![Küçük İşletme Başarı Hikayeleri](/images/BlogAraGörseller/Küçükİşletmeleri/BaşarıHikayeleri.webp)
 
 ## Başarı Hikayeleri
 

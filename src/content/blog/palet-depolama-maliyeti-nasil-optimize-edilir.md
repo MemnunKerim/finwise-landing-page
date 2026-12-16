@@ -6,7 +6,7 @@ excerpt: "Palet depolama maliyeti nasıl düşürülür? Sabit depo kirası ile 
 
 İşletmenizin depolama maliyetleri kontrolden mi çıktı? Sabit depo kiralarına her ay binlerce lira mı ödüyorsunuz? Bu yazıda, hem yerel hem de global örneklerle palet depolama maliyetlerinizi nasıl azaltabileceğinizi göstereceğiz.
 
-![Palet Depolama Maliyet Analizi ve Optimizasyon Stratejileri](/images/BlogAraGörseller/DepolamaMaliyetOptimizasyon/Görsel1.png)
+![Palet Depolama Maliyet Analizi ve Optimizasyon Stratejileri](/images/BlogAraGörseller/DepolamaMaliyetOptimizasyon/Görsel1.webp)
 
 ## Geleneksel Depolama Modeli Neden Pahalı?
 
@@ -48,7 +48,7 @@ NextSmartShip ve DHL'in uyguladığı "shared warehousing" modeli, küçük işl
 - Bulk indirimlerden tüm müşteriler faydalanır
 - Premium hizmetler uygun fiyatlarla sunulur
 
-![Esnek Depolama Modeli ile Maliyet Tasarruf Yöntemleri](/images/BlogAraGörseller/DepolamaMaliyetOptimizasyon/Görsel2.png)
+![Esnek Depolama Modeli ile Maliyet Tasarruf Yöntemleri](/images/BlogAraGörseller/DepolamaMaliyetOptimizasyon/Görsel2.webp)
 
 ## Maliyet Optimizasyon Stratejileri
 

@@ -7,7 +7,7 @@ author: "PaletDepo Uzman Ekibi"
 
 Gıda güvenliği ve ilaç kalitesi söz konusu olduğunda, soğuk zincir lojistiği hayati önem taşır. Yanlış sıcaklık yönetimi, hem ürün kayıplarına hem de ciddi sağlık risklerine yol açabilir. Bu rehberde, dünya standartlarında soğuk zincir depolama ve taşımacılığının nasıl yapılması gerektiğini, yerel ve global örneklerle anlatacağız.
 
-![Soğuk Zincir Lojistiği Nedir?](/images/BlogAraGörseller/SoğukZincir/SoğukZincirNerdir.png)
+![Soğuk Zincir Lojistiği Nedir?](/images/BlogAraGörseller/SoğukZincir/SoğukZincirNerdir.webp)
 
 ## Soğuk Zincir Nedir?
 
@@ -62,7 +62,7 @@ Soğuk zincir, sıcaklığa duyarlı ürünlerin üretimden tüketime kadar kesi
 - Otomatik devreye girme sistemleri
 - 72 saat yedek yakıt kapasitesi
 
-![Soğuk Zincir Lojistiğinde Sektörel Uygulamalar ve Risk Yönetimi](/images/BlogAraGörseller/SoğukZincir/Görsel2_SektörelUygulamalarVeRiskler.png)
+![Soğuk Zincir Lojistiğinde Sektörel Uygulamalar ve Risk Yönetimi](/images/BlogAraGörseller/SoğukZincir/Görsel2_SektörelUygulamalarVeRiskler.webp)
 
 ## Sektörel Uygulamalar
 
@@ -182,7 +182,7 @@ COVID-19 aşı dağıtımında öğrendiklerimiz:
 - SQFI (Safe Quality Food Institute)
 - GFSI (Global Food Safety Initiative)
 
-![Soğuk Zincir Depolama Teknolojileri ve Optimizasyon Yöntemleri](/images/BlogAraGörseller/SoğukZincir/Görsel3.png)
+![Soğuk Zincir Depolama Teknolojileri ve Optimizasyon Yöntemleri](/images/BlogAraGörseller/SoğukZincir/Görsel3.webp)
 
 ## Başarı Hikayeleri
 

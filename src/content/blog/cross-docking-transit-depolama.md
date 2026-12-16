@@ -6,7 +6,7 @@ excerpt: "Cross-docking ve transit depolama nedir, türleri nelerdir? Operasyon 
 
 Ürünleriniz depolarda haftalarca bekliyor mu? Stok maliyetleri işletme bütçenizi zorluyor mu? Cross-docking ve transit depolama, modern lojistiğin hız ve verimlilik araçlarıdır. Walmart'ın global başarısının arkasındaki gizli silahtan, Amazon'un aynı gün teslimat mucizesine kadar, bu rehberde hızlı dağıtım çözümlerinin sırlarını keşfedeceksiniz.
 
-![Transit Depolama ve Cross-docking İşlemleri](/images/BlogAraGörseller/CrossDocking/TransitDepolama.png)
+![Transit Depolama ve Cross-docking İşlemleri](/images/BlogAraGörseller/CrossDocking/TransitDepolama.webp)
 
 ## Cross-docking Nedir?
 
@@ -225,7 +225,7 @@ TOPLAM: ₺90,000/ay
 - Eskime riski: %80 azalma
 - Depolama alanı ihtiyacı: %50 azalma
 
-![Cross-docking Başarı Hikayeleri ve Sektörel Uygulamalar](/images/BlogAraGörseller/CrossDocking/SektörelUygulamalar.png)
+![Cross-docking Başarı Hikayeleri ve Sektörel Uygulamalar](/images/BlogAraGörseller/CrossDocking/SektörelUygulamalar.webp)
 
 ## Sektörel Uygulamalar
 
@@ -383,7 +383,7 @@ const qualityControl = {
 };
 ```
 
-![Cross-docking Başarı Faktörleri](/images/BlogAraGörseller/CrossDocking/BaşarıHikayeleri.png)
+![Cross-docking Başarı Faktörleri](/images/BlogAraGörseller/CrossDocking/BaşarıHikayeleri.webp)
 
 ## Başarı Hikayeleri
 

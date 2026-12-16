@@ -7,7 +7,7 @@ author: "PaletDepo Uzman Ekibi"
 
 Kimyasal maddeler, yakıtlar, boyalar veya temizlik ürünleri mi depoluyorsunuz? ADR (Accord Dangereux Routier) sınıfına giren tehlikeli maddelerin depolanması, özel güvenlik önlemleri ve yasal düzenlemeler gerektirir. Bu kapsamlı rehberde, ADR depolama kurallarını, güvenlik önlemlerini ve uyulması gereken mevzuatı detaylıca inceleyeceğiz.
 
-![ADR Depolama Sistemi](/images/BlogAraGörseller/ADR/adrDepolama.png)
+![ADR Depolama Sistemi](/images/BlogAraGörseller/ADR/adrDepolama.webp)
 
 ## ADR Nedir ve Neden Önemlidir?
 
@@ -168,7 +168,7 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 - Forklift operatör belgesi
 - KKD kullanım eğitimi
 
-![ADR Acil Durum ve Risk Planlaması](/images/BlogAraGörseller/ADR/AcilDurumVeRiskPlanlaması.png)
+![ADR Acil Durum ve Risk Planlaması](/images/BlogAraGörseller/ADR/AcilDurumVeRiskPlanlaması.webp)
 
 ## Risk Yönetimi ve Acil Durum Planlaması
 

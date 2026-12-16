@@ -10,6 +10,7 @@ import SectionTitle from "@/components/SectionTitle";
 import Breadcrumb from "@/components/Breadcrumb";
 import { siteDetails } from "@/data/siteDetails";
 import { defaultShareImage, shareLocale } from "@/lib/seo";
+import { blogImageSizes } from "@/data/blogImageSizes";
 
 interface Props {
   params: { slug: string };
@@ -134,12 +135,26 @@ export default async function BlogPost({ params }: Props) {
     "inLanguage": "tr-TR"
   };
 
+  // Yazı içi görseller: ölçüsü yazılır (tarayıcı yer ayırır, sayfa zıplamaz) ve görünene kadar yüklenmez.
+  const withImageAttributes = (htmlText: string) =>
+    htmlText.replace(/<img src="([^"]+)"/g, (tag: string, src: string) => {
+      let key = src;
+      try {
+        key = decodeURI(src);
+      } catch {
+        // adres çözülemezse olduğu gibi aranır
+      }
+      const size = blogImageSizes[key];
+      const dimensions = size ? ` width="${size[0]}" height="${size[1]}"` : "";
+      return `${tag}${dimensions} loading="lazy" decoding="async"`;
+    });
+
   // Function to convert markdown to HTML
   const markdownToHtml = async (content: string) => {
     const processedContent = await remark()
       .use(html, { sanitize: false })
       .process(content);
-    return processedContent.toString();
+    return withImageAttributes(processedContent.toString());
   };
 
   // Process all content sections
@@ -195,23 +210,16 @@ export default async function BlogPost({ params }: Props) {
           />
         </div>
         
-        {/* Content Container with Newspaper Style */}
-        <div className="max-w-7xl mx-auto">
-          <div className="lg:columns-2 lg:gap-12 xl:columns-3 xl:gap-16" style={{ wordBreak: 'break-word', overflow: 'hidden' }}>
+        {/* Yazı gövdesi: tek sütun, okunur satır uzunluğu */}
+        <div className="max-w-3xl mx-auto">
+          <div style={{ overflowWrap: 'break-word' }}>
             {processedSections.map((section) => {
               if (section.type === 'content') {
                 return (
                   <div 
                     key={section.index}
-                    className="prose prose-lg prose-blue mb-8 lg:mb-12 break-inside-avoid prose-headings:text-gray-900 prose-h1:text-3xl prose-h2:text-2xl prose-h3:text-xl prose-p:text-gray-800 prose-strong:text-gray-900 prose-ul:text-gray-800 prose-ol:text-gray-800 prose-code:bg-gray-800 prose-code:text-white prose-code:px-2 prose-code:py-1 prose-code:rounded prose-pre:bg-gray-800 prose-pre:text-white prose-h2:break-after-avoid prose-h3:break-after-avoid prose-pre:overflow-x-auto prose-pre:whitespace-pre-wrap"
-                    style={{ 
-                      wordWrap: 'break-word', 
-                      overflowWrap: 'break-word', 
-                      hyphens: 'auto',
-                      maxWidth: '100%',
-                      minWidth: 0,
-                      overflow: 'hidden'
-                    }}
+                    className="prose prose-lg prose-blue max-w-none mb-8 lg:mb-12 prose-img:mx-auto prose-headings:text-gray-900 prose-h1:text-3xl prose-h2:text-2xl prose-h3:text-xl prose-p:text-gray-800 prose-strong:text-gray-900 prose-ul:text-gray-800 prose-ol:text-gray-800 prose-code:bg-gray-800 prose-code:text-white prose-code:px-2 prose-code:py-1 prose-code:rounded prose-pre:bg-gray-800 prose-pre:text-white prose-pre:overflow-x-auto prose-pre:whitespace-pre-wrap"
+                    style={{ overflowWrap: 'break-word' }}
                     dangerouslySetInnerHTML={{ __html: section.processedContent || '' }}
                   />
                 );
@@ -219,8 +227,7 @@ export default async function BlogPost({ params }: Props) {
                 return (
                   <div 
                     key={section.index}
-                    className="mb-8 lg:mb-12 break-inside-avoid"
-                    style={{ columnSpan: 'all' }}
+                    className="mb-8 lg:mb-12"
                   >
                     <div className="w-full h-px bg-gradient-to-r from-transparent via-gray-300 to-transparent my-4"></div>
                   </div>

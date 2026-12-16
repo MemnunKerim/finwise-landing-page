@@ -6,7 +6,7 @@ excerpt: "E-ticaret işiniz için fulfillment ve depo nasıl seçilir? Depo seç
 
 E-ticaret işiniz büyüyor ama lojistik operasyonlarınız ayak uyduramıyor mu? Siparişleri zamanında yetiştirmekte zorlanıyor musunuz? Bu rehberde, DHL'den Amazon'a ve Borusan'a kadar sektörün büyük oyuncularının deneyimlerinden yola çıkarak, e-ticaret işiniz için en uygun fulfillment ve depo çözümünü nasıl seçeceğinizi anlatacağız.
 
-![E-ticaret için Depo Seçim Kriterleri](/images/BlogAraGörseller/E-ticarette%20Fulfillment/E-ticaretİçin-Depo-Seçim-Kriterleri.png)
+![E-ticaret için Depo Seçim Kriterleri](/images/BlogAraGörseller/E-ticarette%20Fulfillment/E-ticaretİçin-Depo-Seçim-Kriterleri.webp)
 
 ## E-ticarette Fulfillment Nedir?
 
@@ -142,7 +142,7 @@ DHL Fulfillment Network verilerine göre:
 - **Dezavantaj:** Sınırlı coğrafya
 - **Maliyet:** Rekabetçi, şeffaf
 
-![Pazaryeri Entegrasyonları ve Çözümleri](/images/BlogAraGörseller/E-ticarette%20Fulfillment/Pazaryeri-Entegrasyonları.png)
+![Pazaryeri Entegrasyonları ve Çözümleri](/images/BlogAraGörseller/E-ticarette%20Fulfillment/Pazaryeri-Entegrasyonları.webp)
 
 ## Pazaryeri Entegrasyonları
 
@@ -185,7 +185,7 @@ Aylık Tasarruf =
 ROI = (Tasarruf / Yatırım) x 100
 ```
 
-![Depo Seçimi için Kontrol Listesi](/images/BlogAraGörseller/E-ticarette%20Fulfillment/SeçimİçinKontrolListesi.png)
+![Depo Seçimi için Kontrol Listesi](/images/BlogAraGörseller/E-ticarette%20Fulfillment/SeçimİçinKontrolListesi.webp)
 
 ## Seçim İçin Kontrol Listesi
 
