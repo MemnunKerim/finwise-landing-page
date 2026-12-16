@@ -5,6 +5,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/structuredData";
 import { pageMetadata } from "@/lib/seo";
+import { warehouse } from "@/data/warehouse";
 
 export const metadata = pageMetadata({
   title: "İstanbul Palet Depo Hizmetleri - Esenyurt, Büyükçekmece, Beylikdüzü | PaletDepo",
@@ -18,26 +19,26 @@ const regions = [
   {
     name: "Esenyurt",
     description: "Ana depomuzun bulunduğu merkez lokasyon.",
-    features: ["Ana Depo Lokasyonu", "Mesai dışında rezervasyonla giriş-çıkış", "Anında Palet Teslim", "En Uygun Fiyatlar"]  },
+    features: ["Ana Depo Lokasyonu", "Mesai dışında rezervasyonla giriş-çıkış", "TIR girişi ve yandan indirme", "7 gün 24 saat güvenlik"]  },
   {
     name: "Büyükçekmece",
     description: "TEM Otoyolu üzerinden hızlı ulaşım. Paletlerinize kolay erişim.",
-    features: ["Kolay Erişim", "Hızlı Ulaşım", "Esnek Saatler", "Güvenli Depolama"]
+    features: ["Kolay Erişim", "Hızlı Ulaşım", `Cumartesi ${warehouse.hours.saturday} açık`, "Güvenli Depolama"]
   },
   {
     name: "Beylikdüzü",
-    description: "E-5 ve TEM bağlantısıyla kolay erişim. Marina ve AVM bölgesi müşterilerimiz için ideal.",
-    features: ["Marina Bölgesi", "AVM Yakını", "Ticari Bölge", "Yoğun Nüfus"]
+    description: "E-5 ve TEM bağlantısıyla kolay erişim.",
+    features: ["Tek palet de kabul edilir", "Palet başı günlük ücret", "Ticari Bölge", "Asgari aylık tutar yok"]
   },
   {
     name: "Avcılar",
-    description: "Üniversite ve yerleşim bölgesi. Öğrenci ve işletme dostudur.",
-    features: ["Üniversite Bölgesi", "Yerleşim Alanı", "Uygun Fiyatlar", "Öğrenci Dostu"]
+    description: "Avcılar'dan gelen paletleri Esenyurt'taki depomuzda kabul ediyoruz.",
+    features: ["Forkliftle indirme ve yükleme", "Yerleşim Alanı", "Uygun Fiyatlar", "Alarm ve kamera sistemi"]
   },
   {
     name: "Küçükçekmece",
     description: "Gölün etrafındaki ticari alanlar. Sanayi bölgesi yakını.",
-    features: ["Sanayi Yakını", "Ticari Alan", "Göl Manzarası", "Merkezi Konum"]
+    features: ["Sanayi Yakını", "Ticari Alan", `Hafta içi ${warehouse.hours.weekdays} açık`, "Merkezi Konum"]
   },
   {
     name: "İstanbul Geneli",
@@ -49,7 +50,7 @@ const regions = [
 const nearbyProvinces = [
   {
     name: "Çanakkale",
-    description: "Boğaz geçişi ile ulaşım. Çanakkale'den paletleri getirtebilirsiniz."
+    description: "Boğaz geçişi ile ulaşım. Çanakkale'den gelen paletleri kabul ediyoruz."
   },
   {
     name: "Tekirdağ",
@@ -57,7 +58,7 @@ const nearbyProvinces = [
   },
   {
     name: "Kocaeli",
-    description: "Sanayi şehri. Kocaeli fabrikalarının paletlerini depoluyoruz."
+    description: "Sanayi şehri. Kocaeli'den gelen paletleri kabul ediyoruz."
   }
 ];
 
@@ -173,7 +174,7 @@ const BolgelerPage = () => {
             <div className="text-center">
               <div className="text-3xl mb-3">⚡</div>
               <h3 className="font-semibold mb-2">Hızlı Erişim</h3>
-              <p className="text-sm text-gray-600">İstanbul genelinde en hızlı palet erişim süresi</p>
+              <p className="text-sm text-gray-600">Çalışma saatlerinde paletlerinizi aynı gün çıkarabilirsiniz</p>
             </div>
             
             <div className="text-center">
