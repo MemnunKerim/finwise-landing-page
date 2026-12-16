@@ -10,7 +10,7 @@ import { consentStateScript } from '@/lib/analytics';
 import { defaultShareImage, shareLocale } from '@/lib/seo';
 import WhatsAppFloating from "@/components/WhatsAppFloating";
 import "./globals.css";
-import { mainOffers } from "@/lib/structuredData";
+import { companyId, companySchema, mainOffers } from "@/lib/structuredData";
 
 const manrope = Manrope({ subsets: ['latin'] });
 const sourceSans = Source_Sans_3({ subsets: ['latin'] });
@@ -86,7 +86,8 @@ const schemaData = {
 
       },
       "hasMap": "https://www.google.com/maps?cid=5797753440602576799",
-      "parentOrganization": { "@id": "https://www.paletdepo.com/#organization" },
+      // Şirket kaydı memnundepo.com'da tanımlıdır (bkz. lib/structuredData.ts).
+      "parentOrganization": { "@id": companyId },
 "areaServed": [
   {
     "@type": "Place",
@@ -141,26 +142,7 @@ const schemaData = {
         "itemListElement": mainOffers
       }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.paletdepo.com/#organization",
-      "name": "Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.",
-      "legalName": "Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.",
-      "url": "https://www.paletdepo.com",
-      "logo": "https://www.paletdepo.com/images/logo.png",
-      "sameAs": [
-        "https://www.instagram.com/memnun_depo/",
-        "https://www.linkedin.com/company/memnun-depo/",
-        "https://www.facebook.com/p/Memnun-Depo-61564830910189/"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+902127584214",
-        "contactType": "customer service",
-        "availableLanguage": ["Turkish", "English"],
-        "areaServed": "TR"
-      }
-    },
+    companySchema,
     {
       "@type": "WebSite",
       "@id": "https://www.paletdepo.com/#website",
@@ -168,7 +150,7 @@ const schemaData = {
       "name": "PaletDepo",
       "description": "İstanbul Esenyurt merkezli palet depolama ve lojistik hizmetleri",
       "publisher": {
-        "@id": "https://www.paletdepo.com/#organization"
+        "@id": companyId
       }
     }
   ]

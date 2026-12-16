@@ -13,6 +13,51 @@ const siteUrl = siteDetails.siteUrl;
 /** Kök düzendeki (layout.tsx) işletme kaydının kimliği. */
 export const businessId = `${siteUrl}/#business`;
 
+/**
+ * Şirket kaydı. PaletDepo ve Memnun Depo aynı şirketin iki markasıdır; şirketin
+ * kaydı memnundepo.com'da tanımlıdır ve iki site aynı kaydı (aynı @id) kullanır.
+ * Bu nesne memnundepo.com'un kök düzenindeki "Organization" kaydıyla birebir aynı
+ * tutulur: birinde değişen alan ötekinde de değiştirilir.
+ */
+export const companyId = "https://www.memnundepo.com/#organization";
+
+export const companySchema = {
+  "@type": "Organization",
+  "@id": companyId,
+  name: "Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.",
+  legalName: "Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.",
+  url: "https://www.memnundepo.com",
+  logo: "https://www.memnundepo.com/images/logo-fulfillment.png",
+  sameAs: [
+    "https://www.instagram.com/memnun_depo/",
+    "https://www.linkedin.com/company/memnun-depo/",
+    "https://www.facebook.com/p/Memnun-Depo-61564830910189/",
+  ],
+  brand: [
+    {
+      "@type": "Brand",
+      "@id": "https://www.memnundepo.com/#brand",
+      name: "Memnun Depo",
+      url: "https://www.memnundepo.com",
+      description: "E-ticaret fulfillment: mal kabul, depolama, sipariş hazırlama, kargo etiketleme ve iade.",
+    },
+    {
+      "@type": "Brand",
+      "@id": `${siteUrl}/#brand`,
+      name: "PaletDepo",
+      url: siteUrl,
+      description: "Sipariş hazırlama olmadan palet depolama.",
+    },
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+902127584214",
+    contactType: "customer service",
+    availableLanguage: ["Turkish", "English"],
+    areaServed: "TR",
+  },
+};
+
 /** "/fiyatlar" -> "https://www.paletdepo.com/fiyatlar"; "/" -> site adresi. */
 export const absoluteUrl = (path: string): string => `${siteUrl}${path === "/" ? "" : path}`;
 
