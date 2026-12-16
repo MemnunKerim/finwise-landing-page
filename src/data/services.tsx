@@ -8,28 +8,28 @@ export const services: IBenefit[] = [
     /* 1. Dijital Depo Yönetimi */
     title: "Dijital Depo Yönetimi",
     description:
-      "Kendi geliştirdiğimiz MERN tabanlı WMS ile paletlerinizi anlık olarak izleyin ve raporlayın.",
+      "Kendi geliştirdiğimiz depo yönetim sistemi (WMS) ile paletlerinizi müşteri panelinden izleyin.",
     imageSrc: "/images/service-digital.jpg",              // sağ kolon resim için
     imageAlt: "Canlı stok takibi: depoda tabletten stok grafiğine bakan görevli çizimi",
     bullets: [
       {
         title: "Canlı Stok Takibi",
-        description: "Depodaki palet miktarını ve lokasyonunu anlık görün.",
+        description: "Depodaki paletlerinizi ve lokasyonlarını panelden görün.",
         icon: <BsGraphUpArrow className="w-6 h-6 text-accent" />,
       },
       {
         title: "Hareket Geçmişi",
-        description: "Giriş/çıkış işlemleri saniyesi saniyesine kaydedilir.",
+        description: "Her giriş ve çıkış, tarih ve saatiyle panelde listelenir.",
         icon: <MdOutlineQrCodeScanner className="w-6 h-6 text-accent" />,
       },
       {
         title: "Palet Ayrıntıları",
-        description: "Her paletin içeriğini ve QR kodunu tek tıkla görüntüleyin.",
+        description: "Her paletin içeriğini ve barkodunu panelden görüntüleyin.",
         icon: <BsBoxSeam className="w-6 h-6 text-accent" />,
       },
       {
-        title: "Günlük Harcama & Fatura",
-        description: "Günlük ücret ve fatura takibi otomatik oluşur.",
+        title: "Günlük Ücret ve Fatura",
+        description: "Günlük depolama ücreti palet hareketlerinden otomatik hesaplanır; faturalarınızı ve cari hesabınızı panelden izlersiniz.",
         icon: <BsFillGearFill className="w-6 h-6 text-accent" />,
       },
     ],
@@ -37,25 +37,25 @@ export const services: IBenefit[] = [
 
   {
     /* 2. Birim Yük Haline Getirme */
-    title: "Birim Yük (TIR / Konteyner) Hazırlığı",
+    title: "Sevkiyat Hazırlığı (TIR / Konteyner)",
     description:
-      "Biriktirilen paletler, sevkiyata hazır TIR veya konteyner birim yük hâline getirilir; sayım ve kalite kontrolü sonrası gönderilir.",
+      "Biriken paletler, sevkiyata hazır TIR ya da konteyner birim yükü hâline getirilir; sayım ve hasar kontrolünden sonra aracınıza yüklenir.",
     imageSrc: "/images/service-unitload.jpg",             // sol kolon resim
-    imageAlt: "Birim yük hazırlığı: forkliftle paletleri TIR'a hazırlayan görevli çizimi",
+    imageAlt: "Sevkiyat hazırlığı: forkliftle paletleri TIR'a hazırlayan görevli çizimi",
     bullets: [
       { title: "Palet Konsolidasyonu", description: "Farklı paletler tek sevkiyat için birleştirilir.", icon: <BsBoxSeam className="w-6 h-6 text-accent" /> },
       { title: "Sayım & Kontrol",   description: "Yüklemeden önce adet ve hasar kontrolü yapılır.",   icon: <BsGraphUpArrow className="w-6 h-6 text-accent" /> },
-      { title: "Sevkiyat Planlama", description: "TIR/konteyner doluluk optimizasyonu sağlanır.",     icon: <BsFillGearFill className="w-6 h-6 text-accent" /> },
+      { title: "Araca Yükleme", description: "Paletler forkliftle aracınıza yüklenir.",     icon: <BsFillGearFill className="w-6 h-6 text-accent" /> },
     ],
   },
 
   {
     /* 3. Elleçleme & Güçlendirme */
-    title: "Elleçleme ve Palet Güçlendirme",
+    title: "Paletleme ve Palet Güçlendirme",
     description:
-      "Dökme gelen ürünler paletlenir, köşebent ve streç ile güçlendirilir, plastik çemberle sabitlenir.",
+      "Elleçleme hizmetleri: dökme gelen ürünler paletlenir, köşebent ve streç ile güçlendirilir, plastik çemberle sabitlenir.",
     imageSrc: "/images/service-handling.jpg",             // sağ kolon resim
-    imageAlt: "Elleçleme ve palet güçlendirme: paleti streç filmle saran görevli çizimi",
+    imageAlt: "Paletleme ve palet güçlendirme (elleçleme): paleti streç filmle saran görevli çizimi",
     bullets: [
       { title: "Paletleme",     description: "Yükünüz paletli gelmek zorunda değil; dökme gelen ürünleri paletlere dizip stokluyoruz.",         icon: <BsBoxSeam className="w-6 h-6 text-accent" /> },
       { title: "Köşebent & Streç", description: "Karton köşebent + streç film ile yük stabilitesi artırılır.", icon: <BsGraphUpArrow className="w-6 h-6 text-accent" /> },

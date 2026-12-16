@@ -10,25 +10,25 @@ export const processSteps: IProcessStep[] = [
   {
     id: 1,
     title: "Depo Talebi Oluşturun",
-    desc: "Palet sayısı, özellikler ve sürenizi girerek talebinizi oluşturun.",
+    desc: "Rezervasyon formuna palet sayısını, başlangıç tarihini ve tahmini süreyi yazın.",
     icon: BsClipboardCheck,
   },
   {
     id: 2,
     title: "Onay ve Gönderim",
-    desc: "Paletlerinizi depoya ulaştırın; ekibimiz teslim alıp kaydeder.",
+    desc: "Sizi arar, giriş gününü birlikte planlarız. Paletlerinizi getirirsiniz; indirip sisteme kaydederiz.",
     icon: BsTruck,
   },
   {
     id: 3,
     title: "Depolama ve Yönetim",
-    desc: "Envanterinizi panelden canlı izleyin; fatura & raporlar otomatik.",
+    desc: "Paletlerinizi, hareketleri ve faturalarınızı müşteri panelinden izleyin.",
     icon: BsGraphUpArrow,
   },
   {
     id: 4,
     title: "Teslim Alma",
-    desc: "Talebinizde belirtilen tarihte paletleriniz yüklenmeye hazır.",
+    desc: "Haber verin; çalışma saatlerinde paletleriniz aynı gün aracınıza yüklenir.",
     icon: BsBoxArrowDown,
   },
 ];

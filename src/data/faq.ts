@@ -11,7 +11,7 @@ export const faqs: IFAQ[] = [
   {
     question: "Depo rezervasyonumu nasıl oluştururum?",
     answer:
-      "Web sitemizdeki Rezervasyon formunu doldurabilir veya iletişim bilgilerinizi bırakarak ekibimizin sizinle aynı gün içinde iletişime geçmesini sağlayabilirsiniz."
+      "Web sitemizdeki Rezervasyon formunu doldurun ya da iletişim bilgilerinizi bırakın; sizi arayıp giriş gününü birlikte planlayalım."
   },
   {
     question: "Paletlerime mesai saatleri dışında erişebilir miyim?",
@@ -43,7 +43,7 @@ export const faqs: IFAQ[] = [
   {
     question: "Deponuza nasıl ulaşım sağlanır?",
     answer:
-      "Depomuz Esenyurt Zafer Mahallesi'nde, TEM Otoyolu, E-5 karayolu ve Ambarlı Limanı'na çok yakın stratejik konumda. Bu sayede paletlerinize hızlı erişim sağlayabilir ve işlemlerinizi kolayca halledebilirsiniz.",
+      "Depomuz Esenyurt Zafer Mahallesi'nde; TEM Otoyolu, E-5 karayolu ve Ambarlı Limanı'na yakındır. TIR depoya girer; yandan indirme de yapılabilir.",
   },/*
   {
     question: "İstanbul dışından da hizmet alabilir miyim?",

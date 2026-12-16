@@ -14,19 +14,19 @@ export const benefits: IBenefit[] = [
     /* — 1. Esneklik — */
     title: "Esnek Depolama ve Hızlı Ölçeklenme",
     description:
-      "Palet bazında kiralama modeli sayesinde talep dalgalanmalarında alan sorununuz ortadan kalkar. İhtiyaç duyduğunuz kadar depolama kullanır, iş yoğunluğunuza göre anında ölçeklenirsiniz.",
+      "Depo kiralama yerine palet bazında depolama: talep dalgalandığında alan sorunu yaşamazsınız. İhtiyacınız kadar palet depolar, iş yoğunluğunuza göre palet sayısını artırıp azaltırsınız.",
     imageSrc: "/images/benefit-flexibility.jpg", // 16:9 veya dikey depo raf fotoğrafı
     imageAlt: "Raflı depoda koli yüklü palet taşıyan forklift",
     bullets: [
       {
-        title: "Günlük / Haftalık / Aylık Seçenekler",
+        title: "Günlük Ücret, Taahhüt Yok",
         description:
-          "Sabit kira kontratlarına gerek kalmadan gün, hafta veya ay bazında depolama.",
+          "Sabit kira kontratı gerekmez. Paletleriniz ister birkaç gün ister aylarca kalsın, kaç gün kalırsa o kadar depolama ücreti ödersiniz.",
         icon: <BsClockHistory className="w-6 h-6 text-accent" />,
       },
       {
-        title: "Anında Rezervasyon",
-        description: "Online panel üzerinden dakikalar içinde depo alanınızı ayırtın.",
+        title: "Kolay Rezervasyon",
+        description: "Rezervasyon formunu doldurun; sizi arayıp giriş gününü birlikte planlayalım.",
         icon: <HiOutlineLightningBolt className="w-6 h-6 text-accent" />,
       },
       {
@@ -50,24 +50,24 @@ export const benefits: IBenefit[] = [
         icon: <BsPiggyBank className="w-6 h-6 text-accent" />,
       },
       {
-        title: "Tahmini Bütçe",
+        title: "Hesabınız Panelde",
         description:
-          "Panelde kalan gün sayısı ve ödenecek tutarı anlık görebilirsiniz.",
+          "Faturalarınızı ve cari hesabınızı müşteri panelinden izlersiniz.",
         icon: <BsGraphUp className="w-6 h-6 text-accent" />,
       },
       {
         title: "Tek Fatura Kolaylığı",
         description:
-          "Elleçleme ve depolama giderleri tek faturada birleşir, muhasebe kolaylaşır.",
+          "İndir-bindir (elleçleme) ve depolama tek faturada birleşir; ay içindeki hizmetler takip eden ayın başında faturalanır.",
         icon: <HiOutlineClipboardCheck className="w-6 h-6 text-accent" />,
       },
     ],
   },
   {
     /* — 3. Güvenlik & Operasyon — */
-    title: "Güvenlik ve Operasyonel Mükemmellik",
+    title: "Güvenli Depo, Kayıtlı Operasyon",
     description:
-      "Depomuzda 7 gün 24 saat güvenlik vardır; deponun tamamı alarm sistemi ve kameralarla korunur. Eğitimli personel ile palet kabul, sayım ve çapraz kontroller standart süreçlere göre yapılır.",
+      "Depomuzda 7 gün 24 saat güvenlik vardır; deponun tamamı alarm sistemi ve kameralarla korunur. Giren ve çıkan her palet depo yönetim sistemine kaydedilir.",
     imageSrc: "/images/benefit-security.jpg", // 16:9 veya dikey depo raf fotoğrafı
     imageAlt: "Güvenlik kamerası altında, paletli rafların arasında duran depo görevlisi",
     bullets: [

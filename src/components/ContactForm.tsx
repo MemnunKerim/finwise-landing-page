@@ -118,7 +118,7 @@ const ContactForm: React.FC = () => {
             value="Yurt İçi Fulfillment"
             required
           />
-          Yurt İçi Fulfillment
+          E-ticaret sipariş hazırlama (Memnun Depo)
         </label>
       </fieldset>
 

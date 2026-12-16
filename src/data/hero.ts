@@ -1,5 +1,8 @@
+import { formatTL, palletPrices } from "@/data/palletPrices";
+
+// Fiyat elle yazılmaz; palletPrices dosyasından okunur.
 export const heroDetails = {
-    heading: 'İstanbul\'da İhtiyacınız Kadar Depo Alanı, Tam Zamanında',
-    subheading: 'İstanbul Esenyurt merkezli depomuzda sabit depolama masraflarına son verin. Büyükçekmece, Beylikdüzü, Avcılar ve tüm İstanbul\'a hızlı hizmet. Palet bazında depolama ile lojistik süreçlerinizi basitleştirin.',
+    heading: "İstanbul'da Palet Depolama: İhtiyacınız Kadar Depo Alanı",
+    subheading: `İstanbul Esenyurt'taki depomuzda palet bazında lojistik depolama: ${formatTL(palletPrices.storagePerPalletDay)} / palet / gün (KDV hariç). Tek palet de olur, asgari aylık tutar yok; yükünüz paletli gelmek zorunda değil. Büyükçekmece, Beylikdüzü, Avcılar ve tüm İstanbul'dan palet kabul ediyoruz.`,
     centerImageSrc: '/images/warehouse-hero.webp',
 }

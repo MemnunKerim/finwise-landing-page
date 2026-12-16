@@ -46,7 +46,7 @@ const HomePage: React.FC = () => {
           <Section
             id="hizmetler"
             title="PaletDepo Ne Sunuyor?"
-            description="Dijital gücümüzle depolamadan sevkiyata kadar uçtan uca çözümler."
+            description="Depolamanın yanında stok takibi, sevkiyat hazırlığı, paletleme ve palet güçlendirme."
           >
             <Services />
           </Section>
