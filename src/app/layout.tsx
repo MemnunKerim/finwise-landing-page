@@ -66,7 +66,6 @@ const schemaData = {
       "telephone": "+902127584214",
       "email": "selam@paletdepo.com",
 
-      "foundingDate": "2020",
       "currenciesAccepted": "TRY",
       "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer"],
 

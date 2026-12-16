@@ -43,9 +43,7 @@ export const faqs: IFAQ[] = [
   {
     question: "Deponuza nasıl ulaşım sağlanır?",
     answer:
-      "Depomuz Esenyurt Zafer Mahallesi'nde, TEM Otoyolu, E-5 karayolu ve Ambarlı Limanı'na çok yakın stratejik konumda. Bu sayede paletlerinize hızlı erişim sağlayabilir ve işlemlerinizi kolayca halledebilirsiniz. Büyükçekmece 15 dk, Beylikdüzü 18 dk, Avcılar 15 dk mesafede.",
-    // Yol süreleri teyit bekliyor; teyit edilene kadar makinece okunur veriye alınmaz.
-    structuredData: false,
+      "Depomuz Esenyurt Zafer Mahallesi'nde, TEM Otoyolu, E-5 karayolu ve Ambarlı Limanı'na çok yakın stratejik konumda. Bu sayede paletlerinize hızlı erişim sağlayabilir ve işlemlerinizi kolayca halledebilirsiniz.",
   },/*
   {
     question: "İstanbul dışından da hizmet alabilir miyim?",

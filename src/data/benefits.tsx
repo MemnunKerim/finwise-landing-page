@@ -40,7 +40,7 @@ export const benefits: IBenefit[] = [
     /* — 2. Maliyet Avantajı — */
     title: "Maliyet Tasarrufu ve Şeffaf Fiyatlandırma",
     description:
-      "Kullanılmayan metrekareler için ödeme yapmayın. Sadece depolanan palet adedi ve süre üzerinden faturalandırma ile maliyetlerinizi %30'a varan oranlarda azaltın.",
+      "Kullanılmayan metrekareler için ödeme yapmayın. Faturalandırma yalnızca depolanan palet adedi ve süre üzerinden yapılır.",
     imageSrc: "/images/benefit-finance.jpg", // 16:9 veya dikey depo raf fotoğrafı
     imageAlt: "Depoda tabletten rapor inceleyen yetkili, arkada forklift ve paletli raflar",
     bullets: [
@@ -82,9 +82,9 @@ export const benefits: IBenefit[] = [
         icon: <HiOutlineClipboardCheck className="w-6 h-6 text-accent" />,
       },
       {
-        title: "%99 Operasyonel Süreç Başarısı",
-        description: "Teslim alma / çıkarma SLA'larımız sektörde lider.",
-        icon: <BsGraphUp className="w-6 h-6 text-accent" />,
+        title: "TIR Girişi",
+        description: "TIR depoya girer; yandan indirme de yapılabilir. Paletler forkliftle indirilir.",
+        icon: <MdOutlineWarehouse className="w-6 h-6 text-accent" />,
       },
     ],
   },
