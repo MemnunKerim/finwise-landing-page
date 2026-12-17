@@ -119,7 +119,7 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 
 **Ana Mevzuat:**
 - Tehlikeli Maddelerin Karayoluyla Taşınması Hakkında Yönetmelik
-- Kimyasalların Envanteri ve Kontrolü Hakkında Yönetmelik (KKDİK)
+- Kimyasalların Kaydı, Değerlendirilmesi, İzni ve Kısıtlanması Hakkında Yönetmelik (KKDİK)
 - Büyük Endüstriyel Kazaların Önlenmesi ve Etkilerinin Azaltılması Hakkında Yönetmelik (SEVESO)
 - İş Sağlığı ve Güvenliği Kanunu
 
@@ -308,8 +308,8 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 ### Denetim Türleri
 
 **Yasal Denetimler:**
-- Çevre ve Şehircilik Bakanlığı
-- Aile, Çalışma ve Sosyal Hizmetler Bakanlığı
+- Çevre, Şehircilik ve İklim Değişikliği Bakanlığı
+- Çalışma ve Sosyal Güvenlik Bakanlığı
 - İl Afet ve Acil Durum Müdürlüğü
 - Belediye denetimleri
 
