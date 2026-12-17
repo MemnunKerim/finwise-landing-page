@@ -1,5 +1,6 @@
 import { ctaDetails } from "@/data/cta";
 import ContactForm from "./ContactForm";
+import { headingSizes } from "./SectionTitle";
 interface Props {
     /** İletişim sayfasında ana başlık olduğu için "h1"; varsayılan "h2". Görünüm aynıdır. */
     headingLevel?: "h1" | "h2";
@@ -16,7 +17,7 @@ const CTA: React.FC<Props> = ({ headingLevel = "h2" }: Props) => {
                     </div>
 
                     <div className="h-full flex flex-col items-center justify-center text-white text-center px-5">
-                        <Heading className="text-2xl sm:text-3xl md:text-5xl md:leading-tight font-semibold mb-4 max-w-2xl">{ctaDetails.heading}</Heading>
+                        <Heading className={`${headingSizes[headingLevel]} mb-4 max-w-2xl`}>{ctaDetails.heading}</Heading>
 
                         <p className="mx-auto max-w-xl md:px-5">{ctaDetails.subheading}</p>
 

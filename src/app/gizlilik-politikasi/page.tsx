@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 
 import Container from "@/components/Container";
+import { headingSizes } from "@/components/SectionTitle";
 import { pageMetadata } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/structuredData";
@@ -96,7 +97,7 @@ const GizlilikPolitikasiPage = () => (
   <Container className="pt-28 pb-12 md:pt-32 md:pb-16">
     <JsonLd data={breadcrumbSchema([{ name: "Gizlilik Politikası", path: "/gizlilik-politikasi" }])} />
     <article className="mx-auto max-w-4xl">
-      <h1 className="manrope text-3xl md:text-5xl font-bold">
+      <h1 className={headingSizes.h1}>
         Gizlilik Politikası ve KVKK Aydınlatma Metni
       </h1>
       <p className="mt-4 text-base text-foreground-accent">Son güncelleme: 14.12.2026</p>

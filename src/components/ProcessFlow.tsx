@@ -1,6 +1,7 @@
 'use client';
 import { processSteps } from "@/data/process";
 import { buttonClass } from "./buttonStyles";
+import { headingSizes } from "./SectionTitle";
 import clsx from "clsx";
 
 export default function ProcessFlow() {
@@ -8,7 +9,7 @@ export default function ProcessFlow() {
     <div className="mx-auto max-w-7xl px-4 md:px-6 py-20">
       {/* Başlık */}
       <div className="text-center max-w-2xl mx-auto mb-16">
-        <h2 className="text-4xl font-bold">PaletDepo Nasıl Çalışır?</h2>
+        <h2 className={headingSizes.h2}>PaletDepo Nasıl Çalışır?</h2>
         <p className="mt-4 text-gray-600">
           Depolama sürecinizi 4 basit adımda tamamlayın.
         </p>

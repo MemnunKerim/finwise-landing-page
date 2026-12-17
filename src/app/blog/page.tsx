@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getAllBlogPosts } from "@/lib/blog";
 import Breadcrumb from "@/components/Breadcrumb";
+import { headingSizes } from "@/components/SectionTitle";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -56,7 +57,7 @@ export default async function BlogHome() {
         <Breadcrumb items={breadcrumbItems} />
       </div>
       
-      <h1 className="text-4xl font-bold text-center mb-16">Blog</h1>
+      <h1 className={`${headingSizes.h1} text-center mb-16`}>Blog</h1>
 
       <div className="space-y-12">
         {posts.map((post) => (

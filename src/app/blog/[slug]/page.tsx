@@ -7,7 +7,7 @@ import { remark } from 'remark';
 import html from 'remark-html';
 import Image from 'next/image';
 import Link from "next/link";
-import SectionTitle from "@/components/SectionTitle";
+import SectionTitle, { headingSizes } from "@/components/SectionTitle";
 import Breadcrumb from "@/components/Breadcrumb";
 import { siteDetails } from "@/data/siteDetails";
 import { defaultShareImage, shareLocale } from "@/lib/seo";
@@ -190,7 +190,7 @@ export default async function BlogPost({ params }: Props) {
       <article>
         {/* Header */}
         <div className="mb-12 text-center max-w-4xl mx-auto">
-          <h1 className="text-4xl lg:text-5xl font-bold mb-6">{post.title}</h1>
+          <h1 className={`${headingSizes.h1} mb-6`}>{post.title}</h1>
           <p className="text-sm text-gray-500 mb-8">
             {new Date(post.date).toLocaleDateString("tr-TR")}
           </p>
