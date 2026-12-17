@@ -10,7 +10,7 @@ import { motion } from 'framer-motion';
 const Stats: React.FC = () => (
   <section
     id="stats"
-    className="relative isolate overflow-hidden py-20"
+    className="relative isolate overflow-hidden py-10 sm:py-14"
   >
     <h2 className="sr-only">PaletDepo’nun Başlıca Rakamları</h2>
     {/* arka plan grid */}
@@ -21,7 +21,7 @@ const Stats: React.FC = () => (
                  [mask-image:radial-gradient(ellipse_60%_60%_at_50%_40%,#000_60%,transparent)]"
     />
 
-    <div className="max-w-7xl mx-auto px-5 grid gap-12 sm:grid-cols-3 text-center">
+    <div className="max-w-7xl mx-auto px-5 grid gap-5 sm:gap-12 sm:grid-cols-3">
       {stats.map((item) => (
         <motion.div
           key={item.title}
@@ -29,10 +29,10 @@ const Stats: React.FC = () => (
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: .6 }}
           viewport={{ once: true }}
-          className="flex flex-col items-center gap-2"
+          className="flex items-center gap-4 text-left sm:flex-col sm:gap-2 sm:text-center"
         >
-          {item.icon}
-          <h3 className="text-3xl font-bold text-foreground">{item.title}</h3>
+          <span className="shrink-0 flex items-center justify-center w-9 h-9">{item.icon}</span>
+          <h3 className="shrink-0 w-28 sm:w-auto text-2xl sm:text-3xl font-bold text-foreground">{item.title}</h3>
           <p className="text-sm text-foreground/70 max-w-xs">{item.description}</p>
         </motion.div>
       ))}

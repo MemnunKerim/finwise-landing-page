@@ -2,29 +2,34 @@ import React from 'react';
 import Image from 'next/image';
 import { testimonials } from '@/data/testimonials';
 
+/** "MyMescid - CEO" → "MyMescid" (logonun alt metni için) */
+const companyOf = (role: string): string => role.split(' - ')[0];
+
 const Testimonials: React.FC = () => {
     return (
-        <div className="grid gap-14 max-w-lg w-full mx-auto lg:gap-8 lg:grid-cols-3 lg:max-w-full">
+        <div className="grid gap-6 lg:grid-cols-3 max-w-5xl w-full mx-auto">
             {testimonials.map((testimonial, index) => (
-                <div
+                <figure
                     key={index}
-                    className=""
+                    className="flex flex-col rounded-xl border border-gray-200 bg-white p-6"
                 >
-                    <div className="flex items-center mb-4 w-full justify-center lg:justify-start">
+                    <blockquote className="flex-1 text-lg leading-relaxed text-foreground">
+                        <p>&quot;{testimonial.message}&quot;</p>
+                    </blockquote>
+                    <figcaption className="mt-6 flex items-center gap-4">
                         <Image
                             src={testimonial.avatar}
-                            alt={`${testimonial.name} avatar`}
-                            width={50}
-                            height={50}
-                            className="rounded-full shadow-md"
+                            alt={`${companyOf(testimonial.role)} logosu`}
+                            width={96}
+                            height={48}
+                            className="h-12 w-20 shrink-0 object-contain"
                         />
-                        <div className="ml-4">
-                            <h3 className="text-lg font-semibold text-secondary">{testimonial.name}</h3>
+                        <div>
+                            <h3 className="text-base font-semibold text-foreground">{testimonial.name}</h3>
                             <p className="text-sm text-foreground-accent">{testimonial.role}</p>
                         </div>
-                    </div>
-                    <p className="text-foreground-accent text-center lg:text-left">&quot;{testimonial.message}&quot;</p>
-                </div>
+                    </figcaption>
+                </figure>
             ))}
         </div>
     );

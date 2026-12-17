@@ -52,7 +52,7 @@ const BenefitSection: React.FC<Props> = ({ benefit, imageAtRight }: Props) => {
     return (
         <section className="benefit-section">
             <motion.div
-                className="flex flex-wrap flex-col items-center justify-center gap-2 lg:flex-row lg:gap-20 lg:flex-nowrap mb-24"
+                className="flex flex-wrap flex-col items-center justify-center gap-2 lg:flex-row lg:gap-20 lg:flex-nowrap mb-16 lg:mb-24"
                 variants={containerVariants}
                 initial="offscreen"
                 whileInView="onscreen"
@@ -67,7 +67,7 @@ const BenefitSection: React.FC<Props> = ({ benefit, imageAtRight }: Props) => {
   )}
 >
 
-                    <div className="w-full  text-center lg:text-left ">
+                    <div className="w-full text-left">
                         <motion.div
                             className="flex flex-col w-full"
                             variants={childVariants}
@@ -78,7 +78,7 @@ const BenefitSection: React.FC<Props> = ({ benefit, imageAtRight }: Props) => {
                                 </h3>
                             </SectionTitle>
 
-                            <p className="mt-1.5 mx-auto lg:ml-0 leading-normal text-foreground-accent">
+                            <p className="mt-1.5 leading-normal text-foreground-accent">
                                 {description}
                             </p>
                         </motion.div>
@@ -91,7 +91,7 @@ const BenefitSection: React.FC<Props> = ({ benefit, imageAtRight }: Props) => {
                     </div>
                 </div>
 
-                <div className={clsx("mt-5 lg:mt-0", { "lg:order-2": imageAtRight })}>
+                <div className={clsx("order-first mb-5 lg:mb-0", imageAtRight ? "lg:order-2" : "lg:order-none")}>
                     <div className={clsx("w-fit flex", { "justify-start": imageAtRight, "justify-end": !imageAtRight })}>
                         <Image
   src={imageSrc}

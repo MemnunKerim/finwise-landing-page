@@ -6,10 +6,10 @@ import { childVariants } from "./BenefitSection"
 const BenefitBullet: React.FC<IBenefitBullet> = ({ title, description, icon }: IBenefitBullet) => {
     return (
         <motion.div
-            className="flex flex-col items-center mt-8 gap-3 lg:gap-5 lg:flex-row lg:items-start"
+            className="flex flex-row items-start mt-6 gap-4 lg:mt-8 lg:gap-5"
             variants={childVariants}
         >
-            <div className="flex justify-center mx-auto lg:mx-0 flex-shrink-0 mt-3 w-fit">
+            <div className="flex justify-center flex-shrink-0 mt-1 lg:mt-3 w-fit">
                 {icon}
             </div>
             <div>

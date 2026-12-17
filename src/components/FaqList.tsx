@@ -27,7 +27,7 @@ const FaqList: React.FC<Props> = ({
                         {({ open }) => (
                             <>
                                 <DisclosureButton className="flex items-center justify-between w-full px-4 pt-7 text-lg text-left border-t">
-                                    <span className="text-2xl font-semibold">{faq.question}</span>
+                                    <span className="text-xl lg:text-2xl font-semibold">{faq.question}</span>
                                     {open ? <BiMinus className="w-5 h-5 text-secondary shrink-0 ml-4" /> : <BiPlus className="w-5 h-5 text-secondary shrink-0 ml-4" />}
                                 </DisclosureButton>
                                 <DisclosurePanel unmount={!keepAnswersInPage} className="px-4 pt-4 pb-2 text-foreground-accent">
