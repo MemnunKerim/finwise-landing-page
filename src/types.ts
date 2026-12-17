@@ -16,6 +16,19 @@ export interface IBenefitBullet {
     description: string;
     icon: JSX.Element;
 }
+/** Ana sayfadaki "PaletDepo Ne Sunuyor?" kartları */
+export interface IServiceItem {
+    title: string;
+    description: string;
+}
+
+export interface IService {
+    title: string;
+    description: string;
+    icon: JSX.Element;
+    items: IServiceItem[];
+}
+
 export interface IProcessStep {
   id: number;
   title: string;

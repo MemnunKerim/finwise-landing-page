@@ -26,10 +26,18 @@ const HomePage: React.FC = () => {
       <Stats />
      
       <Container>
-        {/* Sıra: güven (rakamlar + logolar) → neden → nasıl → fiyat → hizmetler → referanslar → sorular → form */}
+        {/* Sıra: güven (rakamlar + logolar) → neden (avantajlar) + ne (hizmet kartları) → nasıl → fiyat → referanslar → sorular → form */}
         <Logos />
 
         <Benefits />
+
+        <Section
+          id="hizmetler"
+          title="PaletDepo Ne Sunuyor?"
+          description="Depolamanın yanında stok takibi, sevkiyat hazırlığı, paletleme ve palet güçlendirme."
+        >
+          <Services />
+        </Section>
 
         <section id="süreç" className="py-10 lg:py-20">
           <ProcessFlow />
@@ -41,14 +49,6 @@ const HomePage: React.FC = () => {
           description="Şeffaf, öngörülebilir fiyatlandırma. Sürpriz maliyet yok."
         >
           <Pricing />
-        </Section>
-
-        <Section
-          id="hizmetler"
-          title="PaletDepo Ne Sunuyor?"
-          description="Depolamanın yanında stok takibi, sevkiyat hazırlığı, paletleme ve palet güçlendirme."
-        >
-          <Services />
         </Section>
 
         <Section

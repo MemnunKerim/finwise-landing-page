@@ -52,7 +52,7 @@ export const benefits: IBenefit[] = [
       {
         title: "Hesabınız Panelde",
         description:
-          "Faturalarınızı ve cari hesabınızı müşteri panelinden izlersiniz.",
+          "Günlük depolama ücreti palet hareketlerinden otomatik hesaplanır; faturalarınızı ve cari hesabınızı müşteri panelinden izlersiniz.",
         icon: <BsGraphUp className="w-6 h-6 text-accent" />,
       },
       {
