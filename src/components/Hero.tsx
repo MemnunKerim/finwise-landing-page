@@ -44,7 +44,7 @@ const Hero: React.FC = () => {
                         src={heroDetails.centerImageSrc}
                         width={600}
                         height={460}
-                        quality={100}
+                        quality={80}
                         sizes="(max-width: 768px) 90vw, 600px"
                         priority
                         alt="Depoda palet görseli"
