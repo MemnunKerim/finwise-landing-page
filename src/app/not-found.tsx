@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Container from "@/components/Container";
+import { buttonClass } from "@/components/buttonStyles";
 import SectionTitle from "@/components/SectionTitle";
 import { siteDetails } from "@/data/siteDetails";
 import { defaultShareImage, shareLocale } from "@/lib/seo";
@@ -55,7 +56,7 @@ const NotFound = () => (
           <li key={link.href}>
             <Link
               href={link.href}
-              className="inline-block px-5 py-2 rounded-full border-2 border-primary font-semibold text-foreground hover:bg-primary transition"
+              className={buttonClass("secondary")}
             >
               {link.text}
             </Link>

@@ -1,6 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { buttonClass } from './buttonStyles';
 import { heroDetails } from '@/data/hero';
 
 const Hero: React.FC = () => {
@@ -64,15 +65,14 @@ const Hero: React.FC = () => {
                     <div className="mt-8 flex flex-col sm:inline-flex sm:flex-row md:justify-start justify-center gap-4">
                         <Link
                             href="/rezervasyon"
-                            /* ─ İlk CTA: dolu turuncu buton ─ */
-                            className="px-8 py-4 rounded-full bg-white border-2 border-accent text-black font-semibold
-                                        shadow-xl hover:bg-yellow-400 transition text-center"
+                            /* Birincil eylem: sarı düğme */
+                            className={buttonClass("primary", "lg")}
                         >
                             Rezervasyon Yap
                         </Link>
                         <Link
                             href="/iletisim"
-                            className="px-8 py-4 rounded-full border-2 border-accent shadow-xl text-accent font-semibold hover:bg-white hover:text-yellow-500 transition text-center"
+                            className={buttonClass("secondary", "lg")}
                         >
                             Fiyat Teklifi Al
                         </Link>

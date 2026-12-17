@@ -22,9 +22,9 @@ const Footer: React.FC = () => {
               className="min-w-fit"
             />
 
-                        <h3 className="manrope text-xl font-semibold cursor-pointer">
+                        <span className="manrope text-xl font-semibold">
                             {siteDetails.siteName}
-                        </h3>
+                        </span>
                     </Link>
                     <p className="mt-3.5 text-foreground-accent">
                         {footerDetails.subheading}
@@ -34,8 +34,9 @@ const Footer: React.FC = () => {
                     <h4 className="text-lg font-semibold mb-4">Linkler</h4>
                     <ul className="text-foreground-accent">
                         {footerDetails.quickLinks.map(link => (
-                            <li key={link.text} className="mb-2">
-                                <Link href={link.url} className="hover:text-foreground">{link.text}</Link>
+                            <li key={link.text}>
+                                {/* Telefonda dokunma alanı 44 piksel; geniş ekranda satır aralığı eskisiyle aynı */}
+                                <Link href={link.url} className="inline-block py-2 md:py-1 hover:text-foreground">{link.text}</Link>
                             </li>
                         ))}
                     </ul>
@@ -43,13 +44,13 @@ const Footer: React.FC = () => {
                 <div>
                     <h4 className="text-lg font-semibold mb-4">İletişim</h4>
 
-                    {footerDetails.email && <a href={`mailto:${footerDetails.email}`}  className="block text-foreground-accent hover:text-foreground">E-posta: {footerDetails.email}</a>}
+                    {footerDetails.email && <a href={`mailto:${footerDetails.email}`}  className="block py-2 md:py-0 text-foreground-accent hover:text-foreground">E-posta: {footerDetails.email}</a>}
 
-                    {footerDetails.telephone && <a href={`tel:${footerDetails.telephone.replace(/\s+/g, "")}`} className="block text-foreground-accent hover:text-foreground">Telefon: {footerDetails.telephone}</a>}
-                    {footerDetails.address && <h5 className="block text-foreground-accent hover:text-foreground">Adres: {footerDetails.address}</h5>}
+                    {footerDetails.telephone && <a href={`tel:${footerDetails.telephone.replace(/\s+/g, "")}`} className="block py-2 md:py-0 text-foreground-accent hover:text-foreground">Telefon: {footerDetails.telephone}</a>}
+                    {footerDetails.address && <p className="py-2 md:py-0 text-foreground-accent">Adres: {footerDetails.address}</p>}
                     
                     {footerDetails.socials && (
-                        <div className="mt-5 flex items-center gap-5 flex-wrap">
+                        <div className="mt-2.5 -ml-2.5 flex items-center flex-wrap">
                             {Object.keys(footerDetails.socials).map(platformName => {
                                 if (platformName && footerDetails.socials[platformName]) {
                                     return (
@@ -59,6 +60,7 @@ const Footer: React.FC = () => {
                                             aria-label={`Memnun Depo ${platformName}`}
                                             target="_blank"
                                             rel="noopener noreferrer"
+                                            className="inline-flex h-11 w-11 items-center justify-center hover:text-foreground"
                                         >
                                             {getPlatformIconByName(platformName)}
                                         </a>
@@ -76,7 +78,7 @@ const Footer: React.FC = () => {
             <p><strong>
             Memnun Depo Nakliyat Lojistik San. ve Tic. LTD. ŞTİ. markasıdır.</strong></p>
             <p className="mt-3 text-base">
-                <Link href="/gizlilik-politikasi" className="underline underline-offset-2 hover:text-foreground">Gizlilik Politikası</Link>
+                <Link href="/gizlilik-politikasi" className="inline-block py-2.5 md:py-0 underline underline-offset-2 hover:text-foreground">Gizlilik Politikası</Link>
                 <span aria-hidden="true"> · </span>
                 <CookiePreferencesButton />
             </p>

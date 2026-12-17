@@ -11,8 +11,8 @@ export const footerDetails: {
     subheading: "Palet bazında esnek depolama, elleçleme ve dijital envanter yönetimi.",
       quickLinks: [
     { text: "Ana Sayfa", url: "/" },
-    { text: "Hizmetler", url: "/#hizmetler" },
-    { text: "Fiyatlar", url: "/#fiyatlar" },
+    { text: "Hizmetler", url: "/hizmetler" },
+    { text: "Fiyatlar", url: "/fiyatlar" },
     { text: "Depo Kiralama", url: "/depo-kiralama" },
     { text: "SSS", url: "/#faq" },
     { text: "Blog", url: "/blog" },

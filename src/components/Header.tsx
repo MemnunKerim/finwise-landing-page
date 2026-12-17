@@ -6,6 +6,7 @@ import { Transition } from "@headlessui/react";
 import { HiOutlineXMark, HiBars3 } from "react-icons/hi2";
 import Image from "next/image";
 
+import { buttonClass } from "./buttonStyles";
 import Container      from "./Container";
 import { siteDetails } from "@/data/siteDetails";
 import { menuItems }   from "@/data/menuItems";
@@ -38,9 +39,10 @@ const Header: React.FC = () => {
               width={64}
               height={64}
               priority
-              className="min-w-fit"
+              className="h-11 w-11 shrink-0 md:h-16 md:w-16"
             />
-            <span className="manrope text-xl font-semibold text-foreground">
+            {/* 360 pikselden dar ekranda ad gizlenir; logo görselinin alt metni bağlantının adını taşır */}
+            <span className="manrope text-lg md:text-xl font-semibold text-foreground max-[359px]:hidden">
               {siteDetails.siteName}
             </span>
           </Link>
@@ -62,8 +64,7 @@ const Header: React.FC = () => {
             <li>
               <Link
                 href="/iletisim"
-                className="bg-primary px-8 py-3 rounded-full text-black
-                           hover:bg-primary-accent transition-colors"
+                className={buttonClass("primary")}
               >
                 Sizi arayalım!
               </Link>
@@ -73,8 +74,7 @@ const Header: React.FC = () => {
           {/* MOBILE CTA (her zaman görünür) */}
           <Link
             href="/iletisim"
-            className="md:hidden bg-primary px-4 py-2 rounded-full text-sm font-hard
-                       text-black hover:bg-primary-accent transition-colors mr-3"
+            className={buttonClass("primary", "sm", "md:hidden ml-auto mr-2 whitespace-nowrap")}
           >
             Sizi arayalım!
           </Link>
@@ -84,7 +84,7 @@ const Header: React.FC = () => {
             onClick={() => setIsOpen(!isOpen)}
             aria-controls="mobile-menu"
             aria-expanded={isOpen}
-            className="md:hidden bg-primary text-black rounded-full w-10 h-10 flex items-center
+            className="md:hidden shrink-0 bg-primary text-black rounded-full w-11 h-11 flex items-center
                        justify-center focus:outline-none"
           >
             {isOpen ? (
@@ -124,8 +124,7 @@ const Header: React.FC = () => {
               <Link
                 href="/iletisim"
                 onClick={() => setIsOpen(false)}
-                className="block w-fit bg-primary px-5 py-2 rounded-full
-                           text-black hover:bg-primary-accent"
+                className={buttonClass("primary", "sm", "w-fit")}
               >
                 Teklif Al
               </Link>

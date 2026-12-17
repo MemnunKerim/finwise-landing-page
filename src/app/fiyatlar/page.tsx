@@ -1,3 +1,4 @@
+import { buttonClass } from "@/components/buttonStyles";
 import Link from "next/link";
 
 import Section from "@/components/Section";
@@ -116,10 +117,8 @@ const faqs: IFAQ[] = [
   },
 ];
 
-const primaryButton =
-  "bg-primary hover:bg-primary-accent text-black font-semibold px-6 py-3 rounded-full transition";
-const secondaryButton =
-  "bg-white hover:bg-gray-200 text-gray-900 font-semibold border border-gray-200 px-6 py-3 rounded-full transition";
+const primaryButton = buttonClass("primary");
+const secondaryButton = buttonClass("secondary");
 const textLink = "text-secondary underline underline-offset-2";
 
 const FiyatlarPage = () => (

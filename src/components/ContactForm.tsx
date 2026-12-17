@@ -3,6 +3,7 @@
 
 import { useState, useEffect } from "react";
 
+import { buttonClass } from "./buttonStyles";
 import { trackEvent } from "@/lib/analytics";
 
 const ContactForm: React.FC = () => {
@@ -160,7 +161,7 @@ const ContactForm: React.FC = () => {
       <button
         type="submit"
         disabled={submitting}
-        className="bg-primary hover:bg-primary-accent text-black font-semibold px-8 py-3 rounded-full transition disabled:opacity-50"
+        className={buttonClass("primary")}
       >
         {submitting ? "Gönderiliyor…" : "Gönder"}
       </button>

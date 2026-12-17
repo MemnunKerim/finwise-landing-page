@@ -1,5 +1,6 @@
 'use client';
 import { processSteps } from "@/data/process";
+import { buttonClass } from "./buttonStyles";
 import clsx from "clsx";
 
 export default function ProcessFlow() {
@@ -51,8 +52,7 @@ export default function ProcessFlow() {
       <div className="text-center mt-16">
         <a
           href="/rezervasyon"
-          className="inline-block bg-primary hover:bg-primary-accent
-                     text-black font-semibold px-8 py-3 rounded-full transition"
+          className={buttonClass("primary")}
         >
           Depo Rezervasyonu Yap
         </a>

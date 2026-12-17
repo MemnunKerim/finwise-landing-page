@@ -13,6 +13,7 @@ import {
 } from "react-icons/bs";
 
 import { estimatePalletCost, formatTL, palletPrices } from "@/data/palletPrices";
+import { buttonClass } from "./buttonStyles";
 import { trackEvent } from "@/lib/analytics";
 
 interface ReservationData {
@@ -188,7 +189,7 @@ const ReservationForm: React.FC = () => {
         <button
           onClick={prevStep}
           disabled={currentStep === 1}
-          className="flex items-center gap-2 px-6 py-3 border border-gray-300 rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-50 transition"
+          className={buttonClass("secondary")}
         >
           <BsArrowLeft /> Geri
         </button>
@@ -197,7 +198,7 @@ const ReservationForm: React.FC = () => {
           <button
             onClick={nextStep}
             disabled={!validateStep(currentStep)}
-            className="flex items-center gap-2 px-8 py-3 bg-primary text-black font-semibold rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-primary-accent transition"
+            className={buttonClass("primary")}
           >
             İleri <BsArrowRight />
           </button>
@@ -205,7 +206,7 @@ const ReservationForm: React.FC = () => {
           <button
             onClick={handleSubmit}
             disabled={!validateStep(currentStep) || submitting}
-            className="flex items-center gap-2 px-8 py-3 bg-primary text-black font-semibold rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-primary-accent transition"
+            className={buttonClass("primary")}
           >
             {submitting ? 'Gönderiliyor...' : 'Rezervasyonu Oluştur'}
           </button>

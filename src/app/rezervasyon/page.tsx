@@ -8,6 +8,7 @@
  import { pageMetadata } from "@/lib/seo";
  import JsonLd from "@/components/JsonLd";
  import { breadcrumbSchema, faqPageSchema } from "@/lib/structuredData";
+ import { buttonClass } from "@/components/buttonStyles";
  import { BsShieldCheck, BsClock, BsHeadset, BsPhone, BsWhatsapp, BsEnvelope } from "react-icons/bs";
  
  export const metadata = pageMetadata({
@@ -116,24 +117,24 @@
              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                <a 
                  href="tel:+902127584214" 
-                 className="bg-primary hover:bg-primary-accent text-black font-semibold px-6 py-3 rounded-full transition"
+                 className={buttonClass("primary")}
                >
-               <BsPhone className="inline mr-2" /> 0 (212) 758 42 14
+               <BsPhone aria-hidden="true" /> 0 (212) 758 42 14
 
                </a>
                <a 
                  href="https://wa.me/905379527145" 
                  target="_blank" 
                  rel="noopener noreferrer"
-                 className="bg-white hover:bg-gray-200 text-gray-900 font-semibold border border-gray-200 px-6 py-3 rounded-full transition"
+                 className={buttonClass("secondary")}
                >
-               <BsWhatsapp className="inline mr-2 text-green-600" /> WhatsApp ile Yaz
+               <BsWhatsapp className="text-green-600" aria-hidden="true" /> WhatsApp ile Yaz
                </a>
                <a 
                  href="mailto:rezervasyon@paletdepo.com"
-                 className="bg-white hover:bg-gray-200 text-gray-900 font-semibold border border-gray-200 px-6 py-3 rounded-full transition"
+                 className={buttonClass("secondary")}
                >
-                <BsEnvelope className="inline mr-2" /> E-posta Gönder
+                <BsEnvelope aria-hidden="true" /> E-posta Gönder
                </a>
              </div>
            </div>

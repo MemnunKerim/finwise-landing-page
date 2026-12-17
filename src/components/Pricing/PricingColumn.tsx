@@ -1,6 +1,7 @@
 import clsx from "clsx";
 import { BsFillCheckCircleFill } from "react-icons/bs";
 
+import { buttonClass } from "@/components/buttonStyles";
 import { IPricing } from "@/types";
 
 interface Props {
@@ -23,12 +24,7 @@ const PricingColumn: React.FC<Props> = ({ tier, highlight, headingLevel = "h3" }
                 {description && <p className="text-sm text-gray-600 mb-6">{description}</p>}
 
 <a href={cta?.href ?? '/iletisim'}
-   className={clsx(
-     'block text-center w-full py-3 px-4 rounded-full font-semibold transition',
-     highlight
-       ? 'bg-primary hover:bg-primary-accent text-black'
-       : 'bg-hero-background hover:bg-gray-200 text-gray-900'
-   )}
+   className={buttonClass(highlight ? "primary" : "secondary", "md", "w-full")}
 >
   {cta?.text ?? 'Teklif Al'}
 </a>

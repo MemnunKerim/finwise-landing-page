@@ -2,6 +2,8 @@ import Container from "@/components/Container";
 import SectionTitle from "@/components/SectionTitle";
 import Image from "next/image";
 import Link from "next/link";
+import { BsLightningCharge, BsGeoAlt, BsCashCoin, BsShieldLock } from "react-icons/bs";
+import { buttonClass } from "@/components/buttonStyles";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/structuredData";
 import { pageMetadata } from "@/lib/seo";
@@ -157,7 +159,7 @@ const BolgelerPage = () => {
             </p>
             <Link 
               href="/iletisim"
-              className="bg-secondary text-white px-6 py-3 rounded-full hover:bg-blue-600 transition"
+              className={buttonClass("primary")}
             >
               Bölgenizi Sorgulayın
             </Link>
@@ -172,25 +174,25 @@ const BolgelerPage = () => {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center">
-              <div className="text-3xl mb-3">⚡</div>
+              <BsLightningCharge className="w-8 h-8 text-secondary mb-3 mx-auto" aria-hidden="true" />
               <h3 className="font-semibold mb-2">Hızlı Erişim</h3>
               <p className="text-sm text-gray-600">Çalışma saatlerinde paletlerinizi aynı gün çıkarabilirsiniz</p>
             </div>
             
             <div className="text-center">
-              <div className="text-3xl mb-3">📍</div>
+              <BsGeoAlt className="w-8 h-8 text-secondary mb-3 mx-auto" aria-hidden="true" />
               <h3 className="font-semibold mb-2">Merkezi Konum</h3>
               <p className="text-sm text-gray-600">TEM ve E-5&apos;e yakın stratejik lokasyon</p>
             </div>
             
             <div className="text-center">
-              <div className="text-3xl mb-3">💰</div>
+              <BsCashCoin className="w-8 h-8 text-secondary mb-3 mx-auto" aria-hidden="true" />
               <h3 className="font-semibold mb-2">Adil Fiyat</h3>
               <p className="text-sm text-gray-600">Sadece depoladığınız palet için ödeme</p>
             </div>
             
             <div className="text-center">
-              <div className="text-3xl mb-3">🔒</div>
+              <BsShieldLock className="w-8 h-8 text-secondary mb-3 mx-auto" aria-hidden="true" />
               <h3 className="font-semibold mb-2">Güvenli Depolama</h3>
               <p className="text-sm text-gray-600">7/24 güvenlik, alarm ve kamera; ürünler sözleşmeyle koruma altında</p>
             </div>

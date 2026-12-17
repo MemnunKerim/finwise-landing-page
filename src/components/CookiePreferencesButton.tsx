@@ -8,7 +8,7 @@ export default function CookiePreferencesButton() {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
-      className="underline underline-offset-2 hover:text-foreground"
+      className="py-2.5 md:py-0 underline underline-offset-2 hover:text-foreground"
     >
       Çerez tercihleri
     </button>

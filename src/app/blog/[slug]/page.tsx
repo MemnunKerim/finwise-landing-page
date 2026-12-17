@@ -1,3 +1,4 @@
+import { buttonClass } from "@/components/buttonStyles";
 import { notFound } from "next/navigation";
 import { blogPosts } from "@/data/blogPosts";
 import { getBlogPost, ProcessedBlogSection } from "@/lib/blog";
@@ -16,10 +17,8 @@ interface Props {
   params: { slug: string };
 }
 
-const primaryButton =
-  "bg-primary hover:bg-primary-accent text-black font-semibold px-6 py-3 rounded-full transition";
-const secondaryButton =
-  "bg-white hover:bg-gray-200 text-gray-900 font-semibold border border-gray-200 px-6 py-3 rounded-full transition";
+const primaryButton = buttonClass("primary");
+const secondaryButton = buttonClass("secondary");
 
 /* export için gereken statik paramlar */
 export const generateStaticParams = () =>
