@@ -32,6 +32,7 @@ PaletDepo, Memnun Depo Nakliyat Lojistik San. ve Tic. Ltd. Şti.'nin palet depol
 
 - Hizmet: firmalar için lojistik depolama. Paletler kapalı, kuru ve oda sıcaklığındaki depoda saklanır; giren ve çıkan her palet depo yönetim sistemine kaydedilir, stok müşteri panelinden izlenir.
 - Adres: ${warehouse.fullAddress}
+- Tek depo: PaletDepo'nun tek deposu bu adrestedir; başka ilçede ya da ilde deposu yoktur. İstanbul'un bütün ilçelerinden ve çevre illerden gelen paletler bu depoda kabul edilir.
 - Çalışma saatleri: hafta içi ${warehouse.hours.weekdays}, cumartesi ${warehouse.hours.saturday}. ${warehouse.hours.outsideNote}
 - İletişim: ${warehouse.phoneDisplay}, ${warehouse.email}
 - Araç girişi: TIR depoya girer; yandan indirme de yapılabilir. Paletler forkliftle indirilir.
@@ -66,6 +67,7 @@ ${list(notAcceptedGoods)}
 
 - Service: pallet storage for businesses. Pallets are kept in a closed, dry, room-temperature warehouse; every pallet in and out is recorded in the warehouse management system and stock is visible in the customer panel.
 - Address: ${warehouse.streetAddress}, 34513 Esenyurt / Istanbul, Türkiye
+- Single location: PaletDepo has one warehouse, at this address; it has no other warehouse in any other district or city. Pallets from all districts of Istanbul and from neighbouring provinces are accepted at this warehouse.
 - Opening hours: Mon–Fri ${warehouse.hours.weekdays}, Sat ${warehouse.hours.saturday}. Entries and exits outside these hours are by prior reservation and subject to an overtime fee.
 - Contact: ${internationalPhone}, ${warehouse.email}
 - Articulated trucks can drive into the warehouse; side unloading is also possible. Pallets are unloaded by forklift.
@@ -93,6 +95,7 @@ ${list(notAcceptedGoods)}
 - [Lojistik depolama hizmeti](${page("/hizmetler")}): Hizmetler, kabul edilen ve edilmeyen yükler, süreç
 - [Depo kiralama](${page("/depo-kiralama")}): Bina kiralamak ile palet başı depolama arasındaki fark
 - [Esenyurt deposu](${page("/esenyurt-depolama")}): Adres, çalışma saatleri, araç girişi
+- [Hizmet alanları](${page("/bolgeler")}): Tek depo Esenyurt'ta; hangi ilçe ve illerden palet kabul edildiği
 - [Rezervasyon](${page("/rezervasyon")}): Rezervasyon formu
 - [İletişim](${page("/iletisim")}): Telefon, e-posta ve teklif formu
 - [Blog](${page("/blog")}): Palet depolama ve lojistik rehberleri

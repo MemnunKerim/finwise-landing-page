@@ -41,6 +41,11 @@ export const faqs: IFAQ[] = [
       "Evet! Esenyurt merkezli depomuza dünyanın her bölgesinden malzemeler kabul ediyoruz."
   },*/
   {
+    question: "Başka ilçede ya da ilde deponuz var mı?",
+    answer:
+      "Hayır. Tek depomuz İstanbul Esenyurt'tadır; başka ilçede ya da ilde depomuz yoktur. İstanbul'un bütün ilçelerinden ve çevre illerden gelen paletleri bu depoda kabul ediyoruz.",
+  },
+  {
     question: "Deponuza nasıl ulaşım sağlanır?",
     answer:
       "Depomuz Esenyurt Zafer Mahallesi'nde; TEM Otoyolu, E-5 karayolu ve Ambarlı Limanı'na yakındır. TIR depoya girer; yandan indirme de yapılabilir.",
