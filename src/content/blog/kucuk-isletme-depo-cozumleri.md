@@ -13,17 +13,16 @@ Küçük işletmeniz büyüyor ama depolama maliyetleri bütçenizi zorluyor mu?
 ### 1. Maliyet Baskısı
 
 **Sabit Maliyetler vs Değişken Gelirler:**
-- Aylık sabit depo kirası: ₺15,000-50,000
-- Değişken satış geliri: ₺30,000-200,000
-- Depo maliyetinin ciro payı: %15-30
+- Depo kirası her ay sabittir
+- Satış geliri aydan aya değişir
+- Satışın düştüğü aylarda depo maliyetinin cirodaki payı büyür
 - Nakit akışı üzerindeki baskı: Kritik
 
 **Gizli Maliyetler:**
-- Elektrik, su, internet: ₺3,000-8,000/ay
-- Güvenlik: ₺5,000-15,000/ay
-- Sigorta: ₺2,000-5,000/ay
-- Bakım-onarım: ₺1,000-3,000/ay
-- **Toplam ek maliyet: ₺11,000-31,000/ay**
+- Elektrik, su, internet
+- Güvenlik
+- Sigorta
+- Bakım-onarım
 
 ### 2. Esneklik İhtiyacı
 
@@ -69,24 +68,21 @@ Küçük işletmeniz büyüyor ama depolama maliyetleri bütçenizi zorluyor mu?
 - Operasyonel sorumluluk
 - Ölçeklenebilirlik sorunu
 
-**Maliyet Analizi (100m² depo):**
-```
-İlk Yatırım:
-- Depozito (6 ay): ₺90,000
-- Raf sistemleri: ₺25,000
-- Forklift: ₺80,000
-- Güvenlik sistemi: ₺15,000
-- Diğer ekipman: ₺10,000
-TOPLAM: ₺220,000
+**Maliyet Analizi:**
 
-Aylık Giderler:
-- Kira: ₺15,000
-- Elektrik: ₺2,000
-- Personel: ₺12,000
-- Sigorta: ₺1,500
-- Diğer: ₺2,500
-TOPLAM: ₺33,000/ay
-```
+İlk yatırım:
+- Depozito
+- Raf sistemleri
+- Forklift
+- Güvenlik sistemi
+- Diğer ekipman
+
+Aylık giderler:
+- Kira
+- Elektrik
+- Personel
+- Sigorta
+- Diğer giderler
 
 ### 2. Paylaşımlı Depolama
 
@@ -142,12 +138,11 @@ TOPLAM: ₺33,000/ay
 - Otomatik kargo entegrasyonu
 - Basit WMS erişimi
 
-**Başarı Hikayesi:**
+**Örnek Senaryo:**
 *El yapımı takı e-ticaret sitesi:*
-- Başlangıç: Evde 5 palet
-- 6 ay sonra: 25 palet
-- 12 ay sonra: 50 palet
-- Maliyet tasarrufu: %60
+- Başlangıç: Stok evde tutulur
+- Sipariş arttıkça stok palet bazlı depoya taşınır
+- Palet sayısı satışla birlikte artar ya da azalır
 
 ### 2. Toptan Satış
 
@@ -163,9 +158,9 @@ TOPLAM: ₺33,000/ay
 - B2B dağıtım hizmetleri
 - Hacim bazlı fiyatlandırma
 
-**Vaka Örneği:**
+**Örnek Senaryo:**
 *Ev tekstili toptan satış:*
-- Mevsimsel %300 stok artışı
+- Mevsimsel stok artışı
 - Esnek alan ihtiyacı
 - Cross-docking hizmeti
 - Müşteri teslimat koordinasyonu
@@ -203,32 +198,11 @@ TOPLAM: ₺33,000/ay
 ### 1. Akıllı Envanter Yönetimi
 
 **ABC Analizi:**
-```python
-# Ürün sınıflandırma örneği
-def product_classification(products):
-    """
-    A: Yüksek ciro, düşük stok (günlük kontrol)
-    B: Orta ciro, orta stok (haftalık kontrol)
-    C: Düşük ciro, yüksek stok (aylık kontrol)
-    """
-    sorted_products = sorted(products, key=lambda x: x.revenue, reverse=True)
-    
-    total_revenue = sum(p.revenue for p in products)
-    cumulative_revenue = 0
-    
-    for i, product in enumerate(sorted_products):
-        cumulative_revenue += product.revenue
-        percentage = cumulative_revenue / total_revenue
-        
-        if percentage <= 0.8:
-            product.category = 'A'
-        elif percentage <= 0.95:
-            product.category = 'B'
-        else:
-            product.category = 'C'
-    
-    return sorted_products
-```
+- **A grubu:** Yüksek ciro, düşük stok (günlük kontrol)
+- **B grubu:** Orta ciro, orta stok (haftalık kontrol)
+- **C grubu:** Düşük ciro, yüksek stok (aylık kontrol)
+
+Ürünler ciroya göre büyükten küçüğe sıralanır: toplam cironun ilk %80'ini getirenler A, %95'e kadar olanlar B, kalanlar C grubuna girer.
 
 ### 2. Sezonsal Planlama
 
@@ -238,16 +212,13 @@ def product_classification(products):
 - Hava durumu etki değerlendirmesi
 - Rekabet analizi
 
-**Örnek Sezonsal Plan:**
-```
-Yaz Hazırlığı (Klima Satışı):
+**Örnek Sezonsal Plan (yaz hazırlığı, klima satışı):**
 - Mart: Tedarikçi görüşmeleri
-- Nisan: %50 stok artışı
-- Mayıs: %200 stok artışı
+- Nisan: Stok artışı başlar
+- Mayıs: Stok en yüksek seviyeye çıkar
 - Haziran-Ağustos: Aktif satış
-- Eylül: %75 stok azaltımı
+- Eylül: Stok azaltımı
 - Ekim: Tasfiye satışları
-```
 
 ### 3. Paylaşımlı Kaynaklar
 
@@ -276,8 +247,8 @@ Yaz Hazırlığı (Klima Satışı):
 - ERPNext
 
 **SaaS Çözümleri:**
-- Aylık ₺500-2,000
-- Kullanıcı başı ₺50-200
+- Aylık abonelik ücreti
+- Kullanıcı başına ücretlendirme
 - Entegrasyon desteği
 - Bulut tabanlı
 
@@ -290,27 +261,9 @@ Yaz Hazırlığı (Klima Satışı):
 - Fotoğraf ekleme
 
 **Örnek Uygulama Özellikleri:**
-```javascript
-// Mobil depo uygulaması temel fonksiyonları
-const warehouseApp = {
-    scanBarcode: function(barcode) {
-        return database.getProductInfo(barcode);
-    },
-    
-    updateLocation: function(productId, newLocation) {
-        return database.updateProduct(productId, {location: newLocation});
-    },
-    
-    countInventory: function(location) {
-        const products = database.getProductsByLocation(location);
-        return products.map(p => ({
-            name: p.name,
-            expected: p.quantity,
-            actual: 0 // kullanıcı girer
-        }));
-    }
-};
-```
+- Barkod okutulunca ürün bilgisinin gelmesi
+- Ürünün lokasyonunun güncellenmesi
+- Lokasyon bazında sayım: beklenen adet ile sayılan adedin karşılaştırılması
 
 ### 3. E-ticaret Entegrasyonları
 
@@ -365,45 +318,23 @@ const warehouseApp = {
 ### 1. Nakit Akışı Yönetimi
 
 **Depolama Bütçesi:**
-```
-Aylık Depo Bütçesi Örneği:
-- Depolama maliyeti: ₺15,000
-- Kargo giderleri: ₺8,000
-- Paketleme malzemeleri: ₺3,000
-- Sigorta: ₺1,500
-- Diğer: ₺2,500
-TOPLAM: ₺30,000
 
-Ciro Hedefi: ₺200,000
-Depo Maliyeti %'si: %15
-```
+Aylık depo bütçesinde izlenecek kalemler:
+- Depolama maliyeti
+- Kargo giderleri
+- Paketleme malzemeleri
+- Sigorta
+- Diğer giderler
+
+Toplam depo maliyetini aylık ciro hedefinizle karşılaştırın ve bu oranı aydan aya izleyin.
 
 ### 2. Yatırım Önceliklendirilmesi
 
 **ROI Hesaplaması:**
-```python
-def calculate_roi(investment, monthly_savings):
-    """
-    Yatırım geri dönüş süresini hesapla
-    """
-    if monthly_savings <= 0:
-        return "Tasarruf yok, ROI yok"
-    
-    payback_months = investment / monthly_savings
-    annual_roi = (monthly_savings * 12) / investment * 100
-    
-    return {
-        'payback_months': payback_months,
-        'annual_roi': annual_roi
-    }
 
-# Örnek hesaplama
-barcode_system_roi = calculate_roi(
-    investment=15000,  # Barkod sistemi yatırımı
-    monthly_savings=2500  # Aylık işgücü tasarrufu
-)
-# Sonuç: 6 ay geri dönüş, %200 yıllık ROI
-```
+Yatırımın geri dönüş süresi, yatırım tutarının aylık tasarrufa bölünmesiyle bulunur; yıllık getiri oranı ise yıllık tasarrufun yatırım tutarına oranıdır. Aylık tasarruf yoksa yatırım geri dönmez.
+
+Örnek: Barkod sistemi almadan önce aylık işgücü tasarrufunu hesaplayın; yatırım tutarını bu tasarrufa bölerek kaç ayda geri döneceğini görün.
 
 ### 3. Finansman Seçenekleri
 
@@ -426,12 +357,10 @@ barcode_system_roi = calculate_roi(
 - **Aşama 4:** 200+ palet (Büyük)
 
 **Her Aşamada Farklı Çözüm:**
-```
-Aşama 1: Paylaşımlı alan
-Aşama 2: Özel alan
-Aşama 3: Özel bölüm
-Aşama 4: Kendi tesisi
-```
+- Aşama 1: Paylaşımlı alan
+- Aşama 2: Özel alan
+- Aşama 3: Özel bölüm
+- Aşama 4: Kendi tesisi
 
 ### 2. Coğrafi Genişleme
 
@@ -451,30 +380,28 @@ Aşama 4: Kendi tesisi
 
 ![Küçük İşletme Başarı Hikayeleri](/images/BlogAraGörseller/Küçükİşletmeleri/BaşarıHikayeleri.webp)
 
-## Başarı Hikayeleri
+## Örnek Senaryolar
 
-### Vaka 1: El Yapımı Sabun E-ticaret
+Aşağıdaki iki senaryo gerçek müşteri vakası değildir; küçük işletmelerde sık görülen durumları ve izlenebilecek yolu örneklemek için yazılmıştır.
+
+### Senaryo 1: El Yapımı Sabun E-ticaret
 
 **Başlangıç:**
 - Evde üretim
-- 5 ürün çeşidi
-- Günlük 2-3 sipariş
-- Aylık ciro: ₺15,000
+- Birkaç ürün çeşidi
+- Günde birkaç sipariş
 
 **Büyüme Süreci:**
-- 6 ay: 25 ürün, günlük 15 sipariş
-- 12 ay: 50 ürün, günlük 40 sipariş
-- 18 ay: 100 ürün, günlük 80 sipariş
-- 24 ay: Aylık ciro ₺350,000
+- Ürün çeşidi ve günlük sipariş sayısı adım adım artar
+- Stok evdeki alana sığmaz hâle gelir; ürünler paletle depoya taşınır
 
 **Depo Çözümü Evrimi:**
-- Başlangıç: Ev garaji
-- 6 ay: Paylaşımlı depo (5 palet)
-- 12 ay: Özel alan (20 palet)
-- 18 ay: Özel bölüm (50 palet)
-- 24 ay: Kendi tesisi (200 palet)
+- Başlangıç: Ev garajı
+- İlk adım: Paylaşımlı depoda birkaç palet
+- Büyüdükçe: Palet sayısı arttıkça özel alan, ardından özel bölüm
+- İleri aşama: Kendi tesisi
 
-### Vaka 2: Elektronik Aksesuar İthalatı
+### Senaryo 2: Elektronik Aksesuar İthalatı
 
 **Sorun:**
 - Çin'den konteyner ithalatı
@@ -487,12 +414,6 @@ Aşama 4: Kendi tesisi
 - Gümrük antrepo tesisi
 - Esnek depolama süresi
 - Gümrük müşaviri koordinasyonu
-
-**Sonuç:**
-- İthalat döngü süresi: %40 iyileşme
-- Depolama maliyeti: %30 azalma
-- Nakit akışı: %50 iyileşme
-- Müşteri memnuniyeti: %95
 
 ## Kontrol Listesi
 

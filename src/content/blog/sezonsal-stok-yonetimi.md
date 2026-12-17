@@ -69,7 +69,6 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 - Sezon öncesi: Maksimum kapasite
 - Sezon içi: Azalan stok
 - Sezon sonrası: Minimum alan
-- Yıllık maliyet tasarrufu: %30-40
 
 > **Favron Örneği (PaletDepo Müşterisi):** "Ürün sevkiyatlarımız bölgesel dalgalanma gösterdiği için günlük palet depolama modeli çok işimize yarıyor."
 
@@ -110,11 +109,11 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 - C: Düşük değerli ürünler (%50 SKU, %5 değer)
 
 **XYZ (Tahmin Edilebilirlik):**
-- X: Düzenli talep (±20% sapma)
-- Y: Dalgalı talep (±50% sapma)
-- Z: Düzensiz talep (>50% sapma)
+- X: Düzenli talep (±%20 sapma)
+- Y: Dalgalı talep (±%50 sapma)
+- Z: Düzensiz talep (%50'den fazla sapma)
 
-### Pre-Season Stratejileri
+### Sezon Öncesi Stratejileri
 
 **3-6 Ay Önce:**
 1. Talep tahmini yapın
@@ -133,9 +132,9 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 ### 1. Dinamik Fiyatlandırma
 
 **Sezon Öncesi (3-4 ay):**
-- Early bird kampanyaları
+- Erken alım kampanyaları
 - Ön sipariş indirimleri
-- Bundle satışlar
+- Set (paket) satışlar
 
 **Sezon İçi (2-3 ay):**
 - Normal fiyat
@@ -164,11 +163,10 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 
 **Geleneksel vs Modern Karşılaştırma:**
 
-- **Yıllık Kira:** Geleneksel Model ₺600,000 (sabit) · Esnek Model ₺420,000 (değişken)
-- **Kullanım Oranı:** Geleneksel Model %40 · Esnek Model %95
+- **Yıllık Kira:** Geleneksel Model sabit · Esnek Model değişken (palet sayısına göre)
+- **Kullanım Oranı:** Geleneksel Model sezon dışında düşük · Esnek Model yalnız kullanılan alan için ödeme
 - **Esneklik:** Geleneksel Model Yok · Esnek Model Tam
 - **Risk:** Geleneksel Model Yüksek · Esnek Model Düşük
-- **ROI:** Geleneksel Model 18 ay · Esnek Model 8 ay
 
 ![Sezonsal Stok Yönetimi Operasyonel Stratejiler](/images/BlogAraGörseller/Sezonsal/OperasyonelStratejiler.webp)
 
@@ -207,7 +205,7 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 
 **Esnek İstihdam:**
 - Sezonsal işçi alımı
-- Outsource operasyon
+- Dış kaynaklı operasyon
 - Vardiya optimizasyonu
 - Performans bazlı ücret
 
@@ -217,9 +215,9 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 
 **Özellikler:**
 - Sezonsal tahminleme modülü
-- Otomatik re-order noktası
+- Otomatik yeniden sipariş noktası
 - Dinamik slotting
-- Performance dashboard
+- Performans paneli
 
 ### IoT ve Sensörler
 
@@ -233,8 +231,8 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 
 **Çoklu Kanal Yönetimi:**
 - Merkezi stok havuzu
-- Otomatik allocation
-- Real-time senkronizasyon
+- Otomatik stok tahsisi
+- Gerçek zamanlı senkronizasyon
 - Fiyat optimizasyonu
 
 ## Risk Yönetimi
@@ -265,41 +263,35 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 
 ![Sezonsal Stok Yönetimi Başarı Hikayeleri](/images/BlogAraGörseller/Sezonsal/SezonsalBaşarı.webp)
 
-## Başarı Hikayeleri
+## Örnek Senaryolar
 
-### Vaka 1: Klima Distribütörü
+Aşağıdaki iki senaryo gerçek müşteri vakası değildir; sezonsal stokta sık görülen durumları ve izlenebilecek yolu örneklemek için yazılmıştır.
+
+### Senaryo 1: Klima Distribütörü
 
 **Sorun:**
-- 8 ay atıl kapasite
-- Yıllık ₺800,000 depo kirası
-- %25 fire oranı
+- Yılın büyük bölümünde atıl depo kapasitesi
+- Yıl boyu ödenen sabit depo kirası
+- Sezon dışında da süren depolama maliyeti
+- Uzun süre bekleyen stokta fire
 
 **Çözüm:**
 - Esnek depolama modeli
 - Güney yarımküre ihracatı
-- Early bird kampanyaları
+- Erken alım kampanyaları
 
-**Sonuç:**
-- Depolama maliyeti %35 azaldı
-- Fire oranı %5'e düştü
-- Karlılık %40 arttı
-
-### Vaka 2: Yılbaşı Ürünleri İthalatçısı
+### Senaryo 2: Yılbaşı Ürünleri İthalatçısı
 
 **Sorun:**
-- 2 aylık satış süresi
+- Kısa satış süresi
 - Yüksek stok maliyeti
 - Tahmin zorluğu
+- Sezon sonunda elde kalan stok
 
 **Çözüm:**
-- Pre-order sistemi
-- Pop-up depo kullanımı
+- Ön sipariş sistemi
+- Geçici depo kullanımı
 - Online öncelikli satış
-
-**Sonuç:**
-- Stok devir hızı 3x arttı
-- Sezon sonu stoku %70 azaldı
-- Müşteri memnuniyeti %90
 
 ## Kontrol Listesi
 
@@ -322,20 +314,20 @@ Sezonsal stok, belirli dönemlerde talep gören ve yılın geri kalanında düş
 - Performans metrikleri izleniyor mu?
 - Fiyat optimizasyonu uygulanıyor mu?
 - Müşteri geri bildirimleri toplanıyor mu?
-- Re-order işlemleri zamanında mı?
+- Yeniden sipariş işlemleri zamanında mı?
 
 ### ✅ Değerlendirme (Sezon sonu)
 - Satış analizi tamamlandı mı?
 - Ölü stok değerlendirmesi yapıldı mı?
 - Maliyet analizi hazırlandı mı?
 - Gelecek yıl planı başladı mı?
-- Lessons learned dokümante edildi mi?
+- Çıkarılan dersler yazıya geçirildi mi?
 
 ## Gelecek Trendleri
 
 ### 1. AI Destekli Tahminleme
 - Derin öğrenme modelleri
-- Real-time demand sensing
+- Gerçek zamanlı talep algılama
 - Otomatik sipariş sistemi
 
 ### 2. Blockchain Tedarik Zinciri

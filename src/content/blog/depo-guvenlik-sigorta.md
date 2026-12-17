@@ -69,24 +69,12 @@ Deponuzda milyonlarca liralık ürün var ama güvenlik sisteminiz sadece bir g�
 - Gerçek zamanlı uyarı mekanizmaları
 
 **Entegre Görüntü Yönetimi:**
-```javascript
-// Örnek AI destekli güvenlik sistemi
-const securitySystem = {
-    cameras: [
-        { zone: "entrance", type: "facial_recognition" },
-        { zone: "warehouse", type: "motion_detection" },
-        { zone: "loading_dock", type: "vehicle_tracking" },
-        { zone: "office", type: "standard_monitoring" }
-    ],
-    
-    alertTriggers: {
-        afterHours: true,
-        unusualMovement: true,
-        restrictedAreaAccess: true,
-        vehicleSpeedExceed: true
-    }
-};
-```
+- Giriş: Yüz tanıma
+- Depo alanı: Hareket algılama
+- Yükleme rampası: Araç takibi
+- Ofis: Standart izleme
+
+Uyarı üreten durumlar: mesai dışı hareket, olağan dışı hareket, kısıtlı alana giriş ve araç hız sınırının aşılması.
 
 ### 2. Erişim Kontrol Sistemleri
 
@@ -129,14 +117,8 @@ const securitySystem = {
 - Ekstra masraf sigortası
 
 **Kapsam Örneği:**
-```
-Temel Yangın Sigortası:
-- Yapı değeri: ₺5,000,000
-- İçerik değeri: ₺15,000,000
-- İş kesintisi: 12 ay
-- Ekstra masraf: ₺1,000,000
-- Yıllık prim: ≈₺45,000
-```
+
+Temel bir yangın sigortasında yapı değeri, içerik değeri, iş kesintisi süresi ve ekstra masraf limiti ayrı ayrı belirlenir; yıllık sigorta primi bu değerlere göre hesaplanır.
 
 ### 2. Özel Sigorta Ürünleri
 
@@ -171,10 +153,10 @@ Temel Yangın Sigortası:
 ### 1. Personel Güvenliği ve Eğitimi
 
 **İş Sağlığı ve Güvenliği Eğitimi:**
-- Genel güvenlik oryantasyonu (8 saat)
-- Forklift operatörü eğitimi (16 saat)
-- Yangın söndürme eğitimi (4 saat)
-- İlk yardım sertifikası (16 saat)
+- Genel güvenlik oryantasyonu
+- Forklift operatörü eğitimi
+- Yangın söndürme eğitimi
+- İlk yardım sertifikası
 
 **Sürekli Eğitim Programları:**
 - Aylık güvenlik toplantıları
@@ -192,20 +174,8 @@ Temel Yangın Sigortası:
 - Eldiven (ürün tipine göre)
 
 **KKE Yönetim Sistemi:**
-```javascript
-// KKE takip sistemi
-const PPEManagement = {
-    checkIn: function(employeeId, equipment) {
-        return database.logPPEUsage(employeeId, equipment, timestamp);
-    },
-    
-    checkCompliance: function(zoneId) {
-        const requiredPPE = zones[zoneId].requiredEquipment;
-        const currentPersonnel = getCurrentPersonnel(zoneId);
-        return validatePPECompliance(currentPersonnel, requiredPPE);
-    }
-};
-```
+- Personele verilen ekipmanın kaydı
+- Bölgeye göre zorunlu ekipmanın kontrolü
 
 ### 3. Acil Durum Prosedürleri
 
@@ -242,25 +212,9 @@ const PPEManagement = {
 ### 2. Entegre Güvenlik Yönetim Sistemi
 
 **Merkezi Kontrol Platformu:**
-```python
-# Güvenlik Yönetim Sistemi örneği
-class SecurityManager:
-    def __init__(self):
-        self.cameras = CameraNetwork()
-        self.access_control = AccessControl()
-        self.fire_system = FireAlarmSystem()
-        self.sensors = SensorNetwork()
-    
-    def handle_alert(self, alert_type, location, severity):
-        if alert_type == "fire":
-            self.fire_system.activate_suppression(location)
-            self.access_control.unlock_emergency_exits()
-            self.cameras.focus_on_location(location)
-        elif alert_type == "intrusion":
-            self.cameras.track_intruder(location)
-            self.notify_security_team()
-            self.access_control.lockdown_area(location)
-```
+- Kameralar, erişim kontrolü, yangın alarmı ve sensörler tek platformda toplanır
+- Yangın uyarısında söndürme sistemi devreye girer, acil çıkışlar açılır, kameralar olay yerine döner
+- İzinsiz giriş uyarısında kameralar hareketi izler, güvenlik ekibine haber gider, ilgili alan kilitlenir
 
 ### 3. Tahmine Dayalı Analitik
 
@@ -276,35 +230,29 @@ class SecurityManager:
 
 ### 1. Güvenlik Yatırım Maliyetleri
 
-**Temel Güvenlik Sistemi (3000m² depo):**
-```
-Kamera sistemi (16 adet): ₺80,000
-Erişim kontrol sistemi: ₺35,000
-Yangın alarm sistemi: ₺60,000
-Sprinkler sistemi: ₺120,000
-Güvenlik görevlisi (24/7): ₺180,000/yıl
-Sigorta primleri: ₺50,000/yıl
-TOPLAM İLK YATIRIM: ₺295,000
-YILLIK İŞLETME: ₺230,000
-```
+**Temel Güvenlik Sistemi Kalemleri:**
+
+İlk yatırım:
+- Kamera sistemi
+- Erişim kontrol sistemi
+- Yangın alarm sistemi
+- Sprinkler sistemi
+
+Yıllık işletme:
+- Güvenlik görevlisi (7/24)
+- Sigorta primleri
 
 ### 2. Güvenlik Yatırımının Geri Dönüşü
 
 **Potansiyel Kayıp Senaryoları:**
-- Büyük yangın: ₺10,000,000 - ₺50,000,000
-- Büyük hırsızlık: ₺500,000 - ₺5,000,000
-- İş kazası: ₺100,000 - ₺2,000,000
-- Siber saldırı: ₺200,000 - ₺3,000,000
+- Büyük yangın
+- Büyük hırsızlık
+- İş kazası
+- Siber saldırı
 
 **ROI Hesaplaması:**
-```
-Risk Azaltma Etkisi: %90
-Potansiyel Kayıp: ₺15,000,000
-Korunan Değer: ₺13,500,000
-Yıllık Beklenen Kayıp: ₺1,350,000
-Güvenlik Yatırımı: ₺525,000
-ROI: %157 (8 aylık geri dönüş)
-```
+
+Güvenlik yatırımının getirisi, önlenen beklenen kayıp ile yatırım tutarı karşılaştırılarak hesaplanır: korunan stok değeri, bir olayın yaşanma olasılığı ve sistemin bu riski ne ölçüde azalttığı birlikte değerlendirilir.
 
 ## Sektörel Güvenlik Gereksinimleri
 
@@ -408,9 +356,11 @@ ROI: %157 (8 aylık geri dönüş)
 - Personel eğitimi
 - Sertifikasyon denetimi
 
-## Başarı Hikayeleri
+## Örnek Senaryolar
 
-### Vaka 1: Tekstil Deposu Yangın Önleme
+Aşağıdaki iki senaryo gerçek müşteri vakası değildir; depolarda sık görülen iki riski ve alınabilecek önlemleri örneklemek için yazılmıştır.
+
+### Senaryo 1: Tekstil Deposu Yangın Önleme
 
 **Problem:**
 - Yüksek yangın riski (sentetik malzemeler)
@@ -424,13 +374,7 @@ ROI: %157 (8 aylık geri dönüş)
 - Personel eğitim programı
 - Acil müdahale ekibi
 
-**Sonuç:**
-- Sıfır yangın olayı
-- Sigorta primleri %30 azaldı
-- Müşteri güveni arttı
-- Yeni iş kazanımı
-
-### Vaka 2: Elektronik Ürün Deposu Hırsızlık Önleme
+### Senaryo 2: Elektronik Ürün Deposu Hırsızlık Önleme
 
 **Problem:**
 - Yüksek değerli ürünler
@@ -443,12 +387,6 @@ ROI: %157 (8 aylık geri dönüş)
 - Biyometrik erişim kontrolü
 - AI destekli video analitik
 - Geçmiş kontrolü prosedürleri
-
-**Sonuç:**
-- %95 hırsızlık azalması
-- İç hırsızlık tamamen ortadan kalktı
-- Sigorta primi azaltımı
-- Müşteri güven artışı
 
 ## Gelecek Trendleri
 
@@ -510,7 +448,7 @@ ROI: %157 (8 aylık geri dönüş)
 
 Depo güvenliği ve sigorta, "olur da" mantığıyla yaklaşılabilecek konular değildir. Profesyonel yaklaşım, modern teknoloji ve kapsamlı sigorta planlaması ile riskler minimize edilebilir ve işletme sürekliliği sağlanabilir.
 
-**Unutmayın:** Güvenlik yatırımı, maliyet değil yatırımdır. Doğru güvenlik stratejileri, uzun vadede hem parasal kayıpları önler hem de işletme reputasyonunu korur.
+**Unutmayın:** Güvenlik yatırımı, maliyet değil yatırımdır. Doğru güvenlik stratejileri, uzun vadede hem parasal kayıpları önler hem de işletme itibarını korur.
 
 **PaletDepo'da güvenlik:**
 - Depoda 7 gün 24 saat güvenlik vardır
