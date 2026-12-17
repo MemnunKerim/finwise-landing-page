@@ -21,7 +21,7 @@ const Stats: React.FC = () => (
                  [mask-image:radial-gradient(ellipse_60%_60%_at_50%_40%,#000_60%,transparent)]"
     />
 
-    <div className="max-w-6xl mx-auto px-4 grid gap-12 sm:grid-cols-3 text-center">
+    <div className="max-w-7xl mx-auto px-5 grid gap-12 sm:grid-cols-3 text-center">
       {stats.map((item) => (
         <motion.div
           key={item.title}

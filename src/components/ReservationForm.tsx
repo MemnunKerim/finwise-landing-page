@@ -132,7 +132,7 @@ const ReservationForm: React.FC = () => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-8">
+    <div className="max-w-3xl mx-auto py-8">
       {/* Adım göstergesi */}
       <ol className="relative isolate flex items-start mb-8">
         {steps.map((step, index) => {

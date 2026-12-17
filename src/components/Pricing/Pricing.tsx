@@ -10,7 +10,7 @@ interface Props {
 const Pricing: React.FC<Props> = ({ headingLevel = "h3" }: Props) => {
     return (
         <>
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center max-w-5xl mx-auto">
                 {tiers.map((tier) => (
                     <PricingColumn key={tier.name} tier={tier} highlight={tier.highlight ?? false} headingLevel={headingLevel} />
                 ))}

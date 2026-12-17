@@ -147,7 +147,7 @@ const FiyatlarPage = () => (
           kez alınır.
         </p>
       </div>
-      <div className="max-w-4xl mx-auto overflow-x-auto">
+      <div className="max-w-5xl mx-auto overflow-x-auto">
         <table className="w-full text-left text-sm md:text-base border-collapse">
           <caption className="sr-only">Palet depolama için örnek hesaplar (KDV hariç)</caption>
           <thead>

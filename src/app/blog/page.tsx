@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getAllBlogPosts } from "@/lib/blog";
 import Breadcrumb from "@/components/Breadcrumb";
+import Container from "@/components/Container";
 import { headingSizes } from "@/components/SectionTitle";
 import { pageMetadata } from "@/lib/seo";
 
@@ -43,7 +44,7 @@ export default async function BlogHome() {
   ];
 
   return (
-    <div className="pt-24 pb-20 max-w-5xl mx-auto px-4">
+    <Container className="pt-24 pb-20">
       {/* JSON-LD Schema Script */}
       <script
         type="application/ld+json"
@@ -59,7 +60,7 @@ export default async function BlogHome() {
       
       <h1 className={`${headingSizes.h1} text-center mb-16`}>Blog</h1>
 
-      <div className="space-y-12">
+      <div className="space-y-12 max-w-5xl mx-auto">
         {posts.map((post) => (
           <article key={post.slug} className="flex flex-col lg:flex-row gap-6 lg:gap-8 group">
             {/* Thumbnail Image */}
@@ -108,6 +109,6 @@ export default async function BlogHome() {
           </article>
         ))}
       </div>
-    </div>
+    </Container>
   );
 }

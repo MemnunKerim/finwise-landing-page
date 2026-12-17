@@ -86,13 +86,13 @@ const BolgelerPage = () => {
           </p>
           
           {/* Konum Görseli */}
-          <div className="max-w-4xl mx-auto mb-12">
+          <div className="max-w-5xl mx-auto mb-12">
             <Image
               src="/images/warehouse-hero.webp"
               alt="İstanbul Esenyurt Palet Depo"
               width={800}
               height={400}
-              className="rounded-xl shadow-lg"
+              className="rounded-xl shadow-lg mx-auto"
             />
           </div>
         </section>
@@ -103,7 +103,7 @@ const BolgelerPage = () => {
             <h2 className="text-center mb-12">Hizmet Verdiğimiz İstanbul Bölgeleri</h2>
           </SectionTitle>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
             {regions.map((region, index) => (
               <div 
                 key={region.name}
@@ -144,7 +144,7 @@ const BolgelerPage = () => {
             <h2 className="text-center mb-12">İstanbul Dışı Hizmet Bölgeleri</h2>
           </SectionTitle>
           
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {nearbyProvinces.map((province) => (
               <div key={province.name} className="bg-gray-50 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-semibold mb-2">{province.name}</h3>

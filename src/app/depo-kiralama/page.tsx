@@ -206,7 +206,7 @@ const DepoKiralamaPage = () => (
           </Link>
         </div>
 
-        <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center max-w-5xl mx-auto">
           {highlights.map((item) => (
             <li key={item.value} className="bg-hero-background rounded-xl p-6">
               <p className="text-xl font-bold mb-2">{item.value}</p>
@@ -221,7 +221,7 @@ const DepoKiralamaPage = () => (
         <SectionTitle>
           <h2 className="text-center mb-8">Depo Kiralama ile Palet Başı Depolamanın Farkı</h2>
         </SectionTitle>
-        <div className="max-w-4xl mx-auto overflow-x-auto">
+        <div className="max-w-5xl mx-auto overflow-x-auto">
           <table className="w-full text-left text-sm md:text-base border-collapse">
             <thead>
               <tr className="bg-hero-background">
@@ -273,7 +273,7 @@ const DepoKiralamaPage = () => (
             {handlingPrice} (forkliftle indirme ve yükleme; her palet için girişte bir kez).
           </p>
         </div>
-        <div className="max-w-4xl mx-auto overflow-x-auto">
+        <div className="max-w-5xl mx-auto overflow-x-auto">
           <table className="w-full text-left text-sm md:text-base border-collapse">
             <caption className="sr-only">Palet başı depolama için örnek hesaplar (KDV hariç)</caption>
             <thead>

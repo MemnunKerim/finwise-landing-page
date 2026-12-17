@@ -6,7 +6,7 @@ import clsx from "clsx";
 
 export default function ProcessFlow() {
   return (
-    <div className="mx-auto max-w-7xl px-4 md:px-6 py-20">
+    <div className="py-20">
       {/* Başlık */}
       <div className="text-center max-w-2xl mx-auto mb-16">
         <h2 className={headingSizes.h2}>PaletDepo Nasıl Çalışır?</h2>

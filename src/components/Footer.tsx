@@ -8,7 +8,7 @@ import CookiePreferencesButton from "./CookiePreferencesButton";
 const Footer: React.FC = () => {
     return (
         <footer className="bg-hero-background text-foreground py-10">
-            <div className="max-w-7xl w-full mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div className="max-w-7xl w-full mx-auto px-5 grid grid-cols-1 md:grid-cols-3 gap-10">
                 <div>
                     <Link href="/" className="flex items-center gap-2">
                         
@@ -71,7 +71,7 @@ const Footer: React.FC = () => {
                     )}
                 </div>
             </div>
-            <div className="mt-8 md:text-center text-foreground-accent px-6">
+            <div className="mt-8 md:text-center text-foreground-accent px-5">
             <p>
                 Copyright &copy; {new Date().getFullYear()} {siteDetails.siteName}.  Tüm hakları saklıdır.
             </p>

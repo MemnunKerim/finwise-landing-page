@@ -233,7 +233,7 @@ const HizmetlerPage = () => (
         <SectionTitle>
           <h2 className="text-center mb-8">Hizmet Nasıl İşler?</h2>
         </SectionTitle>
-        <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
           {steps.map((step, index) => (
             <li key={step.title} className="bg-hero-background rounded-xl p-6">
               <span

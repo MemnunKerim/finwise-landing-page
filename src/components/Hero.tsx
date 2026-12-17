@@ -37,7 +37,7 @@ const Hero: React.FC = () => {
             />
 
             {/* GRID LAYOUT */}
-            <div className="max-w-6xl mx-auto px-4 flex flex-col-reverse md:flex-row items-center gap-12">
+            <div className="max-w-7xl mx-auto px-5 flex flex-col-reverse md:flex-row items-center gap-12">
                 {/* Görsel – sağ tarafta (md+) */}
                 <div className="w-full md:w-1/2">
                     <Image

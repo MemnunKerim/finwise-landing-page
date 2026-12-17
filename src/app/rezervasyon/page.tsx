@@ -85,7 +85,7 @@
            </p>
            
            {/* Feature Highlights */}
-           <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-12">
+           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-12">
              <div className="flex flex-col items-center text-center p-4">
                <BsShieldCheck className="w-8 h-8 text-secondary mb-3" />
                <h3 className="font-semibold mb-2">Güvenli Depolama</h3>

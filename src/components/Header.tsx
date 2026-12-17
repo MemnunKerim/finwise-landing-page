@@ -108,7 +108,7 @@ const Header: React.FC = () => {
         leaveTo="opacity-0 scale-95"
       >
         <div id="mobile-menu" className="md:hidden bg-white shadow-lg">
-          <ul className="flex flex-col space-y-4 pt-1 pb-6 px-6">
+          <ul className="flex flex-col space-y-4 pt-1 pb-6 px-5">
             {menuItems.map((item) => (
               <li key={item.text}>
                 <Link

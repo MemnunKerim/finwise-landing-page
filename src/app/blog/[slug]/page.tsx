@@ -173,7 +173,7 @@ export default async function BlogPost({ params }: Props) {
   ];
 
   return (
-    <div className="pt-24 pb-20 max-w-6xl mx-auto px-4">
+    <div className="pt-24 pb-20 max-w-7xl mx-auto px-5">
       {/* JSON-LD Schema Script */}
       <script
         type="application/ld+json"
@@ -189,7 +189,7 @@ export default async function BlogPost({ params }: Props) {
       
       <article>
         {/* Header */}
-        <div className="mb-12 text-center max-w-4xl mx-auto">
+        <div className="mb-12 text-center max-w-5xl mx-auto">
           <h1 className={`${headingSizes.h1} mb-6`}>{post.title}</h1>
           <p className="text-sm text-gray-500 mb-8">
             {new Date(post.date).toLocaleDateString("tr-TR")}
