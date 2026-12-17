@@ -220,7 +220,7 @@ const EsenyurtDepolamaPage = () => (
           <p>
             Ayrıntı:{" "}
             <Link href="/bolgeler" className={textLink}>
-              hizmet bölgeleri
+              hizmet alanları
             </Link>
             .
           </p>

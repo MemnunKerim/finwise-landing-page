@@ -36,7 +36,7 @@ const links = [
   { href: "/hizmetler", text: "Hizmetler" },
   { href: "/fiyatlar", text: "Fiyatlar" },
   { href: "/rezervasyon", text: "Rezervasyon" },
-  { href: "/bolgeler", text: "Hizmet Bölgeleri" },
+  { href: "/bolgeler", text: "Hizmet Alanları" },
   { href: "/blog", text: "Blog" },
   { href: "/iletisim", text: "İletişim" },
 ];

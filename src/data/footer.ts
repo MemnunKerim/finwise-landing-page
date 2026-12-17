@@ -16,7 +16,7 @@ export const footerDetails: {
     { text: "Depo Kiralama", url: "/depo-kiralama" },
     { text: "SSS", url: "/#faq" },
     { text: "Blog", url: "/blog" },
-    { text: "Hizmet Bölgeleri", url: "/bolgeler" },
+    { text: "Hizmet Alanları", url: "/bolgeler" },
     { text: "Esenyurt Deposu", url: "/esenyurt-depolama" },
     { text: "İletişim", url: "/iletisim" },
     { text: "Rezervasyon", url: "/rezervasyon" },
