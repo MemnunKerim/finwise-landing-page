@@ -4,7 +4,7 @@ excerpt: "E-ticaret işiniz için fulfillment ve depo nasıl seçilir? Depo seç
 
 # E-ticarette Fulfillment ve Depo Seçimi
 
-E-ticaret işiniz büyüyor ama lojistik operasyonlarınız ayak uyduramıyor mu? Siparişleri zamanında yetiştirmekte zorlanıyor musunuz? Bu rehberde, DHL'den Amazon'a ve Borusan'a kadar sektörün büyük oyuncularının deneyimlerinden yola çıkarak, e-ticaret işiniz için en uygun fulfillment ve depo çözümünü nasıl seçeceğinizi anlatacağız.
+E-ticaret işiniz büyüyor ama lojistik operasyonlarınız ayak uyduramıyor mu? Siparişleri zamanında yetiştirmekte zorlanıyor musunuz? Bu rehberde e-ticaret işiniz için en uygun fulfillment ve depo çözümünü nasıl seçeceğinizi anlatacağız.
 
 ![E-ticaret için Depo Seçim Kriterleri](/images/BlogAraGörseller/E-ticarette%20Fulfillment/E-ticaretİçin-Depo-Seçim-Kriterleri.webp)
 
@@ -13,7 +13,7 @@ E-ticaret işiniz büyüyor ama lojistik operasyonlarınız ayak uyduramıyor mu
 Fulfillment, müşteri siparişinin alınmasından teslimatına kadar geçen tüm süreçleri kapsar:
 
 - **Depolama** - Ürünlerin güvenli saklanması
-- **Sipariş işleme** - Order management
+- **Sipariş işleme** - Siparişin alınması ve onaylanması
 - **Toplama (Picking)** - Ürünlerin raflardan alınması
 - **Paketleme** - Güvenli ambalajlama
 - **Kargolama** - Hızlı teslimat
@@ -27,10 +27,10 @@ Sipariş hacminiz arttıkça depo alanını, personeli ve kargo anlaşmalarını
 
 ### 2. Maliyet Avantajı
 
-DHL Fulfillment Network verilerine göre:
-- 48 saatlik teslimat süresini ertesi güne indirme
-- Depolama maliyetlerinde %30 tasarruf
-- Operasyonel verimlilikte %40 artış
+Fulfillment sağlayıcısı depoyu, personeli ve kargo anlaşmalarını birçok müşteri arasında paylaştırır:
+- Daha kısa teslimat süresi
+- Kullandığınız kadar depolama maliyeti
+- Daha verimli operasyon
 
 ### 3. Müşteri Deneyimi
 - **Hızlı teslimat** = Mutlu müşteri
@@ -55,10 +55,10 @@ DHL Fulfillment Network verilerine göre:
 - Gerçek zamanlı stok takibi
 - API desteği
 
-**Lider Örnekler:**
-- **Amazon Global Logistics:** Seller Central entegrasyonu
-- **DHL MySupplyChain:** Canlı dashboard
-- **Bukoli (Borusan):** Pazaryeri entegrasyonları
+**Sağlayıcıya Sorulacaklar:**
+- Pazaryeri satıcı panelinizle entegrasyon var mı?
+- Stok ve siparişi canlı gösteren bir panel var mı?
+- Hangi pazaryerleriyle hazır entegrasyon var?
 
 ### 3. Hizmet Çeşitliliği
 
@@ -77,14 +77,14 @@ DHL Fulfillment Network verilerine göre:
 ### 4. Esneklik ve Ölçeklenebilirlik
 
 **Sorulması Gereken Sorular:**
-- Peak dönemlerde kapasite var mı?
+- Yoğun dönemlerde kapasite var mı?
 - Minimum depolama şartı var mı?
 - Büyüme durumunda hızlı alan artışı mümkün mü?
 - Farklı ürün tipleri (büyük boy, kırılacak, soğuk zincir) depolanabiliyor mu?
 
 ## Fulfillment Modelleri Karşılaştırması
 
-### 1. In-House Fulfillment
+### 1. Kendi Deponuzda Fulfillment (In-House)
 
 **Artıları:**
 - Tam kontrol
@@ -96,7 +96,7 @@ DHL Fulfillment Network verilerine göre:
 - Ölçeklendirme zorluğu
 - Operasyonel yük
 
-**Kime Uygun:** Günlük 50+ sipariş, özel ürünler, yüksek kar marjı
+**Kime Uygun:** Sipariş sayısı yüksek, ürünü özel, kâr marjı yüksek işletmeler
 
 ### 2. 3PL (Third Party Logistics)
 
@@ -130,7 +130,7 @@ DHL Fulfillment Network verilerine göre:
 ### Amazon FBA (Fulfillment by Amazon)
 - **Avantaj:** Prime üyelik, güven
 - **Dezavantaj:** Yüksek komisyon, sıkı kurallar
-- **Maliyet:** %15-20 komisyon + depolama ücreti
+- **Maliyet:** Komisyon + depolama ücreti
 
 ### DHL E-commerce Solutions
 - **Avantaj:** Global ağ, teknoloji
@@ -150,7 +150,7 @@ DHL Fulfillment Network verilerine göre:
 1. **Trendyol:** Türkiye'nin lideri
 2. **Hepsiburada:** Geniş müşteri tabanı
 3. **Amazon:** Global erişim
-4. **N11, GittiGidiyor:** Ek satış kanalları
+4. **N11 ve diğer pazaryerleri:** Ek satış kanalları
 
 ### Teknik Gereksinimler:
 - API anahtarları
@@ -175,15 +175,7 @@ DHL Fulfillment Network verilerine göre:
 
 ### ROI Hesaplama
 
-```
-Aylık Fulfillment Maliyeti = 
-(Depolama + İşlem + Kargo + Ek Hizmetler)
-
-Aylık Tasarruf = 
-(Kendi Personeliniz + Kira + Teknoloji + Operasyon) - Fulfillment Maliyeti
-
-ROI = (Tasarruf / Yatırım) x 100
-```
+Aylık fulfillment maliyeti; depolama, işlem, kargo ve ek hizmet ücretlerinin toplamıdır. Aylık tasarruf, bu işi kendiniz yaptığınızda ödeyeceğiniz personel, kira, teknoloji ve operasyon giderlerinden fulfillment maliyeti çıkarılarak bulunur. Yatırım getirisi (ROI), tasarrufun yatırıma oranıdır.
 
 ![Depo Seçimi için Kontrol Listesi](/images/BlogAraGörseller/E-ticarette%20Fulfillment/SeçimİçinKontrolListesi.webp)
 
@@ -191,7 +183,7 @@ ROI = (Tasarruf / Yatırım) x 100
 
 ### ✅ Operasyonel Kriterler
 - 7/24 sipariş işleme kapasitesi
-- Aynı gün kargo kesim saati (min. 16:00)
+- Aynı gün kargo için son sipariş saati
 - Çoklu kargo firması seçeneği
 - İade yönetimi altyapısı
 - Hasarlı ürün prosedürü
@@ -244,8 +236,8 @@ ROI = (Tasarruf / Yatırım) x 100
 
 ### 3. Hiper-Lokalizasyon
 - Mahalle depoları
-- 2 saatlik teslimat
-- Micro-fulfillment merkezleri
+- Birkaç saat içinde teslimat
+- Mikro-fulfillment merkezleri
 
 ## Sonuç ve Öneriler
 
@@ -258,4 +250,4 @@ E-ticarette başarının anahtarı, müşteri deneyimini merkeze alan bir fulfil
 4. **Veriyi takip edin, optimize edin**
 5. **Esnek kalın, hazır olun**
 
-**Harekete Geçin:** Mevcut lojistik süreçlerinizi değerlendirin. Günlük sipariş sayınız 10'u geçtiyse, profesyonel fulfillment çözümlerini araştırmaya başlayın. Unutmayın, rakipleriniz çoktan başlamış olabilir!
+**Harekete Geçin:** Mevcut lojistik süreçlerinizi değerlendirin. Siparişleri kendi başınıza yetiştiremez hâle geldiyseniz, profesyonel fulfillment çözümlerini araştırmaya başlayın. Unutmayın, rakipleriniz çoktan başlamış olabilir!

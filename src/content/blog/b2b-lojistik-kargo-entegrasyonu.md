@@ -30,7 +30,7 @@ B2B lojistik, B2C'den çok farklı dinamiklere sahiptir. Bu farkları anlamak, d
 - B2C: Peşin ödeme
 - B2B: Vadeli ödemeler, faturalı gönderim
 
-## Türkiye'de B2B Kargo Peyzajı
+## Türkiye'de B2B Kargo Pazarı
 
 ### Lider Kargo Firmaları:
 
@@ -67,20 +67,19 @@ B2B lojistik, B2C'den çok farklı dinamiklere sahiptir. Bu farkları anlamak, d
 ### 1. Kargo Firması Seçim Kriterleri
 
 **Maliyet Analizi:**
-```
-Karşılaştırma Matrisi:
+
+Karşılaştırırken bakılacak kalemler:
 - Desi ağırlık fiyatlandırması
 - Hacim ağırlık hesabı
 - Ek hizmet ücretleri
 - Aylık minimum garanti
 - İade ürün maliyetleri
-```
 
 **Hizmet Kalitesi Metrikleri:**
-- Teslimat başarı oranı (%): >95 hedef
-- Ortalama teslimat süresi (gün): <3 gün
-- Hasarlı teslimat oranı (%): <0.5
-- Müşteri şikayet oranı: <2%
+- Teslimat başarı oranı
+- Ortalama teslimat süresi
+- Hasarlı teslimat oranı
+- Müşteri şikayet oranı
 
 **Coğrafi Kapsam:**
 - Şehir içi teslimat hızı
@@ -91,17 +90,12 @@ Karşılaştırma Matrisi:
 ### 2. Akıllı Rota (Smart Routing) Sistemi
 
 **Otomatik Kargo Seçimi:**
-```python
-# Örnek algoritma mantığı
-if destination.city == "İstanbul" and weight < 5:
-    carrier = "MNG"  # Hızlı teslimat
-elif destination.region == "Doğu" and cost_priority:
-    carrier = "PTT"  # Maliyet avantajı
-elif international == True:
-    carrier = "DHL"  # Uluslararası uzmanlık
-else:
-    carrier = cheapest_available()
-```
+
+Sistem her gönderi için kargo firmasını önceden tanımlanan kurallara göre seçer. Örneğin:
+- Şehir içi hafif gönderide teslimat hızı öne alınır
+- Uzak bölgeye giden gönderide maliyet öne alınır
+- Yurt dışı gönderide uluslararası taşıyıcı seçilir
+- Hiçbir kural tutmazsa en uygun fiyatlı firma seçilir
 
 **Dinamik Fiyat Karşılaştırması:**
 - Anlık fiyat sorgulaması
@@ -111,9 +105,9 @@ else:
 
 ### 3. Birleşik Takip (Unified Tracking)
 
-**Tek Dashboard Çözümü:**
+**Tek Panel Çözümü:**
 - Tüm kargo firmalarında gönderiler tek ekranda
-- Müşteriye tek link ile tracking bilgisi
+- Müşteriye tek bağlantıyla takip bilgisi
 - Otomatik durum güncellemeleri
 - Gecikme ve problem uyarıları
 
@@ -124,27 +118,8 @@ else:
 ### 1. Kargo API'larının Standardizasyonu
 
 **Ortak Fonksiyonlar:**
-```javascript
-// Birleşik kargo API wrapper örneği
-class CargoManager {
-    async createShipment(orderData, carrierPreference) {
-        switch(carrierPreference) {
-            case 'aras':
-                return await ArasAPI.createShipment(orderData);
-            case 'mng':
-                return await MNGAPI.createShipment(orderData);
-            case 'yurtici':
-                return await YurticiAPI.createShipment(orderData);
-            default:
-                return await this.smartSelect(orderData);
-        }
-    }
-    
-    async trackShipment(trackingCode, carrier) {
-        // Birleşik takip mantığı
-    }
-}
-```
+
+Her kargo firmasının API'si farklıdır. Araya konan ortak bir katman, gönderi oluşturma ve takip sorgulama gibi işlemleri tek biçimde sunar: siparişte seçilen firmanın API'sini çağırır, firma seçilmemişse akıllı seçim kuralını uygular.
 
 ### 2. E-ticaret Platform Entegrasyonları
 
@@ -173,15 +148,10 @@ class CargoManager {
 ### 1. Hacim Bazlı Fiyatlandırma (Volume-Based Pricing)
 
 **Aylık Hacim Anlaşmaları:**
-```
-Kademeli İndirim Örnekleri:
-0-500 gönderim: Liste fiyatı
-501-1000 gönderim: %5 indirim
-1001-2000 gönderim: %10 indirim
-2000+ gönderim: %15 indirim + özel koşullar
-```
 
-**Birleştirme (Konsolidation) Stratejileri:**
+Kargo firmaları aylık gönderi sayısına göre kademeli indirim uygular: gönderi sayısı arttıkça birim fiyat düşer, en üst kademede özel koşullar görüşülür. Kademeler ve oranlar firmadan firmaya değişir.
+
+**Birleştirme (Konsolidasyon) Stratejileri:**
 - Aynı bölgeye gidecek siparişleri birleştirme
 - Haftalık toplu gönderim programı
 - Hub&spoke modeliyle maliyet düşürme
@@ -218,24 +188,13 @@ Kademeli İndirim Örnekleri:
 - Dinamik fiyat değişimleri
 
 **Tahmine Dayalı Analitik:**
-```python
-# Örnek veri seti
-factors = {
-    'weather': 'rainy',  # Hava durumu
-    'traffic': 'heavy',  # Trafik yoğunluğu
-    'distance': 450,     # Mesafe (km)
-    'weight': 12,        # Ağırlık (kg)
-    'priority': 'medium' # Öncelik
-}
 
-best_carrier = AI.predict_best_carrier(factors)
-estimated_delivery = AI.predict_delivery_time(factors, best_carrier)
-```
+Model; hava durumu, trafik yoğunluğu, mesafe, ağırlık ve öncelik gibi girdilerden en uygun kargo firmasını ve tahmini teslimat süresini çıkarır.
 
 ### 2. IoT ile Kargo Takibi
 
 **Gerçek Zamanlı İzleme:**
-- GPS tracking cihazları
+- GPS takip cihazları
 - Sıcaklık/nem sensörleri (hassas ürünler için)
 - Darbe algılayıcılar
 - Coğrafi sınır (geofencing) uyarıları
@@ -253,39 +212,32 @@ estimated_delivery = AI.predict_delivery_time(factors, best_carrier)
 ### 1. Operasyonel KPI'lar
 
 **Teslimat Performansı:**
-- Zamanında teslimat oranı: >95%
-- Ortalama teslimat süresi: <3 gün
-- İlk denemede başarı: >85%
-- Hasar oranı: <0.5%
+- Zamanında teslimat oranı
+- Ortalama teslimat süresi
+- İlk denemede teslim başarısı
+- Hasar oranı
 
 **Maliyet KPI'ları:**
-- Gönderi başına maliyet: Sürekli optimize
-- Yatırım getirisi: >15%
-- Birleştirmeden tasarruf: Hedef %20
-- Acil gönderi oranı: <5%
+- Gönderi başına maliyet
+- Yatırım getirisi
+- Birleştirmeden sağlanan tasarruf
+- Acil gönderi oranı
 
 ### 2. Müşteri Memnuniyeti
 
 **Ölçüm Metrikleri:**
-- Net Promoter Score (NPS): >50
-- Müşteri şikayet oranı: <2%
-- Teslimat deneyimi puanı: >4.5/5
-- Tekrar sipariş oranı: >70%
+- Net Promoter Score (NPS)
+- Müşteri şikayet oranı
+- Teslimat deneyimi puanı
+- Tekrar sipariş oranı
+
+Hedef değerleri kendi geçmiş verinize ve kargo firmasıyla yaptığınız anlaşmaya göre belirleyin.
 
 ### 3. Dashboard ve Raporlama
 
-**Gerçek Zamanlı Dashboards:**
-```javascript
-// KPI Dashboard örnek metrikleri
-const kpiMetrics = {
-    dailyShipments: 245,
-    onTimeDelivery: 96.2,
-    averageCost: 12.50,
-    customerSatisfaction: 4.7,
-    topCarrier: "Aras Kargo",
-    problemShipments: 8
-};
-```
+**Gerçek Zamanlı Gösterge Paneli:**
+
+Panelde günlük gönderi sayısı, zamanında teslimat oranı, gönderi başına ortalama maliyet, müşteri memnuniyeti puanı, en çok kullanılan kargo firması ve sorunlu gönderi sayısı izlenir.
 
 ## Sektörel Uygulamalar
 
@@ -314,18 +266,20 @@ const kpiMetrics = {
 - Premium kargo seçenekleri
 - Ekstra ambalajlama
 - Sigortalı gönderim
-- Express teslimat opsiyonları
+- Hızlı teslimat seçenekleri
 
 ![B2B Lojistik Başarı Hikayeleri](/images/BlogAraGörseller/b2b-lojistik-kargo-entegrasyonu/BaşarıHikayeleri.webp)
 
-## Başarı Hikayeleri
+## Örnek Senaryolar
 
-### Vaka 1: Tekstil B2B Distribütörü
+Aşağıdaki iki senaryo gerçek müşteri vakası değildir; B2B kargo yönetiminde sık görülen sorunları ve izlenebilecek yolu örneklemek için yazılmıştır.
+
+### Senaryo 1: Tekstil B2B Distribütörü
 
 **Problem:**
-- 15 farklı kargo firması
+- Çok sayıda kargo firması
 - Manuel süreç yönetimi
-- %12 teslimat gecikme oranı
+- Sık teslimat gecikmesi
 - Yüksek operasyonel maliyet
 
 **Çözüm:**
@@ -334,13 +288,7 @@ const kpiMetrics = {
 - Toplu gönderim anlaşmaları
 - Otomatik takip
 
-**Sonuç:**
-- Gecikme oranı %3'e düştü
-- Kargo maliyetleri %22 azaldı
-- Müşteri memnuniyeti %35 arttı
-- Operasyonel verimlilik 2x iyileşti
-
-### Vaka 2: Endüstriyel Makine Parçaları
+### Senaryo 2: Endüstriyel Makine Parçaları
 
 **Problem:**
 - Ağır ve değerli parçalar
@@ -353,12 +301,6 @@ const kpiMetrics = {
 - Premium kargo ortaklıkları
 - Gerçek zamanlı takip + sigorta
 - Acil durum lojistik protokolleri
-
-**Sonuç:**
-- Hasar oranı %87 azalma
-- Acil teslimat başarısı: %98
-- Müşteri elde tutma: %94
-- Sigorta talepleri: %76 azalma
 
 ## Risk Yönetimi
 
@@ -379,7 +321,7 @@ const kpiMetrics = {
 ### 2. Finansal Riskler
 
 **Döviz Dalgalanması (Uluslararası):**
-- Hedge stratejileri
+- Kur riskinden korunma (hedge) stratejileri
 - Kontrat fiyat kilitleme
 - Çok para birimli faturalama
 - Dinamik fiyatlandırma modelleri
@@ -414,7 +356,7 @@ const kpiMetrics = {
 - Mahalle bazlı depolar
 - Aynı gün B2B teslimat
 - Yerel kargo ağları
-- Kalabalık kaynaklı lojistik
+- Kitle kaynaklı lojistik
 
 ## Başlangıç İçin Eylem Planı
 
@@ -454,7 +396,7 @@ const kpiMetrics = {
 ### ✅ Operasyonel Süreçler
 - SOP dokümantasyonu
 - Personel eğitimi tamamlanması
-- Kalite kontrol kontrol noktaları
+- Kalite kontrol noktaları
 - Acil durum prosedürleri
 - Müşteri iletişim şablonları
 

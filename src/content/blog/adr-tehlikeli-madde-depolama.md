@@ -102,15 +102,16 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 - Su reaktifleri + Sulu çözeltiler = YASAK
 
 **Mesafe Gereksinimleri:**
-- Sınıflar arası minimum 3 metre
-- Duvarlardan minimum 1 metre
-- Tavandan minimum 1 metre
-- Çıkışlardan minimum 2 metre
+- Sınıflar arasında güvenlik mesafesi
+- Duvarlardan ve tavandan boşluk
+- Çıkışların önünde açık alan
+- Ölçüler, ürünün güvenlik bilgi formuna ve ilgili mevzuata göre belirlenir
 
 **İstifleme Limitleri:**
-- Maksimum yükseklik: 3 metre
-- Palet başına maksimum ağırlık: 1000 kg
-- Sıvılar için maksimum 2 kat istifleme
+- İstif yüksekliği sınırı
+- Palet başına ağırlık sınırı
+- Sıvılar için kat sayısı sınırı
+- Sınırlar, ambalajın taşıma kapasitesine ve ürünün güvenlik bilgi formuna göre belirlenir
 
 ## Yasal Mevzuat ve Yükümlülükler
 
@@ -132,12 +133,13 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 ### Cezai Yaptırımlar
 
 **İdari Para Cezaları:**
-- Belgesiz depolama: ₺50,000 - ₺500,000
-- Güvenlik ihlali: ₺20,000 - ₺200,000
-- Çevre kirliliği: ₺100,000 - ₺1,000,000
+- Belgesiz depolama
+- Güvenlik ihlali
+- Çevre kirliliği
+- Tutarlar ilgili mevzuatta belirlenir ve değişebilir; güncel tutarı TMGD'nize ya da yetkili kuruma sorun
 
 **Cezai Sorumluluk:**
-- 2-5 yıl hapis cezası (ölümlü kaza durumunda)
+- Hapis cezası (ölümlü kaza durumunda)
 - Tazminat yükümlülüğü
 - İşyeri kapatma
 
@@ -146,21 +148,21 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 ### Zorunlu Eğitimler
 
 **ADR Temel Eğitimi:**
-- 16 saatlik teorik eğitim
-- 8 saatlik uygulamalı eğitim
-- 5 yılda bir yenileme
+- Teorik eğitim
+- Uygulamalı eğitim
+- Belirli aralıklarla yenileme
 
 **İlave Eğitimler:**
 - Kimyasal güvenlik eğitimi
 - Yangınla mücadele eğitimi
 - İlk yardım eğitimi
-- Acil durum tatbikatları (yılda 2 kez)
+- Düzenli acil durum tatbikatları
 
 ### Personel Yetkinlikleri
 
 **Depo Müdürü:**
 - TMGD sertifikası
-- En az 3 yıl deneyim
+- Sektör deneyimi
 - Risk değerlendirme uzmanlığı
 
 **Operatörler:**
@@ -239,17 +241,17 @@ Farklı ADR sınıfları birlikte depolanamaz. Örneğin:
 ### Yatırım Maliyetleri
 
 **Altyapı:**
-- Özel zemin kaplama: ₺200-500/m²
-- Yangın söndürme: ₺500,000-2,000,000
-- Havalandırma: ₺300,000-800,000
-- Sensör sistemleri: ₺200,000-500,000
+- Özel zemin kaplama
+- Yangın söndürme
+- Havalandırma
+- Sensör sistemleri
 
 ### Operasyonel Maliyetler
 
-- TMGD hizmeti: Aylık ₺5,000-15,000
-- Sigorta primleri: %200-300 artış
-- Eğitim: Kişi başı yıllık ₺2,000-5,000
-- Denetim ve sertifikasyon: Yıllık ₺50,000-150,000
+- TMGD hizmeti
+- Sigorta primleri
+- Eğitim
+- Denetim ve sertifikasyon
 
 ### Tasarruf Alanları
 

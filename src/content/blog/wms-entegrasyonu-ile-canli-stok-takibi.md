@@ -4,7 +4,7 @@ excerpt: "WMS (depo yönetim sistemi) nedir, canlı stok takibi ne sağlar? Ente
 
 # WMS Entegrasyonu ile Canlı Stok Takibi
 
-Stok sayımında hata mı yapıyorsunuz? Hangi ürünün nerede olduğunu bulmak saatler mi alıyor? Müşterilerinize yanlış stok bilgisi verip satış mı kaybediyorsunuz? Modern WMS (Warehouse Management System) entegrasyonları ile bu sorunlar tarihe karışıyor. DHL, Amazon, Borusan gibi global oyuncuların deneyimlerinden yola çıkarak, canlı stok takibinin işinizi nasıl dönüştüreceğini keşfedin.
+Stok sayımında hata mı yapıyorsunuz? Hangi ürünün nerede olduğunu bulmak saatler mi alıyor? Müşterilerinize yanlış stok bilgisi verip satış mı kaybediyorsunuz? Modern WMS (Warehouse Management System) entegrasyonları bu sorunları azaltır. Bu yazıda canlı stok takibinin ne sağladığını ve entegrasyonun nasıl kurulduğunu anlatıyoruz.
 
 ![Modern WMS Sistemi ile Depo Yönetimi - Tablet ile Stok Kontrolü Yapan Personel](/images/BlogAraGörseller/wms/smiling-young-female-warehouse-worker-with-tablet-checking-inventory-professional-modern-diligent-employee-work-ai_372197-6386.avif)
 
@@ -24,34 +24,34 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 
 **Geleneksel Yöntem:**
 - Excel tabloları
-- %70-80 doğruluk oranı
+- Elle girişten doğan hatalar
 - Günlük/haftalık güncelleme
 
 **WMS ile:**
-- %99.9 doğruluk
-- Saniye bazında güncelleme
+- Barkod okutarak kayıt, daha az hata
+- Anlık güncelleme
 - Otomatik hata uyarıları
 
 ### 2. Operasyonel Verimlilik
 
-**DHL Fulfillment Network Verileri:**
-- Toplama hızında %40 artış
-- Hatalı sevkiyatta %95 azalma
-- Depo verimliliğinde %30 iyileşme
+**Beklenen Etkiler:**
+- Daha hızlı toplama
+- Daha az hatalı sevkiyat
+- Depo alanının daha verimli kullanımı
 
 **Nasıl?**
 - Optimum rota hesaplama
-- Batch picking (toplu toplama)
+- Toplu toplama (batch picking)
 - Cross-docking imkanı
 - Otomatik yerleşim önerileri
 
 ### 3. Müşteri Memnuniyeti
 
-**Amazon Global Logistics yaklaşımı:**
-- Stok durumu anlık güncelleme
-- "Out of stock" durumu minimize
-- Hızlı teslimat garantisi
-- Doğru ürün gönderimi
+**Müşteriye Yansıyan Sonuçlar:**
+- Stok durumu anlık güncellenir
+- Stokta olmayan ürünün satılması azalır
+- Sipariş daha hızlı hazırlanır
+- Doğru ürün gönderilir
 
 ## WMS Entegrasyon Türleri
 
@@ -64,11 +64,11 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 
 **Amazon Entegrasyonu**
 - FBA stok senkronizasyonu
-- Multi-channel fulfillment
+- Çok kanallı fulfillment
 - Global stok yönetimi
 
 **Shopify/WooCommerce**
-- Plugin bazlı kolay kurulum
+- Eklentiyle kolay kurulum
 - Gerçek zamanlı senkronizasyon
 - Çoklu depo desteği
 
@@ -83,12 +83,12 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 **Entegrasyon Seviyeleri:**
 - **Temel:** Günlük stok transferi
 - **Orta:** Saatlik senkronizasyon
-- **İleri:** Real-time, çift yönlü
+- **İleri:** Anlık, çift yönlü
 
 ### 3. Kargo ve Lojistik Entegrasyonları
 
-**Borusan Lojistik örneği:**
-- 3000 günlük sefer yönetimi
+**Örnek Kullanımlar:**
+- Sefer yönetimi
 - Anlık araç takibi
 - Otomatik rotalama
 - Teslimat onayı entegrasyonu
@@ -100,7 +100,7 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 ### 1. Barkod ve QR Kod Sistemleri
 
 **Uygulama Örnekleri:**
-- Her ürüne unique barkod
+- Her ürüne benzersiz barkod
 - Lokasyon bazlı QR kodlar
 - Mobil okuyucular
 - Eller serbest sistemler
@@ -125,25 +125,15 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 - Toplu okuma gereken durumlar
 - Güvenlik gereksinimleri
 
-### 3. Cloud ve API Mimarisi
+### 3. Bulut ve API Mimarisi
 
 **Modern WMS Özellikleri:**
-- Cloud-native altyapı
+- Bulut tabanlı altyapı
 - RESTful API desteği
 - Webhook bildirimleri
-- Real-time data streaming
+- Anlık veri akışı
 
-```json
-{
-    "inventory_update": {
-        "sku": "ABC123",
-        "location": "A1-B2-C3",
-        "quantity": 150,
-        "timestamp": "2024-01-15T10:30:00Z",
-        "action": "inbound"
-    }
-}
-```
+Örneğin depoya bir ürün girdiğinde sistem; ürün kodunu (SKU), raf adresini, adedi, zamanı ve hareket türünü içeren bir stok güncelleme bildirimi gönderir.
 
 ## Başarılı Entegrasyon Süreci
 
@@ -153,7 +143,7 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 - SKU standardizasyonu
 - Ürün kategorilendirme
 - Lokasyon kodlaması
-- Master data hazırlığı
+- Ana veri hazırlığı
 
 **Süreç Haritalama:**
 - Mevcut iş akışları
@@ -165,61 +155,57 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 
 **API Entegrasyonu:**
 - Kimlik doğrulama ayarları
-- Endpoint konfigürasyonu
-- Data mapping
+- Uç nokta ayarları
+- Veri eşleştirme
 - Test senaryoları
 
 **Donanım Kurulumu:**
 - Barkod okuyucular
 - Mobil terminaller
 - Etiket yazıcılar
-- Network altyapısı
+- Ağ altyapısı
 
 ### 3. Test ve Optimizasyon (2-4 hafta)
 
 **Test Protokolü:**
-- Unit testler
+- Birim testleri
 - Entegrasyon testleri
 - Yük testleri
 - Kullanıcı kabul testleri
 
 **Performans Ayarları:**
-- Query optimizasyonu
-- Cache stratejisi
-- Batch işlem zamanlaması
+- Sorgu optimizasyonu
+- Önbellek stratejisi
+- Toplu işlem zamanlaması
 - Hata yönetimi
 
 ### 4. Canlıya Geçiş (1-2 hafta)
 
-**Soft Launch:**
-- %10 envanter ile başlama
+**Kademeli Açılış:**
+- Envanterin küçük bir bölümüyle başlama
 - Kademeli artış
 - Paralel sistem çalışması
-- Rollback planı
+- Geri dönüş planı
 
-## Gerçek Dünya Örnekleri
+## Örnekler
 
-### Vaka 1: E-ticaret Devi
+Birinci ve üçüncü örnek gerçek müşteri vakası değildir; sık görülen durumları örneklemek için yazılmıştır. İkinci örnek bir PaletDepo müşterisinin yorumudur.
+
+### Örnek 1: E-ticaret Devi (senaryo)
 
 **Problem:**
-- 50,000 SKU
-- 5 farklı satış kanalı
-- Günlük 3,000 sipariş
-- %15 stok hatası
+- Çok sayıda SKU
+- Birden çok satış kanalı
+- Yüksek günlük sipariş sayısı
+- Sık stok hatası
 
 **Çözüm:**
-- Cloud WMS implementasyonu
-- Omnichannel entegrasyon
-- Real-time stok senkronizasyonu
+- Bulut tabanlı WMS kurulumu
+- Çok kanallı entegrasyon
+- Anlık stok senkronizasyonu
 - Mobil depo yönetimi
 
-**Sonuç:**
-- Stok doğruluğu %99.5
-- Sipariş işleme hızı 2x
-- Müşteri şikayetleri %80 azalma
-- **ROI: 8 ay**
-
-### Vaka 2: B2B Distribütör
+### Örnek 2: B2B Distribütör (müşteri yorumu)
 
 **Favron (PaletDepo müşterisi):** "Ürün sevkiyatlarımız bölgesel dalgalanma gösterdiği için günlük palet depolama modeli çok işimize yarıyor."
 
@@ -228,9 +214,9 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 - Giriş ve çıkışların depo yönetim sistemine kaydı
 - Müşteri panelinden stok raporu
 
-### Vaka 3: Üretici Firma
+### Örnek 3: Üretici Firma (senaryo)
 
-**Borusan Lojistik Bukoli:**
+**Uygulama:**
 - Hammadde takibi
 - Üretim planlaması entegrasyonu
 - Bitmiş ürün yönetimi
@@ -241,48 +227,40 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 ### Tasarruf Alanları:
 
 **1. İşgücü Tasarrufu**
-- Manuel sayım: -80%
-- Arama süresi: -70%
-- Hata düzeltme: -90%
+- Manuel sayım süresi azalır
+- Ürün arama süresi kısalır
+- Hata düzeltme işi azalır
 
 **2. Envanter Optimizasyonu**
-- Ölü stok: -30%
-- Stok devir hızı: +40%
-- Alan kullanımı: +25%
+- Ölü stok azalır
+- Stok devir hızı artar
+- Alan daha verimli kullanılır
 
 **3. Müşteri Memnuniyeti**
-- Hatalı sevkiyat: -95%
-- Teslimat hızı: +50%
-- Stok bulunabilirlik: +20%
+- Hatalı sevkiyat azalır
+- Teslimat hızlanır
+- Stok bulunabilirliği artar
 
-### Örnek ROI Hesabı:
+### ROI Nasıl Hesaplanır?
 
-**Yıllık Tasarruf:**
-- İşgücü: ₺200,000
-- Envanter: ₺150,000
-- Hata maliyeti: ₺100,000
-- Alan verimliliği: ₺50,000
-- **Toplam: ₺500,000**
+Hesap iki kalemi karşılaştırır:
 
-**Yatırım:**
-- WMS lisans: ₺150,000
-- Implementasyon: ₺100,000
-- Donanım: ₺50,000
-- **Toplam: ₺300,000**
+- **Yıllık tasarruf:** işgücü, envanter, hata maliyeti ve alan verimliliği
+- **Yatırım:** WMS lisansı, kurulum ve donanım
 
-**ROI = 167% (7 ayda geri dönüş)**
+Yatırım getirisi (ROI), yıllık tasarrufun yatırıma oranıdır; geri dönüş süresi de aynı iki kalemden çıkar. Rakamları kendi işletmenizin verileriyle doldurun.
 
 ## Geleceğe Bakış
 
-### 1. AI ve Machine Learning
+### 1. AI ve Makine Öğrenimi
 - Tahminleme algoritmaları
 - Otomatik yerleşim optimizasyonu
 - Anomali tespiti
 - Talep tahmini
 
 ### 2. Robotik ve Otomasyon
-- AGV (Automated Guided Vehicles)
-- Pick&place robotlar
+- AGV (otomatik yönlendirmeli araçlar)
+- Al-yerleştir (pick&place) robotları
 - Drone sayım
 - Otomatik paketleme
 
@@ -290,27 +268,27 @@ WMS, depo operasyonlarınızı dijitalleştiren, otomatikleştiren ve optimize e
 - Tedarik zinciri şeffaflığı
 - Ürün orijinallik takibi
 - Akıllı kontratlar
-- Dağıtık ledger
+- Dağıtık kayıt defteri
 
 ## Başarı İçin İpuçları
 
-### ✅ Do's (Yapılması Gerekenler):
+### ✅ Yapılması Gerekenler:
 1. Küçük başlayın, hızlı ölçeklendirin
 2. Kullanıcı eğitimine yatırım yapın
 3. Veri temizliğine önem verin
-4. Change management uygulayın
+4. Değişim yönetimi uygulayın
 5. KPI'ları sürekli takip edin
 
-### ❌ Don'ts (Yapılmaması Gerekenler):
-1. "Big bang" geçiş yapmayın
+### ❌ Yapılmaması Gerekenler:
+1. Her şeyi tek seferde geçirmeyin
 2. Eski alışkanlıkları zorlamayın
 3. Entegrasyonları hafife almayın
-4. Backup planı olmadan başlamayın
+4. Yedek plan olmadan başlamayın
 5. Kullanıcı direncini göz ardı etmeyin
 
 ## Sonuç
 
-WMS entegrasyonu ve canlı stok takibi, modern lojistiğin olmazsa olmazıdır. DHL'in global ağından, Amazon'un teknoloji gücünden, Borusan'ın yerel uzmanlığından öğrenecek çok şey var.
+WMS entegrasyonu ve canlı stok takibi, modern lojistiğin olmazsa olmazıdır.
 
 İster küçük bir e-ticaret işletmesi, ister büyük bir distribütör olun, doğru WMS çözümü işinizi dönüştürebilir. Kritik olan, ihtiyaçlarınızı doğru analiz etmek ve adım adım ilerlemektir.
 
